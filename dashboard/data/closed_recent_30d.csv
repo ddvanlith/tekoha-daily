@@ -1,10 +1,15 @@
 close_date,operation,place,barrio,kind,deal_records,deal_kinds,area_m2,area_basis,bedrooms,terminal_ask,ask_currency,ask_usd_sale_date_fx,close_price,close_currency,close_usd_sale_date_fx,close_per_m2,close_usd_per_m2,spread_pct,spread_basis,entry_check,days_to_close,new_since_previous_build,source,mls_id,department_market,city_market
+2026-12-04,sale,"Luque, Central",,casa,1,,77,built,2,399000000,PYG,62953,398000000,PYG,62795,5168831,816,-0.3,same currency,0,88,1,remax,143037122-99,Central,Luque
+2026-12-04,rent,"Lambaré, Central",,casa,1,,600,built,4,7000000,PYG,1104,6000000,PYG,947,10000,2,-14.3,same currency,0,155,1,remax,143112013-1,Central,Lambaré
+2026-12-04,rent,"Encarnación, Itapúa",,otro,1,,,,,1300,USD,1300,8205000,PYG,1295,,,-0.4,"cross-currency, at sale-date rate",0,3,1,remax,143011104-26,Itapúa,Encarnación
+2026-12-04,rent,Asunción,La Encarnación,departamento,1,,51,built,1,1500000,PYG,237,1500000,PYG,237,29621,5,0,same currency,0,10,1,remax,143096015-95,Asunción,
 2026-12-03,sale,"Presidente Franco, Alto Paraná",,departamento,1,,90,land,3,165830,USD,165830,1051113455,PYG,165840,11744284,1853,0,"cross-currency, at sale-date rate",0,392,1,remax,143050056-157,Alto Paraná,
 2026-12-03,rent,Asunción,Recoleta,casa,1,,400,built,4,2650,USD,2650,2650,USD,2650,7,7,0,same currency,0,14,1,remax,143068157-9,Asunción,
 2026-12-03,sale,"Ciudad del Este, Alto Paraná",,departamento,1,,32,built,1,38600,USD,38600,244666100,PYG,38602,7645816,1206,0,"cross-currency, at sale-date rate",0,59,1,remax,143050056-222,Alto Paraná,Ciudad del Este
 2026-12-02,sale,"Luque, Central",,casa,1,,180,built,2,785000000,PYG,123729,700000000,PYG,110332,3888889,613,-10.8,same currency,0,63,1,remax,143054126-83,Central,Luque
 2026-12-02,rent,Asunción,San Vicente,casa,1,,295,built,5,5000000,PYG,788,5000000,PYG,788,16949,3,0,same currency,0,23,1,remax,143061101-7,Asunción,
 2026-12-02,rent,"Fernando de la Mora, Central",,local,1,,70,built,,4500000,PYG,709,4500000,PYG,709,64286,10,0,same currency,0,8,0,remax,114006001-305,Central,Fernando de la Mora
+2026-12-01,sale,"Luque, Central",,terreno,1,,,,,75000000,PYG,11874,75000000,PYG,11874,,,0,same currency,0,4,1,remax,143037150-12,Central,Luque
 2026-12-01,rent,"Luque, Central",,casa,1,,300,built,4,11520000,PYG,1824,10000000,PYG,1583,33333,5,-13.2,same currency,0,25,0,remax,143020091-83,Central,Luque
 2026-12-01,sale,Asunción,Villa Morra,departamento,1,,40,land,1,56200,USD,56200,348440000,PYG,55166,8711000,1379,-1.8,"cross-currency, at sale-date rate",0,223,0,remax,143056047-106,Asunción,
 2026-12-01,rent,Asunción,Bella Vista,departamento,1,,284,land,4,3500,USD,3500,22305500,PYG,3531,78540,12,0.9,"cross-currency, at sale-date rate",0,1,0,remax,143063200-11,Asunción,

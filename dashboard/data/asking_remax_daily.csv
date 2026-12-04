@@ -199,14 +199,14 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,py,Paraguay,asking_usd_per_m2_built,departamento,1789,444
 2026-12-03,py,Paraguay,asking_rent_usd_month,departamento,568,339
 2026-12-03,py,Paraguay,asking_rent_usd_month,casa,868,145
-2026-12-04,py,Paraguay,active_sale,,9768,9768
-2026-12-04,py,Paraguay,active_rent,,1031,1031
+2026-12-04,py,Paraguay,active_sale,,9761,9761
+2026-12-04,py,Paraguay,active_rent,,1020,1020
 2026-12-04,py,Paraguay,asking_price_usd,casa,107288,2391
-2026-12-04,py,Paraguay,asking_price_usd,departamento,100000,1914
-2026-12-04,py,Paraguay,asking_usd_per_m2_built,casa,684,2207
-2026-12-04,py,Paraguay,asking_usd_per_m2_built,departamento,1790,447
-2026-12-04,py,Paraguay,asking_rent_usd_month,departamento,568,338
-2026-12-04,py,Paraguay,asking_rent_usd_month,casa,868,144
+2026-12-04,py,Paraguay,asking_price_usd,departamento,100000,1912
+2026-12-04,py,Paraguay,asking_usd_per_m2_built,casa,684,2206
+2026-12-04,py,Paraguay,asking_usd_per_m2_built,departamento,1784,450
+2026-12-04,py,Paraguay,asking_rent_usd_month,departamento,581,336
+2026-12-04,py,Paraguay,asking_rent_usd_month,casa,868,143
 2026-11-05,d:asuncion,Asunción,active_sale,,2181,2181
 2026-11-05,d:asuncion,Asunción,active_rent,,292,292
 2026-11-05,d:asuncion,Asunción,asking_price_usd,casa,225000,335
@@ -407,13 +407,13 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,d:asuncion,Asunción,asking_usd_per_m2_built,departamento,1879,316
 2026-12-03,d:asuncion,Asunción,asking_rent_usd_month,departamento,789,135
 2026-12-03,d:asuncion,Asunción,asking_rent_usd_month,casa,1893,25
-2026-12-04,d:asuncion,Asunción,active_sale,,2138,2138
-2026-12-04,d:asuncion,Asunción,active_rent,,327,327
-2026-12-04,d:asuncion,Asunción,asking_price_usd,casa,220886,333
+2026-12-04,d:asuncion,Asunción,active_sale,,2135,2135
+2026-12-04,d:asuncion,Asunción,active_rent,,320,320
+2026-12-04,d:asuncion,Asunción,asking_price_usd,casa,220886,332
 2026-12-04,d:asuncion,Asunción,asking_price_usd,departamento,112000,1278
-2026-12-04,d:asuncion,Asunción,asking_usd_per_m2_built,casa,841,305
+2026-12-04,d:asuncion,Asunción,asking_usd_per_m2_built,casa,843,304
 2026-12-04,d:asuncion,Asunción,asking_usd_per_m2_built,departamento,1881,319
-2026-12-04,d:asuncion,Asunción,asking_rent_usd_month,departamento,789,137
+2026-12-04,d:asuncion,Asunción,asking_rent_usd_month,departamento,789,135
 2026-12-04,d:asuncion,Asunción,asking_rent_usd_month,casa,1736,24
 2026-11-05,d:central,Central,active_sale,,3759,3759
 2026-11-05,d:central,Central,active_rent,,427,427
@@ -615,14 +615,14 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,d:central,Central,asking_usd_per_m2_built,departamento,1177,59
 2026-12-03,d:central,Central,asking_rent_usd_month,departamento,394,139
 2026-12-03,d:central,Central,asking_rent_usd_month,casa,473,56
-2026-12-04,d:central,Central,active_sale,,3793,3793
-2026-12-04,d:central,Central,active_rent,,419,419
-2026-12-04,d:central,Central,asking_price_usd,casa,82043,1323
-2026-12-04,d:central,Central,asking_price_usd,departamento,71600,371
-2026-12-04,d:central,Central,asking_usd_per_m2_built,casa,676,1256
+2026-12-04,d:central,Central,active_sale,,3796,3796
+2026-12-04,d:central,Central,active_rent,,415,415
+2026-12-04,d:central,Central,asking_price_usd,casa,82832,1325
+2026-12-04,d:central,Central,asking_price_usd,departamento,72000,369
+2026-12-04,d:central,Central,asking_usd_per_m2_built,casa,676,1258
 2026-12-04,d:central,Central,asking_usd_per_m2_built,departamento,1177,59
-2026-12-04,d:central,Central,asking_rent_usd_month,departamento,394,138
-2026-12-04,d:central,Central,asking_rent_usd_month,casa,473,56
+2026-12-04,d:central,Central,asking_rent_usd_month,departamento,394,137
+2026-12-04,d:central,Central,asking_rent_usd_month,casa,473,55
 2026-11-05,c:central:luque,Luque,active_sale,,854,854
 2026-11-05,c:central:luque,Luque,active_rent,,81,81
 2026-11-05,c:central:luque,Luque,asking_price_usd,casa,79783,327
@@ -773,12 +773,12 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:central:luque,Luque,asking_price_usd,departamento,78773,134
 2026-12-03,c:central:luque,Luque,asking_usd_per_m2_built,casa,823,316
 2026-12-03,c:central:luque,Luque,asking_rent_usd_month,departamento,552,45
-2026-12-04,c:central:luque,Luque,active_sale,,841,841
-2026-12-04,c:central:luque,Luque,active_rent,,81,81
-2026-12-04,c:central:luque,Luque,asking_price_usd,casa,78888,330
-2026-12-04,c:central:luque,Luque,asking_price_usd,departamento,78773,134
+2026-12-04,c:central:luque,Luque,active_sale,,840,840
+2026-12-04,c:central:luque,Luque,active_rent,,79,79
+2026-12-04,c:central:luque,Luque,asking_price_usd,casa,79336,330
+2026-12-04,c:central:luque,Luque,asking_price_usd,departamento,78944,132
 2026-12-04,c:central:luque,Luque,asking_usd_per_m2_built,casa,823,315
-2026-12-04,c:central:luque,Luque,asking_rent_usd_month,departamento,552,45
+2026-12-04,c:central:luque,Luque,asking_rent_usd_month,departamento,572,44
 2026-11-05,c:central:lambare,Lambaré,active_sale,,272,272
 2026-11-05,c:central:lambare,Lambaré,active_rent,,27,27
 2026-11-05,c:central:lambare,Lambaré,asking_price_usd,casa,162746,104
@@ -904,11 +904,11 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:central:lambare,Lambaré,asking_price_usd,casa,157776,108
 2026-12-03,c:central:lambare,Lambaré,asking_price_usd,departamento,92410,22
 2026-12-03,c:central:lambare,Lambaré,asking_usd_per_m2_built,casa,637,104
-2026-12-04,c:central:lambare,Lambaré,active_sale,,294,294
+2026-12-04,c:central:lambare,Lambaré,active_sale,,295,295
 2026-12-04,c:central:lambare,Lambaré,active_rent,,24,24
-2026-12-04,c:central:lambare,Lambaré,asking_price_usd,casa,157776,108
+2026-12-04,c:central:lambare,Lambaré,asking_price_usd,casa,157776,109
 2026-12-04,c:central:lambare,Lambaré,asking_price_usd,departamento,92410,22
-2026-12-04,c:central:lambare,Lambaré,asking_usd_per_m2_built,casa,637,104
+2026-12-04,c:central:lambare,Lambaré,asking_usd_per_m2_built,casa,642,105
 2026-11-05,c:central:san-lorenzo,San Lorenzo,active_sale,,387,387
 2026-11-05,c:central:san-lorenzo,San Lorenzo,active_rent,,126,126
 2026-11-05,c:central:san-lorenzo,San Lorenzo,asking_price_usd,casa,118332,151
@@ -1060,11 +1060,11 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:central:san-lorenzo,San Lorenzo,asking_usd_per_m2_built,casa,706,147
 2026-12-03,c:central:san-lorenzo,San Lorenzo,asking_rent_usd_month,departamento,316,42
 2026-12-04,c:central:san-lorenzo,San Lorenzo,active_sale,,369,369
-2026-12-04,c:central:san-lorenzo,San Lorenzo,active_rent,,122,122
+2026-12-04,c:central:san-lorenzo,San Lorenzo,active_rent,,120,120
 2026-12-04,c:central:san-lorenzo,San Lorenzo,asking_price_usd,casa,118332,153
 2026-12-04,c:central:san-lorenzo,San Lorenzo,asking_price_usd,departamento,63266,22
 2026-12-04,c:central:san-lorenzo,San Lorenzo,asking_usd_per_m2_built,casa,698,148
-2026-12-04,c:central:san-lorenzo,San Lorenzo,asking_rent_usd_month,departamento,316,42
+2026-12-04,c:central:san-lorenzo,San Lorenzo,asking_rent_usd_month,departamento,316,41
 2026-11-05,c:central:fernando-de-la-mora,Fernando de la Mora,active_sale,,283,283
 2026-11-05,c:central:fernando-de-la-mora,Fernando de la Mora,active_rent,,51,51
 2026-11-05,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,casa,156356,87
@@ -1216,10 +1216,10 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,casa,769,83
 2026-12-03,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,departamento,1225,21
 2026-12-04,c:central:fernando-de-la-mora,Fernando de la Mora,active_sale,,282,282
-2026-12-04,c:central:fernando-de-la-mora,Fernando de la Mora,active_rent,,56,56
+2026-12-04,c:central:fernando-de-la-mora,Fernando de la Mora,active_rent,,55,55
 2026-12-04,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,casa,156198,86
 2026-12-04,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,departamento,66266,95
-2026-12-04,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,casa,763,84
+2026-12-04,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,casa,738,84
 2026-12-04,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,departamento,1225,21
 2026-11-05,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_sale,,245,245
 2026-11-05,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_rent,,16,16
@@ -1347,7 +1347,7 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,departamento,62897,78
 2026-12-03,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_usd_per_m2_built,casa,567,57
 2026-12-04,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_sale,,256,256
-2026-12-04,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_rent,,13,13
+2026-12-04,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_rent,,14,14
 2026-12-04,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,casa,93088,60
 2026-12-04,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,departamento,62897,78
 2026-12-04,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_usd_per_m2_built,casa,570,58
@@ -1555,7 +1555,7 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:central:nemby,Ñemby,active_rent,,35,35
 2026-12-03,c:central:nemby,Ñemby,asking_price_usd,casa,67055,89
 2026-12-03,c:central:nemby,Ñemby,asking_usd_per_m2_built,casa,642,86
-2026-12-04,c:central:nemby,Ñemby,active_sale,,204,204
+2026-12-04,c:central:nemby,Ñemby,active_sale,,205,205
 2026-12-04,c:central:nemby,Ñemby,active_rent,,35,35
 2026-12-04,c:central:nemby,Ñemby,asking_price_usd,casa,67055,89
 2026-12-04,c:central:nemby,Ñemby,asking_usd_per_m2_built,casa,642,86
@@ -1659,10 +1659,10 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:central:villa-elisa,Villa Elisa,active_rent,,11,11
 2026-12-03,c:central:villa-elisa,Villa Elisa,asking_price_usd,casa,81255,50
 2026-12-03,c:central:villa-elisa,Villa Elisa,asking_usd_per_m2_built,casa,639,50
-2026-12-04,c:central:villa-elisa,Villa Elisa,active_sale,,112,112
+2026-12-04,c:central:villa-elisa,Villa Elisa,active_sale,,113,113
 2026-12-04,c:central:villa-elisa,Villa Elisa,active_rent,,11,11
-2026-12-04,c:central:villa-elisa,Villa Elisa,asking_price_usd,casa,81255,50
-2026-12-04,c:central:villa-elisa,Villa Elisa,asking_usd_per_m2_built,casa,639,50
+2026-12-04,c:central:villa-elisa,Villa Elisa,asking_price_usd,casa,83621,51
+2026-12-04,c:central:villa-elisa,Villa Elisa,asking_usd_per_m2_built,casa,647,51
 2026-11-05,c:central:limpio,Limpio,active_sale,,246,246
 2026-11-05,c:central:limpio,Limpio,active_rent,,5,5
 2026-11-05,c:central:limpio,Limpio,asking_price_usd,casa,52460,96
@@ -1867,7 +1867,7 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:central:aregua,Areguá,active_rent,,2,2
 2026-12-03,c:central:aregua,Areguá,asking_price_usd,casa,81255,34
 2026-12-03,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,705,31
-2026-12-04,c:central:aregua,Areguá,active_sale,,147,147
+2026-12-04,c:central:aregua,Areguá,active_sale,,148,148
 2026-12-04,c:central:aregua,Areguá,active_rent,,2,2
 2026-12-04,c:central:aregua,Areguá,asking_price_usd,casa,81255,34
 2026-12-04,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,705,31
@@ -2617,13 +2617,13 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,d:itapua,Itapúa,asking_usd_per_m2_built,departamento,1121,27
 2026-12-03,d:itapua,Itapúa,asking_rent_usd_month,departamento,394,51
 2026-12-03,d:itapua,Itapúa,asking_rent_usd_month,casa,710,23
-2026-12-04,d:itapua,Itapúa,active_sale,,1431,1431
+2026-12-04,d:itapua,Itapúa,active_sale,,1429,1429
 2026-12-04,d:itapua,Itapúa,active_rent,,138,138
 2026-12-04,d:itapua,Itapúa,asking_price_usd,casa,110000,257
 2026-12-04,d:itapua,Itapúa,asking_price_usd,departamento,90000,145
 2026-12-04,d:itapua,Itapúa,asking_usd_per_m2_built,casa,669,225
 2026-12-04,d:itapua,Itapúa,asking_usd_per_m2_built,departamento,1121,27
-2026-12-04,d:itapua,Itapúa,asking_rent_usd_month,departamento,394,51
+2026-12-04,d:itapua,Itapúa,asking_rent_usd_month,departamento,394,52
 2026-12-04,d:itapua,Itapúa,asking_rent_usd_month,casa,710,23
 2026-11-05,c:itapua:encarnacion,Encarnación,active_sale,,689,689
 2026-11-05,c:itapua:encarnacion,Encarnación,active_rent,,98,98
@@ -2800,13 +2800,13 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,casa,686,121
 2026-12-03,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,departamento,1121,27
 2026-12-03,c:itapua:encarnacion,Encarnación,asking_rent_usd_month,departamento,394,49
-2026-12-04,c:itapua:encarnacion,Encarnación,active_sale,,692,692
+2026-12-04,c:itapua:encarnacion,Encarnación,active_sale,,690,690
 2026-12-04,c:itapua:encarnacion,Encarnación,active_rent,,98,98
 2026-12-04,c:itapua:encarnacion,Encarnación,asking_price_usd,casa,126221,134
 2026-12-04,c:itapua:encarnacion,Encarnación,asking_price_usd,departamento,90000,143
 2026-12-04,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,casa,686,121
 2026-12-04,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,departamento,1121,27
-2026-12-04,c:itapua:encarnacion,Encarnación,asking_rent_usd_month,departamento,394,49
+2026-12-04,c:itapua:encarnacion,Encarnación,asking_rent_usd_month,departamento,394,50
 2026-11-05,c:itapua:san-juan-del-parana,San Juan del Paraná,active_sale,,141,141
 2026-11-05,c:itapua:san-juan-del-parana,San Juan del Paraná,active_rent,,4,4
 2026-11-06,c:itapua:san-juan-del-parana,San Juan del Paraná,active_sale,,143,143
@@ -3061,12 +3061,12 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,d:alto-parana,Alto Paraná,asking_price_usd,departamento,90000,99
 2026-12-03,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,casa,656,202
 2026-12-03,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,departamento,1770,35
-2026-12-04,d:alto-parana,Alto Paraná,active_sale,,905,905
+2026-12-04,d:alto-parana,Alto Paraná,active_sale,,903,903
 2026-12-04,d:alto-parana,Alto Paraná,active_rent,,55,55
-2026-12-04,d:alto-parana,Alto Paraná,asking_price_usd,casa,120000,222
+2026-12-04,d:alto-parana,Alto Paraná,asking_price_usd,casa,120000,221
 2026-12-04,d:alto-parana,Alto Paraná,asking_price_usd,departamento,89500,102
-2026-12-04,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,casa,656,202
-2026-12-04,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,departamento,1770,35
+2026-12-04,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,casa,655,201
+2026-12-04,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,departamento,1727,38
 2026-11-05,c:alto-parana:ciudad-del-este,Ciudad del Este,active_sale,,400,400
 2026-11-05,c:alto-parana:ciudad-del-este,Ciudad del Este,active_rent,,30,30
 2026-11-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,casa,123110,102
@@ -3217,12 +3217,12 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,departamento,89000,91
 2026-12-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,723,97
 2026-12-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1797,34
-2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,active_sale,,433,433
+2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,active_sale,,430,430
 2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,active_rent,,32,32
-2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,casa,126221,105
+2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,casa,126221,104
 2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,departamento,89000,94
-2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,723,97
-2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1797,34
+2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,719,96
+2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1728,37
 2026-11-05,c:alto-parana:hernandarias,Hernandarias,active_sale,,137,137
 2026-11-05,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7
 2026-11-05,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,100000,44
@@ -3507,7 +3507,7 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-04,d:cordillera,Cordillera,active_sale,,797,797
 2026-12-04,d:cordillera,Cordillera,active_rent,,46,46
 2026-12-04,d:cordillera,Cordillera,asking_price_usd,casa,173553,149
-2026-12-04,d:cordillera,Cordillera,asking_usd_per_m2_built,casa,850,131
+2026-12-04,d:cordillera,Cordillera,asking_usd_per_m2_built,casa,847,130
 2026-12-04,d:cordillera,Cordillera,asking_rent_usd_month,casa,1144,30
 2026-11-05,c:cordillera:san-bernardino,San Bernardino,active_sale,,335,335
 2026-11-05,c:cordillera:san-bernardino,San Bernardino,active_rent,,25,25
@@ -3949,7 +3949,7 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-02,d:presidente-hayes,Presidente Hayes,active_rent,,1,1
 2026-12-03,d:presidente-hayes,Presidente Hayes,active_sale,,151,151
 2026-12-03,d:presidente-hayes,Presidente Hayes,active_rent,,1,1
-2026-12-04,d:presidente-hayes,Presidente Hayes,active_sale,,151,151
+2026-12-04,d:presidente-hayes,Presidente Hayes,active_sale,,150,150
 2026-12-04,d:presidente-hayes,Presidente Hayes,active_rent,,1,1
 2026-11-05,d:paraguari,Paraguarí,active_sale,,102,102
 2026-11-05,d:paraguari,Paraguarí,active_rent,,2,2
@@ -4209,7 +4209,7 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-02,d:san-pedro,San Pedro,active_rent,,0,0
 2026-12-03,d:san-pedro,San Pedro,active_sale,,34,34
 2026-12-03,d:san-pedro,San Pedro,active_rent,,0,0
-2026-12-04,d:san-pedro,San Pedro,active_sale,,34,34
+2026-12-04,d:san-pedro,San Pedro,active_sale,,33,33
 2026-12-04,d:san-pedro,San Pedro,active_rent,,0,0
 2026-11-05,d:caazapa,Caazapá,active_sale,,25,25
 2026-11-05,d:caazapa,Caazapá,active_rent,,5,5
@@ -4313,7 +4313,7 @@ date,market_id,market,metric,property_kind,value,n
 2026-12-02,d:concepcion,Concepción,active_rent,,0,0
 2026-12-03,d:concepcion,Concepción,active_sale,,20,20
 2026-12-03,d:concepcion,Concepción,active_rent,,0,0
-2026-12-04,d:concepcion,Concepción,active_sale,,20,20
+2026-12-04,d:concepcion,Concepción,active_sale,,19,19
 2026-12-04,d:concepcion,Concepción,active_rent,,0,0
 2026-11-05,d:canindeyu,Canindeyú,active_sale,,18,18
 2026-11-05,d:canindeyu,Canindeyú,active_rent,,1,1
