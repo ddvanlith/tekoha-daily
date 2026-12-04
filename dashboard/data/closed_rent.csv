@@ -15,7 +15,7 @@ py,Paraguay,month,casa,PYG,2026-08-01,40,3350000,561
 py,Paraguay,month,casa,PYG,2026-09-01,62,3500000,590
 py,Paraguay,month,casa,PYG,2026-10-01,44,3450000,596
 py,Paraguay,month,casa,PYG,2026-11-01,43,3500000,556
-py,Paraguay,month,casa,PYG,2026-12-01,1,,
+py,Paraguay,month,casa,PYG,2026-12-01,2,,
 py,Paraguay,month,departamento,PYG,2025-08-01,15,,
 py,Paraguay,month,departamento,PYG,2025-09-01,87,3500000,489
 py,Paraguay,month,departamento,PYG,2025-10-01,72,3000000,425
@@ -31,7 +31,7 @@ py,Paraguay,month,departamento,PYG,2026-07-01,109,3660000,605
 py,Paraguay,month,departamento,PYG,2026-08-01,80,4150000,695
 py,Paraguay,month,departamento,PYG,2026-09-01,82,3650000,616
 py,Paraguay,month,departamento,PYG,2026-10-01,91,4000000,691
-py,Paraguay,month,departamento,PYG,2026-11-01,66,3649500,580
+py,Paraguay,month,departamento,PYG,2026-11-01,69,3800000,604
 py,Paraguay,month,departamento,PYG,2026-12-01,2,,
 py,Paraguay,month,duplex,PYG,2025-08-01,6,,
 py,Paraguay,month,duplex,PYG,2025-09-01,17,,
@@ -64,18 +64,19 @@ py,Paraguay,month,departamento,USD,2026-09-01,2,,
 py,Paraguay,month,departamento,USD,2026-10-01,5,,
 py,Paraguay,month,casa,USD,2025-11-01,2,,
 py,Paraguay,month,casa,USD,2026-08-01,1,,
+py,Paraguay,month,casa,USD,2026-12-01,1,,
 py,Paraguay,quarter,casa,PYG,2025-07-01,50,3000000,417
 py,Paraguay,quarter,casa,PYG,2025-10-01,109,3000000,433
 py,Paraguay,quarter,casa,PYG,2026-01-01,146,3500000,533
 py,Paraguay,quarter,casa,PYG,2026-04-01,134,3500000,565
 py,Paraguay,quarter,casa,PYG,2026-07-01,146,3500000,585
-py,Paraguay,quarter,casa,PYG,2026-10-01,88,3500000,579
+py,Paraguay,quarter,casa,PYG,2026-10-01,89,3500000,578
 py,Paraguay,quarter,departamento,PYG,2025-07-01,102,3500000,487
 py,Paraguay,quarter,departamento,PYG,2025-10-01,245,3500000,505
 py,Paraguay,quarter,departamento,PYG,2026-01-01,314,3562500,542
 py,Paraguay,quarter,departamento,PYG,2026-04-01,274,3500000,565
 py,Paraguay,quarter,departamento,PYG,2026-07-01,271,3750000,627
-py,Paraguay,quarter,departamento,PYG,2026-10-01,159,3800000,628
+py,Paraguay,quarter,departamento,PYG,2026-10-01,162,3850000,636
 py,Paraguay,quarter,departamento,USD,2025-07-01,3,,
 py,Paraguay,quarter,departamento,USD,2025-10-01,4,,
 py,Paraguay,quarter,departamento,USD,2026-01-01,6,,
@@ -90,6 +91,7 @@ py,Paraguay,quarter,duplex,PYG,2026-07-01,48,4000000,668
 py,Paraguay,quarter,duplex,PYG,2026-10-01,27,4500000,744
 py,Paraguay,quarter,casa,USD,2025-10-01,2,,
 py,Paraguay,quarter,casa,USD,2026-07-01,1,,
+py,Paraguay,quarter,casa,USD,2026-10-01,1,,
 d:asuncion,Asunción,month,casa,PYG,2025-08-01,2,,
 d:asuncion,Asunción,month,casa,PYG,2025-09-01,12,,
 d:asuncion,Asunción,month,casa,PYG,2025-10-01,9,,
@@ -106,6 +108,7 @@ d:asuncion,Asunción,month,casa,PYG,2026-08-01,9,,
 d:asuncion,Asunción,month,casa,PYG,2026-09-01,16,,
 d:asuncion,Asunción,month,casa,PYG,2026-10-01,9,,
 d:asuncion,Asunción,month,casa,PYG,2026-11-01,8,,
+d:asuncion,Asunción,month,casa,PYG,2026-12-01,1,,
 d:asuncion,Asunción,month,departamento,PYG,2025-08-01,11,,
 d:asuncion,Asunción,month,departamento,PYG,2025-09-01,47,4000000,559
 d:asuncion,Asunción,month,departamento,PYG,2025-10-01,39,4000000,567
@@ -153,12 +156,13 @@ d:asuncion,Asunción,month,departamento,USD,2026-09-01,2,,
 d:asuncion,Asunción,month,departamento,USD,2026-10-01,5,,
 d:asuncion,Asunción,month,casa,USD,2025-11-01,2,,
 d:asuncion,Asunción,month,casa,USD,2026-08-01,1,,
+d:asuncion,Asunción,month,casa,USD,2026-12-01,1,,
 d:asuncion,Asunción,quarter,casa,PYG,2025-07-01,14,,
 d:asuncion,Asunción,quarter,casa,PYG,2025-10-01,23,5500000,793
 d:asuncion,Asunción,quarter,casa,PYG,2026-01-01,18,,
 d:asuncion,Asunción,quarter,casa,PYG,2026-04-01,24,4250000,686
 d:asuncion,Asunción,quarter,casa,PYG,2026-07-01,35,5500000,919
-d:asuncion,Asunción,quarter,casa,PYG,2026-10-01,17,,
+d:asuncion,Asunción,quarter,casa,PYG,2026-10-01,18,,
 d:asuncion,Asunción,quarter,departamento,PYG,2025-07-01,58,4000000,556
 d:asuncion,Asunción,quarter,departamento,PYG,2025-10-01,146,4500000,649
 d:asuncion,Asunción,quarter,departamento,PYG,2026-01-01,192,4447750,677
@@ -179,6 +183,7 @@ d:asuncion,Asunción,quarter,duplex,PYG,2026-07-01,8,,
 d:asuncion,Asunción,quarter,duplex,PYG,2026-10-01,3,,
 d:asuncion,Asunción,quarter,casa,USD,2025-10-01,2,,
 d:asuncion,Asunción,quarter,casa,USD,2026-07-01,1,,
+d:asuncion,Asunción,quarter,casa,USD,2026-10-01,1,,
 d:central,Central,month,casa,PYG,2025-08-01,5,,
 d:central,Central,month,casa,PYG,2025-09-01,14,,
 d:central,Central,month,casa,PYG,2025-10-01,13,,
@@ -855,7 +860,7 @@ d:alto-parana,Alto Paraná,month,departamento,PYG,2026-05-01,4,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2026-06-01,4,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2026-07-01,2,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2026-09-01,4,,
-d:alto-parana,Alto Paraná,month,departamento,PYG,2026-11-01,1,,
+d:alto-parana,Alto Paraná,month,departamento,PYG,2026-11-01,4,,
 d:alto-parana,Alto Paraná,month,duplex,PYG,2025-09-01,1,,
 d:alto-parana,Alto Paraná,month,duplex,PYG,2025-12-01,2,,
 d:alto-parana,Alto Paraná,month,duplex,PYG,2026-01-01,1,,
@@ -874,7 +879,7 @@ d:alto-parana,Alto Paraná,quarter,departamento,PYG,2025-10-01,2,,
 d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-01-01,14,,
 d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-04-01,15,,
 d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-07-01,6,,
-d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-10-01,1,,
+d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-10-01,4,,
 d:alto-parana,Alto Paraná,quarter,duplex,PYG,2025-07-01,1,,
 d:alto-parana,Alto Paraná,quarter,duplex,PYG,2025-10-01,2,,
 d:alto-parana,Alto Paraná,quarter,duplex,PYG,2026-01-01,4,,
@@ -890,7 +895,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-05-01,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-06-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-07-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-09-01,4,,
-c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-11-01,1,,
+c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-11-01,4,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,duplex,PYG,2025-09-01,1,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,duplex,PYG,2026-01-01,1,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,duplex,PYG,2026-03-01,1,,
@@ -913,7 +918,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2025-10-0
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-01-01,9,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-04-01,12,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-07-01,6,,
-c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-10-01,1,,
+c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-10-01,4,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,duplex,PYG,2025-07-01,1,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,duplex,PYG,2026-01-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,duplex,PYG,2026-04-01,1,,
