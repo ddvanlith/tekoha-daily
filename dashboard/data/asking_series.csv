@@ -192,11 +192,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,departamento,86952,46,remax uprop cb psir prestige
 2026-09-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,182,remax uprop cb psir prestige
 2026-09-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,752,96,remax uprop cb psir prestige
-2026-09-23,c:alto-parana:hernandarias,Hernandarias,active_sale,,163,163,remax uprop cb psir prestige
-2026-09-23,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-23,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax uprop cb psir prestige
-2026-09-23,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,55678,87,remax uprop cb psir prestige
-2026-09-23,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,45,remax uprop cb psir prestige
+2026-09-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,163,163,remax uprop cb psir prestige
+2026-09-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax uprop cb psir prestige
+2026-09-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,55678,87,remax uprop cb psir prestige
+2026-09-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,45,remax uprop cb psir prestige
 2026-09-23,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,110,110,remax uprop cb psir prestige
 2026-09-23,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,3,3,remax uprop cb psir prestige
 2026-09-23,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25730,90,remax uprop cb psir prestige
@@ -435,11 +435,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,185,remax uprop cb psir prestige
 2026-09-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,768,99,remax uprop cb psir prestige
 2026-09-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1562,24,remax uprop cb psir prestige
-2026-09-24,c:alto-parana:hernandarias,Hernandarias,active_sale,,168,168,remax uprop cb psir prestige
-2026-09-24,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-24,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax uprop cb psir prestige
-2026-09-24,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,56106,92,remax uprop cb psir prestige
-2026-09-24,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,45,remax uprop cb psir prestige
+2026-09-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,168,168,remax uprop cb psir prestige
+2026-09-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax uprop cb psir prestige
+2026-09-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,56106,92,remax uprop cb psir prestige
+2026-09-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,45,remax uprop cb psir prestige
 2026-09-24,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,112,112,remax uprop cb psir prestige
 2026-09-24,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,3,3,remax uprop cb psir prestige
 2026-09-24,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26577,92,remax uprop cb psir prestige
@@ -653,11 +653,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,83129,178,remax uprop cb psir prestige
 2026-09-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,754,94,remax uprop cb psir prestige
 2026-09-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1525,23,remax uprop cb psir prestige
-2026-09-25,c:alto-parana:hernandarias,Hernandarias,active_sale,,161,161,remax uprop cb psir prestige
-2026-09-25,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-25,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,112637,52,remax uprop cb psir prestige
-2026-09-25,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,56833,87,remax uprop cb psir prestige
-2026-09-25,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,583,46,remax uprop cb psir prestige
+2026-09-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,161,161,remax uprop cb psir prestige
+2026-09-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,112637,52,remax uprop cb psir prestige
+2026-09-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,56833,87,remax uprop cb psir prestige
+2026-09-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,583,46,remax uprop cb psir prestige
 2026-09-25,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,108,108,remax uprop cb psir prestige
 2026-09-25,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax uprop cb psir prestige
 2026-09-25,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26296,87,remax uprop cb psir prestige
@@ -888,11 +888,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,81706,179,remax uprop cb psir prestige
 2026-09-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,755,94,remax uprop cb psir prestige
 2026-09-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1525,23,remax uprop cb psir prestige
-2026-09-26,c:alto-parana:hernandarias,Hernandarias,active_sale,,161,161,remax uprop cb psir prestige
-2026-09-26,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-26,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,112822,52,remax uprop cb psir prestige
-2026-09-26,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,57024,87,remax uprop cb psir prestige
-2026-09-26,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,584,46,remax uprop cb psir prestige
+2026-09-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,161,161,remax uprop cb psir prestige
+2026-09-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,112822,52,remax uprop cb psir prestige
+2026-09-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,57024,87,remax uprop cb psir prestige
+2026-09-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,584,46,remax uprop cb psir prestige
 2026-09-26,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,108,108,remax uprop cb psir prestige
 2026-09-26,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax uprop cb psir prestige
 2026-09-26,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26384,87,remax uprop cb psir prestige
@@ -1123,11 +1123,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,81706,179,remax uprop cb psir prestige
 2026-09-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,93,remax uprop cb psir prestige
 2026-09-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1750,30,remax uprop cb psir prestige
-2026-09-27,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax uprop cb psir prestige
-2026-09-27,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-27,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax uprop cb psir prestige
-2026-09-27,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,57024,87,remax uprop cb psir prestige
-2026-09-27,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,567,45,remax uprop cb psir prestige
+2026-09-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax uprop cb psir prestige
+2026-09-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax uprop cb psir prestige
+2026-09-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,57024,87,remax uprop cb psir prestige
+2026-09-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,567,45,remax uprop cb psir prestige
 2026-09-27,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,108,108,remax uprop cb psir prestige
 2026-09-27,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax uprop cb psir prestige
 2026-09-27,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26384,87,remax uprop cb psir prestige
@@ -1358,11 +1358,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80853,178,remax uprop cb psir prestige
 2026-09-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,93,remax uprop cb psir prestige
 2026-09-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1738,28,remax uprop cb psir prestige
-2026-09-28,c:alto-parana:hernandarias,Hernandarias,active_sale,,159,159,remax uprop cb psir prestige
-2026-09-28,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-28,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,112822,52,remax uprop cb psir prestige
-2026-09-28,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,57024,87,remax uprop cb psir prestige
-2026-09-28,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,584,46,remax uprop cb psir prestige
+2026-09-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,159,159,remax uprop cb psir prestige
+2026-09-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,112822,52,remax uprop cb psir prestige
+2026-09-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,57024,87,remax uprop cb psir prestige
+2026-09-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,584,46,remax uprop cb psir prestige
 2026-09-28,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,108,108,remax uprop cb psir prestige
 2026-09-28,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax uprop cb psir prestige
 2026-09-28,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26384,87,remax uprop cb psir prestige
@@ -1593,11 +1593,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80853,178,remax uprop cb psir prestige
 2026-09-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,93,remax uprop cb psir prestige
 2026-09-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1738,28,remax uprop cb psir prestige
-2026-09-29,c:alto-parana:hernandarias,Hernandarias,active_sale,,159,159,remax uprop cb psir prestige
-2026-09-29,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-29,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,112822,52,remax uprop cb psir prestige
-2026-09-29,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,57024,87,remax uprop cb psir prestige
-2026-09-29,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,584,46,remax uprop cb psir prestige
+2026-09-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,159,159,remax uprop cb psir prestige
+2026-09-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,112822,52,remax uprop cb psir prestige
+2026-09-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,57024,87,remax uprop cb psir prestige
+2026-09-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,584,46,remax uprop cb psir prestige
 2026-09-29,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,108,108,remax uprop cb psir prestige
 2026-09-29,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax uprop cb psir prestige
 2026-09-29,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26384,87,remax uprop cb psir prestige
@@ -1828,11 +1828,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-01,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,82446,177,remax uprop cb psir prestige
 2026-10-01,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,95,remax uprop cb psir prestige
 2026-10-01,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1663,26,remax uprop cb psir prestige
-2026-10-01,c:alto-parana:hernandarias,Hernandarias,active_sale,,158,158,remax uprop cb psir prestige
-2026-10-01,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax uprop cb psir prestige
-2026-10-01,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,111645,53,remax uprop cb psir prestige
-2026-10-01,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50670,85,remax uprop cb psir prestige
-2026-10-01,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,573,47,remax uprop cb psir prestige
+2026-10-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,158,158,remax uprop cb psir prestige
+2026-10-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax uprop cb psir prestige
+2026-10-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,111645,53,remax uprop cb psir prestige
+2026-10-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50670,85,remax uprop cb psir prestige
+2026-10-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,573,47,remax uprop cb psir prestige
 2026-10-01,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,107,107,remax uprop cb psir prestige
 2026-10-01,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax uprop cb psir prestige
 2026-10-01,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26194,86,remax uprop cb psir prestige
@@ -2061,11 +2061,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,85000,177,remax uprop cb psir prestige
 2026-10-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,95,remax uprop cb psir prestige
 2026-10-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1663,26,remax uprop cb psir prestige
-2026-10-02,c:alto-parana:hernandarias,Hernandarias,active_sale,,159,159,remax uprop cb psir prestige
-2026-10-02,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax uprop cb psir prestige
-2026-10-02,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,111094,53,remax uprop cb psir prestige
-2026-10-02,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50210,86,remax uprop cb psir prestige
-2026-10-02,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,570,47,remax uprop cb psir prestige
+2026-10-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,159,159,remax uprop cb psir prestige
+2026-10-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax uprop cb psir prestige
+2026-10-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,111094,53,remax uprop cb psir prestige
+2026-10-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50210,86,remax uprop cb psir prestige
+2026-10-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,570,47,remax uprop cb psir prestige
 2026-10-02,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax uprop cb psir prestige
 2026-10-02,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax uprop cb psir prestige
 2026-10-02,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25637,85,remax uprop cb psir prestige
@@ -2307,11 +2307,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,83383,178,remax infocasas uprop cb psir prestige
 2026-10-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,95,remax infocasas uprop cb psir prestige
 2026-10-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,25,remax infocasas uprop cb psir prestige
-2026-10-03,c:alto-parana:hernandarias,Hernandarias,active_sale,,159,159,remax infocasas uprop cb psir prestige
-2026-10-03,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-03,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,110726,53,remax infocasas uprop cb psir prestige
-2026-10-03,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50126,86,remax infocasas uprop cb psir prestige
-2026-10-03,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,568,47,remax infocasas uprop cb psir prestige
+2026-10-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,159,159,remax infocasas uprop cb psir prestige
+2026-10-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,110726,53,remax infocasas uprop cb psir prestige
+2026-10-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50126,86,remax infocasas uprop cb psir prestige
+2026-10-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,568,47,remax infocasas uprop cb psir prestige
 2026-10-03,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-03,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-03,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25552,85,remax infocasas uprop cb psir prestige
@@ -2548,11 +2548,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,83383,178,remax infocasas uprop cb psir prestige
 2026-10-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,95,remax infocasas uprop cb psir prestige
 2026-10-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,26,remax infocasas uprop cb psir prestige
-2026-10-04,c:alto-parana:hernandarias,Hernandarias,active_sale,,158,158,remax infocasas uprop cb psir prestige
-2026-10-04,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-04,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,110726,53,remax infocasas uprop cb psir prestige
-2026-10-04,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50126,86,remax infocasas uprop cb psir prestige
-2026-10-04,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,568,47,remax infocasas uprop cb psir prestige
+2026-10-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,158,158,remax infocasas uprop cb psir prestige
+2026-10-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,110726,53,remax infocasas uprop cb psir prestige
+2026-10-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50126,86,remax infocasas uprop cb psir prestige
+2026-10-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,568,47,remax infocasas uprop cb psir prestige
 2026-10-04,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-04,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-04,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25552,85,remax infocasas uprop cb psir prestige
@@ -2811,11 +2811,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,85000,178,remax infocasas uprop cb psir prestige
 2026-10-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,95,remax infocasas uprop cb psir prestige
 2026-10-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1635,28,remax infocasas uprop cb psir prestige
-2026-10-05,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
-2026-10-05,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-05,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,110726,53,remax infocasas uprop cb psir prestige
-2026-10-05,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50253,85,remax infocasas uprop cb psir prestige
-2026-10-05,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,568,47,remax infocasas uprop cb psir prestige
+2026-10-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
+2026-10-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,110726,53,remax infocasas uprop cb psir prestige
+2026-10-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50253,85,remax infocasas uprop cb psir prestige
+2026-10-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,568,47,remax infocasas uprop cb psir prestige
 2026-10-05,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-05,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-05,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25552,85,remax infocasas uprop cb psir prestige
@@ -3048,11 +3048,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,85000,179,remax infocasas uprop cb psir prestige
 2026-10-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,95,remax infocasas uprop cb psir prestige
 2026-10-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1599,27,remax infocasas uprop cb psir prestige
-2026-10-06,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
-2026-10-06,c:alto-parana:hernandarias,Hernandarias,active_rent,,9,9,remax infocasas uprop cb psir prestige
-2026-10-06,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,110726,53,remax infocasas uprop cb psir prestige
-2026-10-06,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50253,85,remax infocasas uprop cb psir prestige
-2026-10-06,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,568,47,remax infocasas uprop cb psir prestige
+2026-10-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
+2026-10-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,9,9,remax infocasas uprop cb psir prestige
+2026-10-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,110726,53,remax infocasas uprop cb psir prestige
+2026-10-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50253,85,remax infocasas uprop cb psir prestige
+2026-10-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,568,47,remax infocasas uprop cb psir prestige
 2026-10-06,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-06,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-06,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25552,85,remax infocasas uprop cb psir prestige
@@ -3290,11 +3290,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,85000,180,remax infocasas uprop cb psir prestige
 2026-10-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,95,remax infocasas uprop cb psir prestige
 2026-10-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1599,27,remax infocasas uprop cb psir prestige
-2026-10-07,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
-2026-10-07,c:alto-parana:hernandarias,Hernandarias,active_rent,,9,9,remax infocasas uprop cb psir prestige
-2026-10-07,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,111402,53,remax infocasas uprop cb psir prestige
-2026-10-07,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50559,85,remax infocasas uprop cb psir prestige
-2026-10-07,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,571,47,remax infocasas uprop cb psir prestige
+2026-10-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
+2026-10-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,9,9,remax infocasas uprop cb psir prestige
+2026-10-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,111402,53,remax infocasas uprop cb psir prestige
+2026-10-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50559,85,remax infocasas uprop cb psir prestige
+2026-10-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,571,47,remax infocasas uprop cb psir prestige
 2026-10-07,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-07,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-07,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25708,85,remax infocasas uprop cb psir prestige
@@ -3533,11 +3533,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,84202,180,remax infocasas uprop cb psir prestige
 2026-10-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,753,95,remax infocasas uprop cb psir prestige
 2026-10-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1562,26,remax infocasas uprop cb psir prestige
-2026-10-08,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,remax infocasas uprop cb psir prestige
-2026-10-08,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-08,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,113972,52,remax infocasas uprop cb psir prestige
-2026-10-08,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,51259,85,remax infocasas uprop cb psir prestige
-2026-10-08,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,579,47,remax infocasas uprop cb psir prestige
+2026-10-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,remax infocasas uprop cb psir prestige
+2026-10-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,113972,52,remax infocasas uprop cb psir prestige
+2026-10-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,51259,85,remax infocasas uprop cb psir prestige
+2026-10-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,579,47,remax infocasas uprop cb psir prestige
 2026-10-08,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-08,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-08,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26498,86,remax infocasas uprop cb psir prestige
@@ -3776,11 +3776,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-09,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,84694,180,remax infocasas uprop cb psir prestige
 2026-10-09,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,762,96,remax infocasas uprop cb psir prestige
 2026-10-09,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1599,27,remax infocasas uprop cb psir prestige
-2026-10-09,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
-2026-10-09,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-09,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,114637,52,remax infocasas uprop cb psir prestige
-2026-10-09,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50932,86,remax infocasas uprop cb psir prestige
-2026-10-09,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir prestige
+2026-10-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
+2026-10-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,114637,52,remax infocasas uprop cb psir prestige
+2026-10-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50932,86,remax infocasas uprop cb psir prestige
+2026-10-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir prestige
 2026-10-09,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-09,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-09,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26811,86,remax infocasas uprop cb psir prestige
@@ -4019,11 +4019,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,84692,180,remax infocasas uprop cb psir prestige
 2026-10-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,762,97,remax infocasas uprop cb psir prestige
 2026-10-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1562,26,remax infocasas uprop cb psir prestige
-2026-10-10,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
-2026-10-10,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-10,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,114636,52,remax infocasas uprop cb psir prestige
-2026-10-10,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50931,86,remax infocasas uprop cb psir prestige
-2026-10-10,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir prestige
+2026-10-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
+2026-10-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,114636,52,remax infocasas uprop cb psir prestige
+2026-10-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50931,86,remax infocasas uprop cb psir prestige
+2026-10-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir prestige
 2026-10-10,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-10,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-10,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26370,86,remax infocasas uprop cb psir prestige
@@ -4262,11 +4262,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,84692,180,remax infocasas uprop cb psir prestige
 2026-10-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,765,96,remax infocasas uprop cb psir prestige
 2026-10-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1599,27,remax infocasas uprop cb psir prestige
-2026-10-11,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
-2026-10-11,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-11,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,114636,52,remax infocasas uprop cb psir prestige
-2026-10-11,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50931,86,remax infocasas uprop cb psir prestige
-2026-10-11,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir prestige
+2026-10-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,remax infocasas uprop cb psir prestige
+2026-10-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,114636,52,remax infocasas uprop cb psir prestige
+2026-10-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50931,86,remax infocasas uprop cb psir prestige
+2026-10-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir prestige
 2026-10-11,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-11,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-11,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26370,86,remax infocasas uprop cb psir prestige
@@ -4505,11 +4505,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-12,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,82192,180,remax infocasas uprop cb psir prestige
 2026-10-12,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,765,96,remax infocasas uprop cb psir prestige
 2026-10-12,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1562,26,remax infocasas uprop cb psir prestige
-2026-10-12,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,remax infocasas uprop cb psir prestige
-2026-10-12,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-12,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,114636,52,remax infocasas uprop cb psir prestige
-2026-10-12,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50000,85,remax infocasas uprop cb psir prestige
-2026-10-12,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir prestige
+2026-10-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,remax infocasas uprop cb psir prestige
+2026-10-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,114636,52,remax infocasas uprop cb psir prestige
+2026-10-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50000,85,remax infocasas uprop cb psir prestige
+2026-10-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir prestige
 2026-10-12,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-12,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-12,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26370,86,remax infocasas uprop cb psir prestige
@@ -4748,11 +4748,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-13,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,78000,169,remax infocasas uprop cb psir prestige
 2026-10-13,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,756,91,remax infocasas uprop cb psir prestige
 2026-10-13,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1670,25,remax infocasas uprop cb psir prestige
-2026-10-13,c:alto-parana:hernandarias,Hernandarias,active_sale,,137,137,remax infocasas uprop cb psir prestige
-2026-10-13,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-13,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,98098,44,remax infocasas uprop cb psir prestige
-2026-10-13,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,43726,76,remax infocasas uprop cb psir prestige
-2026-10-13,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,510,41,remax infocasas uprop cb psir prestige
+2026-10-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,137,137,remax infocasas uprop cb psir prestige
+2026-10-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,98098,44,remax infocasas uprop cb psir prestige
+2026-10-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,43726,76,remax infocasas uprop cb psir prestige
+2026-10-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,510,41,remax infocasas uprop cb psir prestige
 2026-10-13,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-13,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-13,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26235,86,remax infocasas uprop cb psir prestige
@@ -4988,11 +4988,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-14,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,82062,180,remax infocasas uprop cb psir prestige
 2026-10-14,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,759,96,remax infocasas uprop cb psir prestige
 2026-10-14,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,27,remax infocasas uprop cb psir prestige
-2026-10-14,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,remax infocasas uprop cb psir prestige
-2026-10-14,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
-2026-10-14,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,114458,52,remax infocasas uprop cb psir prestige
-2026-10-14,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50000,85,remax infocasas uprop cb psir prestige
-2026-10-14,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,584,47,remax infocasas uprop cb psir prestige
+2026-10-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,remax infocasas uprop cb psir prestige
+2026-10-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir prestige
+2026-10-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,114458,52,remax infocasas uprop cb psir prestige
+2026-10-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50000,85,remax infocasas uprop cb psir prestige
+2026-10-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,584,47,remax infocasas uprop cb psir prestige
 2026-10-14,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir prestige
 2026-10-14,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir prestige
 2026-10-14,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26288,86,remax infocasas uprop cb psir prestige
@@ -5231,11 +5231,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-15,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,179,remax infocasas uprop cb psir
 2026-10-15,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,760,96,remax infocasas uprop cb psir
 2026-10-15,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,27,remax infocasas uprop cb psir
-2026-10-15,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,remax infocasas uprop cb psir
-2026-10-15,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-15,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,114525,52,remax infocasas uprop cb psir
-2026-10-15,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50000,85,remax infocasas uprop cb psir
-2026-10-15,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,585,47,remax infocasas uprop cb psir
+2026-10-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,remax infocasas uprop cb psir
+2026-10-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,114525,52,remax infocasas uprop cb psir
+2026-10-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50000,85,remax infocasas uprop cb psir
+2026-10-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,585,47,remax infocasas uprop cb psir
 2026-10-15,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,105,105,remax infocasas uprop cb psir
 2026-10-15,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-15,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26319,86,remax infocasas uprop cb psir
@@ -5473,11 +5473,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-16,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,179,remax infocasas uprop cb psir
 2026-10-16,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,759,96,remax infocasas uprop cb psir
 2026-10-16,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,28,remax infocasas uprop cb psir
-2026-10-16,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
-2026-10-16,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-16,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-16,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50000,85,remax infocasas uprop cb psir
-2026-10-16,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,592,46,remax infocasas uprop cb psir
+2026-10-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
+2026-10-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50000,85,remax infocasas uprop cb psir
+2026-10-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,592,46,remax infocasas uprop cb psir
 2026-10-16,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,105,105,remax infocasas uprop cb psir
 2026-10-16,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-16,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26261,86,remax infocasas uprop cb psir
@@ -5715,11 +5715,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-17,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,179,remax infocasas uprop cb psir
 2026-10-17,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,751,98,remax infocasas uprop cb psir
 2026-10-17,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1738,26,remax infocasas uprop cb psir
-2026-10-17,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
-2026-10-17,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-17,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-17,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50571,84,remax infocasas uprop cb psir
-2026-10-17,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
+2026-10-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
+2026-10-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50571,84,remax infocasas uprop cb psir
+2026-10-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
 2026-10-17,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir
 2026-10-17,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-17,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26005,87,remax infocasas uprop cb psir
@@ -5957,11 +5957,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-18,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,83215,179,remax infocasas uprop cb psir
 2026-10-18,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,751,98,remax infocasas uprop cb psir
 2026-10-18,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1738,26,remax infocasas uprop cb psir
-2026-10-18,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
-2026-10-18,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-18,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-18,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50571,84,remax infocasas uprop cb psir
-2026-10-18,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
+2026-10-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
+2026-10-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50571,84,remax infocasas uprop cb psir
+2026-10-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
 2026-10-18,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir
 2026-10-18,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-18,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26005,87,remax infocasas uprop cb psir
@@ -6199,11 +6199,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-19,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,83215,181,remax infocasas uprop cb psir
 2026-10-19,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,751,97,remax infocasas uprop cb psir
 2026-10-19,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,27,remax infocasas uprop cb psir
-2026-10-19,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
-2026-10-19,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-19,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-19,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50571,84,remax infocasas uprop cb psir
-2026-10-19,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
+2026-10-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
+2026-10-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50571,84,remax infocasas uprop cb psir
+2026-10-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
 2026-10-19,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir
 2026-10-19,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-19,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26005,87,remax infocasas uprop cb psir
@@ -6441,11 +6441,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-20,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,83711,181,remax infocasas uprop cb psir
 2026-10-20,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,756,97,remax infocasas uprop cb psir
 2026-10-20,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,27,remax infocasas uprop cb psir
-2026-10-20,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
-2026-10-20,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-20,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,117500,52,remax infocasas uprop cb psir
-2026-10-20,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50724,84,remax infocasas uprop cb psir
-2026-10-20,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
+2026-10-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
+2026-10-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,117500,52,remax infocasas uprop cb psir
+2026-10-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50724,84,remax infocasas uprop cb psir
+2026-10-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
 2026-10-20,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir
 2026-10-20,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-20,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26160,87,remax infocasas uprop cb psir
@@ -6681,11 +6681,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,83413,181,remax infocasas uprop cb psir
 2026-10-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,753,98,remax infocasas uprop cb psir
 2026-10-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1738,26,remax infocasas uprop cb psir
-2026-10-21,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
-2026-10-21,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-21,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-21,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50632,84,remax infocasas uprop cb psir
-2026-10-21,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,590,46,remax infocasas uprop cb psir
+2026-10-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
+2026-10-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50632,84,remax infocasas uprop cb psir
+2026-10-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,590,46,remax infocasas uprop cb psir
 2026-10-21,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir
 2026-10-21,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-21,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26066,87,remax infocasas uprop cb psir
@@ -6921,11 +6921,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-22,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,83715,181,remax infocasas uprop cb psir
 2026-10-22,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,756,98,remax infocasas uprop cb psir
 2026-10-22,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,27,remax infocasas uprop cb psir
-2026-10-22,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
-2026-10-22,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-22,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-22,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50725,84,remax infocasas uprop cb psir
-2026-10-22,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,591,46,remax infocasas uprop cb psir
+2026-10-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
+2026-10-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50725,84,remax infocasas uprop cb psir
+2026-10-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,591,46,remax infocasas uprop cb psir
 2026-10-22,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,109,109,remax infocasas uprop cb psir
 2026-10-22,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-22,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26597,88,remax infocasas uprop cb psir
@@ -7160,11 +7160,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,82998,181,remax infocasas uprop cb psir
 2026-10-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,98,remax infocasas uprop cb psir
 2026-10-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1738,26,remax infocasas uprop cb psir
-2026-10-23,c:alto-parana:hernandarias,Hernandarias,active_sale,,153,153,remax infocasas uprop cb psir
-2026-10-23,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-23,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-23,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50505,84,remax infocasas uprop cb psir
-2026-10-23,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,588,46,remax infocasas uprop cb psir
+2026-10-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,153,153,remax infocasas uprop cb psir
+2026-10-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50505,84,remax infocasas uprop cb psir
+2026-10-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,588,46,remax infocasas uprop cb psir
 2026-10-23,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,109,109,remax infocasas uprop cb psir
 2026-10-23,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-23,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26369,88,remax infocasas uprop cb psir
@@ -7399,11 +7399,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,181,remax infocasas uprop cb psir
 2026-10-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,752,98,remax infocasas uprop cb psir
 2026-10-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1738,26,remax infocasas uprop cb psir
-2026-10-24,c:alto-parana:hernandarias,Hernandarias,active_sale,,153,153,remax infocasas uprop cb psir
-2026-10-24,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-24,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-24,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50589,84,remax infocasas uprop cb psir
-2026-10-24,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
+2026-10-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,153,153,remax infocasas uprop cb psir
+2026-10-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50589,84,remax infocasas uprop cb psir
+2026-10-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
 2026-10-24,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-10-24,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-24,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26023,90,remax infocasas uprop cb psir
@@ -7633,11 +7633,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,181,remax infocasas uprop cb psir
 2026-10-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,752,98,remax infocasas uprop cb psir
 2026-10-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1738,26,remax infocasas uprop cb psir
-2026-10-25,c:alto-parana:hernandarias,Hernandarias,active_sale,,153,153,remax infocasas uprop cb psir
-2026-10-25,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-25,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
-2026-10-25,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50589,84,remax infocasas uprop cb psir
-2026-10-25,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
+2026-10-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,153,153,remax infocasas uprop cb psir
+2026-10-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,51,remax infocasas uprop cb psir
+2026-10-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50589,84,remax infocasas uprop cb psir
+2026-10-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,589,46,remax infocasas uprop cb psir
 2026-10-25,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-10-25,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-25,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26023,90,remax infocasas uprop cb psir
@@ -7867,11 +7867,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,180,remax infocasas uprop cb psir
 2026-10-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,752,98,remax infocasas uprop cb psir
 2026-10-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1750,27,remax infocasas uprop cb psir
-2026-10-26,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
-2026-10-26,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-26,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,113883,52,remax infocasas uprop cb psir
-2026-10-26,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50589,84,remax infocasas uprop cb psir
-2026-10-26,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
+2026-10-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,remax infocasas uprop cb psir
+2026-10-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,113883,52,remax infocasas uprop cb psir
+2026-10-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50589,84,remax infocasas uprop cb psir
+2026-10-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
 2026-10-26,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-10-26,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-26,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26023,90,remax infocasas uprop cb psir
@@ -8101,11 +8101,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,180,remax infocasas uprop cb psir
 2026-10-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,745,100,remax infocasas uprop cb psir
 2026-10-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-10-27,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
-2026-10-27,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-27,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,113360,52,remax infocasas uprop cb psir
-2026-10-27,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50352,84,remax infocasas uprop cb psir
-2026-10-27,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
+2026-10-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
+2026-10-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,113360,52,remax infocasas uprop cb psir
+2026-10-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50352,84,remax infocasas uprop cb psir
+2026-10-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
 2026-10-27,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,110,110,remax infocasas uprop cb psir
 2026-10-27,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-27,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25781,90,remax infocasas uprop cb psir
@@ -8335,11 +8335,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,181,remax infocasas uprop cb psir
 2026-10-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,100,remax infocasas uprop cb psir
 2026-10-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-10-28,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
-2026-10-28,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-28,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,113025,52,remax infocasas uprop cb psir
-2026-10-28,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50200,84,remax infocasas uprop cb psir
-2026-10-28,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
+2026-10-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
+2026-10-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,113025,52,remax infocasas uprop cb psir
+2026-10-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50200,84,remax infocasas uprop cb psir
+2026-10-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
 2026-10-28,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,110,110,remax infocasas uprop cb psir
 2026-10-28,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-28,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25627,90,remax infocasas uprop cb psir
@@ -8571,11 +8571,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80916,184,remax infocasas uprop cb psir
 2026-10-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,739,100,remax infocasas uprop cb psir
 2026-10-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-10-29,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
-2026-10-29,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-29,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,112907,52,remax infocasas uprop cb psir
-2026-10-29,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,50146,84,remax infocasas uprop cb psir
-2026-10-29,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
+2026-10-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
+2026-10-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,112907,52,remax infocasas uprop cb psir
+2026-10-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,50146,84,remax infocasas uprop cb psir
+2026-10-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
 2026-10-29,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,112,112,remax infocasas uprop cb psir
 2026-10-29,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-29,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25572,90,remax infocasas uprop cb psir
@@ -8781,11 +8781,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-30,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,187,remax infocasas uprop cb psir
 2026-10-30,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,101,remax infocasas uprop cb psir
 2026-10-30,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-10-30,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,remax infocasas uprop cb psir
-2026-10-30,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-30,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,112500,52,remax infocasas uprop cb psir
-2026-10-30,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,49189,85,remax infocasas uprop cb psir
-2026-10-30,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,593,47,remax infocasas uprop cb psir
+2026-10-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,remax infocasas uprop cb psir
+2026-10-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,112500,52,remax infocasas uprop cb psir
+2026-10-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,49189,85,remax infocasas uprop cb psir
+2026-10-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,593,47,remax infocasas uprop cb psir
 2026-10-30,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,112,112,remax infocasas uprop cb psir
 2026-10-30,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-30,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25011,90,remax infocasas uprop cb psir
@@ -9017,11 +9017,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-31,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,187,remax infocasas uprop cb psir
 2026-10-31,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,745,102,remax infocasas uprop cb psir
 2026-10-31,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-10-31,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,remax infocasas uprop cb psir
-2026-10-31,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-31,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
-2026-10-31,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,49834,85,remax infocasas uprop cb psir
-2026-10-31,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,48,remax infocasas uprop cb psir
+2026-10-31,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,remax infocasas uprop cb psir
+2026-10-31,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-31,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
+2026-10-31,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,49834,85,remax infocasas uprop cb psir
+2026-10-31,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,48,remax infocasas uprop cb psir
 2026-10-31,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-10-31,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-10-31,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25339,89,remax infocasas uprop cb psir
@@ -9253,11 +9253,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-01,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,187,remax infocasas uprop cb psir
 2026-11-01,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,745,102,remax infocasas uprop cb psir
 2026-11-01,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,30,remax infocasas uprop cb psir
-2026-11-01,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,remax infocasas uprop cb psir
-2026-11-01,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-01,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
-2026-11-01,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,49834,85,remax infocasas uprop cb psir
-2026-11-01,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,48,remax infocasas uprop cb psir
+2026-11-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,remax infocasas uprop cb psir
+2026-11-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
+2026-11-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,49834,85,remax infocasas uprop cb psir
+2026-11-01,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,48,remax infocasas uprop cb psir
 2026-11-01,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-11-01,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-01,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25339,89,remax infocasas uprop cb psir
@@ -9512,11 +9512,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80000,186,remax infocasas uprop cb psir
 2026-11-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,101,remax infocasas uprop cb psir
 2026-11-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1599,27,remax infocasas uprop cb psir
-2026-11-02,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,remax infocasas uprop cb psir
-2026-11-02,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-02,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
-2026-11-02,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47417,84,remax infocasas uprop cb psir
-2026-11-02,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,48,remax infocasas uprop cb psir
+2026-11-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,remax infocasas uprop cb psir
+2026-11-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
+2026-11-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47417,84,remax infocasas uprop cb psir
+2026-11-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,48,remax infocasas uprop cb psir
 2026-11-02,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-11-02,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-02,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25339,89,remax infocasas uprop cb psir
@@ -9748,11 +9748,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,80180,186,remax infocasas uprop cb psir
 2026-11-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,747,101,remax infocasas uprop cb psir
 2026-11-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1635,28,remax infocasas uprop cb psir
-2026-11-03,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
-2026-11-03,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-03,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,119445,52,remax infocasas uprop cb psir
-2026-11-03,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47194,84,remax infocasas uprop cb psir
-2026-11-03,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
+2026-11-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
+2026-11-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,119445,52,remax infocasas uprop cb psir
+2026-11-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47194,84,remax infocasas uprop cb psir
+2026-11-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
 2026-11-03,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-11-03,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-03,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25113,89,remax infocasas uprop cb psir
@@ -9989,11 +9989,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,78000,191,remax infocasas uprop cb psir
 2026-11-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,99,remax infocasas uprop cb psir
 2026-11-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1663,28,remax infocasas uprop cb psir
-2026-11-04,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
-2026-11-04,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-04,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,118521,52,remax infocasas uprop cb psir
-2026-11-04,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46826,84,remax infocasas uprop cb psir
-2026-11-04,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
+2026-11-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,remax infocasas uprop cb psir
+2026-11-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,118521,52,remax infocasas uprop cb psir
+2026-11-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46826,84,remax infocasas uprop cb psir
+2026-11-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
 2026-11-04,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,112,112,remax infocasas uprop cb psir
 2026-11-04,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-04,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25150,90,remax infocasas uprop cb psir
@@ -10207,11 +10207,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,77904,191,remax infocasas uprop cb psir
 2026-11-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,99,remax infocasas uprop cb psir
 2026-11-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1663,28,remax infocasas uprop cb psir
-2026-11-05,c:alto-parana:hernandarias,Hernandarias,active_sale,,159,159,remax infocasas uprop cb psir
-2026-11-05,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-05,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,117551,52,remax infocasas uprop cb psir
-2026-11-05,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47879,83,remax infocasas uprop cb psir
-2026-11-05,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
+2026-11-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,159,159,remax infocasas uprop cb psir
+2026-11-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,117551,52,remax infocasas uprop cb psir
+2026-11-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47879,83,remax infocasas uprop cb psir
+2026-11-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,600,47,remax infocasas uprop cb psir
 2026-11-05,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-11-05,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-05,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,24751,90,remax infocasas uprop cb psir
@@ -10446,11 +10446,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,191,remax infocasas uprop cb psir
 2026-11-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,99,remax infocasas uprop cb psir
 2026-11-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1670,29,remax infocasas uprop cb psir
-2026-11-06,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-06,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-06,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115603,53,remax infocasas uprop cb psir
-2026-11-06,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46085,83,remax infocasas uprop cb psir
-2026-11-06,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir
+2026-11-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115603,53,remax infocasas uprop cb psir
+2026-11-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46085,83,remax infocasas uprop cb psir
+2026-11-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,586,47,remax infocasas uprop cb psir
 2026-11-06,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-11-06,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-06,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,23824,90,remax infocasas uprop cb psir
@@ -10685,11 +10685,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,190,remax infocasas uprop cb psir
 2026-11-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,99,remax infocasas uprop cb psir
 2026-11-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1663,28,remax infocasas uprop cb psir
-2026-11-07,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-07,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-07,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
-2026-11-07,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45562,83,remax infocasas uprop cb psir
-2026-11-07,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,579,47,remax infocasas uprop cb psir
+2026-11-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
+2026-11-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45562,83,remax infocasas uprop cb psir
+2026-11-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,579,47,remax infocasas uprop cb psir
 2026-11-07,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,110,110,remax infocasas uprop cb psir
 2026-11-07,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-07,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,23939,89,remax infocasas uprop cb psir
@@ -10879,11 +10879,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-08,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,43245,65,remax infocasas uprop cb psir
 2026-11-08,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,19306,116,remax infocasas uprop cb psir
 2026-11-08,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,571,57,remax infocasas uprop cb psir
-2026-11-08,c:central:nueva-asuncion,c:central:nueva-asuncion,active_sale,,102,102,remax infocasas uprop cb psir
-2026-11-08,c:central:nueva-asuncion,c:central:nueva-asuncion,active_rent,,0,0,remax infocasas uprop cb psir
-2026-11-08,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,casa,530000,27,remax infocasas uprop cb psir
-2026-11-08,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,terreno,187500,75,remax infocasas uprop cb psir
-2026-11-08,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_usd_per_m2_built,casa,1450,26,remax infocasas uprop cb psir
+2026-11-08,c:central:nueva-asuncion,Nueva Asunción,active_sale,,102,102,remax infocasas uprop cb psir
+2026-11-08,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,remax infocasas uprop cb psir
+2026-11-08,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,530000,27,remax infocasas uprop cb psir
+2026-11-08,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,187500,75,remax infocasas uprop cb psir
+2026-11-08,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1450,26,remax infocasas uprop cb psir
 2026-11-08,d:itapua,Itapúa,active_sale,,1555,1555,remax infocasas uprop cb psir
 2026-11-08,d:itapua,Itapúa,active_rent,,149,149,remax infocasas uprop cb psir
 2026-11-08,d:itapua,Itapúa,asking_price_usd,casa,120469,309,remax infocasas uprop cb psir
@@ -10929,11 +10929,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,70000,179,remax infocasas uprop cb psir
 2026-11-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,711,94,remax infocasas uprop cb psir
 2026-11-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,26,remax infocasas uprop cb psir
-2026-11-08,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-08,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-08,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
-2026-11-08,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45562,83,remax infocasas uprop cb psir
-2026-11-08,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,579,47,remax infocasas uprop cb psir
+2026-11-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
+2026-11-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45562,83,remax infocasas uprop cb psir
+2026-11-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,579,47,remax infocasas uprop cb psir
 2026-11-08,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,110,110,remax infocasas uprop cb psir
 2026-11-08,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-08,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,23939,89,remax infocasas uprop cb psir
@@ -11194,11 +11194,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-09,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,76112,190,remax infocasas uprop cb psir
 2026-11-09,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,745,102,remax infocasas uprop cb psir
 2026-11-09,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1663,28,remax infocasas uprop cb psir
-2026-11-09,c:alto-parana:hernandarias,Hernandarias,active_sale,,158,158,remax infocasas uprop cb psir
-2026-11-09,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-09,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,114645,52,remax infocasas uprop cb psir
-2026-11-09,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45281,82,remax infocasas uprop cb psir
-2026-11-09,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,567,46,remax infocasas uprop cb psir
+2026-11-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,158,158,remax infocasas uprop cb psir
+2026-11-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,114645,52,remax infocasas uprop cb psir
+2026-11-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45281,82,remax infocasas uprop cb psir
+2026-11-09,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,567,46,remax infocasas uprop cb psir
 2026-11-09,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,106,106,remax infocasas uprop cb psir
 2026-11-09,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-09,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,24325,86,remax infocasas uprop cb psir
@@ -11410,11 +11410,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,77862,189,remax infocasas uprop cb psir
 2026-11-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,757,103,remax infocasas uprop cb psir
 2026-11-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,30,remax infocasas uprop cb psir
-2026-11-10,c:alto-parana:hernandarias,Hernandarias,active_sale,,159,159,remax infocasas uprop cb psir
-2026-11-10,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-10,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
-2026-11-10,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46426,82,remax infocasas uprop cb psir
-2026-11-10,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,593,46,remax infocasas uprop cb psir
+2026-11-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,159,159,remax infocasas uprop cb psir
+2026-11-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,115000,53,remax infocasas uprop cb psir
+2026-11-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46426,82,remax infocasas uprop cb psir
+2026-11-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,593,46,remax infocasas uprop cb psir
 2026-11-10,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,108,108,remax infocasas uprop cb psir
 2026-11-10,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-10,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25954,88,remax infocasas uprop cb psir
@@ -11654,11 +11654,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,189,remax infocasas uprop cb psir
 2026-11-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,761,104,remax infocasas uprop cb psir
 2026-11-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-11-11,c:alto-parana:hernandarias,Hernandarias,active_sale,,159,159,remax infocasas uprop cb psir
-2026-11-11,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-11,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,112500,52,remax infocasas uprop cb psir
-2026-11-11,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47653,83,remax infocasas uprop cb psir
-2026-11-11,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,606,45,remax infocasas uprop cb psir
+2026-11-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,159,159,remax infocasas uprop cb psir
+2026-11-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,112500,52,remax infocasas uprop cb psir
+2026-11-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47653,83,remax infocasas uprop cb psir
+2026-11-11,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,606,45,remax infocasas uprop cb psir
 2026-11-11,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,108,108,remax infocasas uprop cb psir
 2026-11-11,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-11,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25846,88,remax infocasas uprop cb psir
@@ -11898,11 +11898,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-12,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,190,remax infocasas uprop cb psir
 2026-11-12,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,761,104,remax infocasas uprop cb psir
 2026-11-12,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-11-12,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-12,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-12,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,110000,53,remax infocasas uprop cb psir
-2026-11-12,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47653,83,remax infocasas uprop cb psir
-2026-11-12,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,610,46,remax infocasas uprop cb psir
+2026-11-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,110000,53,remax infocasas uprop cb psir
+2026-11-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47653,83,remax infocasas uprop cb psir
+2026-11-12,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,610,46,remax infocasas uprop cb psir
 2026-11-12,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,109,109,remax infocasas uprop cb psir
 2026-11-12,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-12,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25846,89,remax infocasas uprop cb psir
@@ -12147,11 +12147,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-13,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,190,remax infocasas uprop cb psir
 2026-11-13,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,760,104,remax infocasas uprop cb psir
 2026-11-13,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-11-13,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-13,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-13,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,110000,53,remax infocasas uprop cb psir
-2026-11-13,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47530,83,remax infocasas uprop cb psir
-2026-11-13,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,608,46,remax infocasas uprop cb psir
+2026-11-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,110000,53,remax infocasas uprop cb psir
+2026-11-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47530,83,remax infocasas uprop cb psir
+2026-11-13,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,608,46,remax infocasas uprop cb psir
 2026-11-13,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,109,109,remax infocasas uprop cb psir
 2026-11-13,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-13,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25779,89,remax infocasas uprop cb psir
@@ -12396,11 +12396,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-14,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,190,remax infocasas uprop cb psir
 2026-11-14,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,760,104,remax infocasas uprop cb psir
 2026-11-14,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-11-14,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-14,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-14,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,110000,53,remax infocasas uprop cb psir
-2026-11-14,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47538,83,remax infocasas uprop cb psir
-2026-11-14,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,608,46,remax infocasas uprop cb psir
+2026-11-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,110000,53,remax infocasas uprop cb psir
+2026-11-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47538,83,remax infocasas uprop cb psir
+2026-11-14,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,608,46,remax infocasas uprop cb psir
 2026-11-14,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,109,109,remax infocasas uprop cb psir
 2026-11-14,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-14,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25783,89,remax infocasas uprop cb psir
@@ -12646,11 +12646,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-15,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,190,remax infocasas uprop cb psir
 2026-11-15,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,760,104,remax infocasas uprop cb psir
 2026-11-15,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-11-15,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-15,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-15,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,110000,53,remax infocasas uprop cb psir
-2026-11-15,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47538,83,remax infocasas uprop cb psir
-2026-11-15,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,608,46,remax infocasas uprop cb psir
+2026-11-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,110000,53,remax infocasas uprop cb psir
+2026-11-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47538,83,remax infocasas uprop cb psir
+2026-11-15,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,608,46,remax infocasas uprop cb psir
 2026-11-15,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,109,109,remax infocasas uprop cb psir
 2026-11-15,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-15,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25783,89,remax infocasas uprop cb psir
@@ -12896,11 +12896,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-16,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,190,remax infocasas uprop cb psir
 2026-11-16,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,768,105,remax infocasas uprop cb psir
 2026-11-16,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,30,remax infocasas uprop cb psir
-2026-11-16,c:alto-parana:hernandarias,Hernandarias,active_sale,,159,159,remax infocasas uprop cb psir
-2026-11-16,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-16,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,107372,52,remax infocasas uprop cb psir
-2026-11-16,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47538,83,remax infocasas uprop cb psir
-2026-11-16,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,604,45,remax infocasas uprop cb psir
+2026-11-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,159,159,remax infocasas uprop cb psir
+2026-11-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,107372,52,remax infocasas uprop cb psir
+2026-11-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,47538,83,remax infocasas uprop cb psir
+2026-11-16,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,604,45,remax infocasas uprop cb psir
 2026-11-16,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,109,109,remax infocasas uprop cb psir
 2026-11-16,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-16,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25783,89,remax infocasas uprop cb psir
@@ -13146,11 +13146,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-17,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,188,remax infocasas uprop cb psir
 2026-11-17,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,768,105,remax infocasas uprop cb psir
 2026-11-17,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,30,remax infocasas uprop cb psir
-2026-11-17,c:alto-parana:hernandarias,Hernandarias,active_sale,,161,161,remax infocasas uprop cb psir
-2026-11-17,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-17,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,107143,52,remax infocasas uprop cb psir
-2026-11-17,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,85,remax infocasas uprop cb psir
-2026-11-17,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,602,45,remax infocasas uprop cb psir
+2026-11-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,161,161,remax infocasas uprop cb psir
+2026-11-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,107143,52,remax infocasas uprop cb psir
+2026-11-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,85,remax infocasas uprop cb psir
+2026-11-17,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,602,45,remax infocasas uprop cb psir
 2026-11-17,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,109,109,remax infocasas uprop cb psir
 2026-11-17,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-17,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25671,89,remax infocasas uprop cb psir
@@ -13396,11 +13396,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-18,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,74244,190,remax infocasas uprop cb psir
 2026-11-18,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,771,106,remax infocasas uprop cb psir
 2026-11-18,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1727,29,remax infocasas uprop cb psir
-2026-11-18,c:alto-parana:hernandarias,Hernandarias,active_sale,,161,161,remax infocasas uprop cb psir
-2026-11-18,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-18,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106881,52,remax infocasas uprop cb psir
-2026-11-18,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,85,remax infocasas uprop cb psir
-2026-11-18,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,599,45,remax infocasas uprop cb psir
+2026-11-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,161,161,remax infocasas uprop cb psir
+2026-11-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106881,52,remax infocasas uprop cb psir
+2026-11-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,85,remax infocasas uprop cb psir
+2026-11-18,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,599,45,remax infocasas uprop cb psir
 2026-11-18,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,111,111,remax infocasas uprop cb psir
 2026-11-18,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-18,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25541,90,remax infocasas uprop cb psir
@@ -13646,11 +13646,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-19,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,74244,190,remax infocasas uprop cb psir
 2026-11-19,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,771,106,remax infocasas uprop cb psir
 2026-11-19,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,30,remax infocasas uprop cb psir
-2026-11-19,c:alto-parana:hernandarias,Hernandarias,active_sale,,161,161,remax infocasas uprop cb psir
-2026-11-19,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-19,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106834,52,remax infocasas uprop cb psir
-2026-11-19,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,85,remax infocasas uprop cb psir
-2026-11-19,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,598,45,remax infocasas uprop cb psir
+2026-11-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,161,161,remax infocasas uprop cb psir
+2026-11-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106834,52,remax infocasas uprop cb psir
+2026-11-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,85,remax infocasas uprop cb psir
+2026-11-19,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,598,45,remax infocasas uprop cb psir
 2026-11-19,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,112,112,remax infocasas uprop cb psir
 2026-11-19,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-19,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25518,90,remax infocasas uprop cb psir
@@ -13896,11 +13896,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-20,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,190,remax infocasas uprop cb psir
 2026-11-20,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,103,remax infocasas uprop cb psir
 2026-11-20,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,30,remax infocasas uprop cb psir
-2026-11-20,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-20,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-20,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106539,52,remax infocasas uprop cb psir
-2026-11-20,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
-2026-11-20,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,595,45,remax infocasas uprop cb psir
+2026-11-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106539,52,remax infocasas uprop cb psir
+2026-11-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
+2026-11-20,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,595,45,remax infocasas uprop cb psir
 2026-11-20,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,113,113,remax infocasas uprop cb psir
 2026-11-20,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-20,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25373,91,remax infocasas uprop cb psir
@@ -14146,11 +14146,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,191,remax infocasas uprop cb psir
 2026-11-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,103,remax infocasas uprop cb psir
 2026-11-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,30,remax infocasas uprop cb psir
-2026-11-21,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-21,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-21,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105826,52,remax infocasas uprop cb psir
-2026-11-21,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
-2026-11-21,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,586,45,remax infocasas uprop cb psir
+2026-11-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105826,52,remax infocasas uprop cb psir
+2026-11-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
+2026-11-21,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,586,45,remax infocasas uprop cb psir
 2026-11-21,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,113,113,remax infocasas uprop cb psir
 2026-11-21,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-21,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25022,91,remax infocasas uprop cb psir
@@ -14396,11 +14396,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-22,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,191,remax infocasas uprop cb psir
 2026-11-22,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,103,remax infocasas uprop cb psir
 2026-11-22,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1698,30,remax infocasas uprop cb psir
-2026-11-22,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-22,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-22,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105826,52,remax infocasas uprop cb psir
-2026-11-22,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
-2026-11-22,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,586,45,remax infocasas uprop cb psir
+2026-11-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105826,52,remax infocasas uprop cb psir
+2026-11-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
+2026-11-22,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,586,45,remax infocasas uprop cb psir
 2026-11-22,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,113,113,remax infocasas uprop cb psir
 2026-11-22,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-22,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25022,91,remax infocasas uprop cb psir
@@ -14646,11 +14646,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,191,remax infocasas uprop cb psir
 2026-11-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,101,remax infocasas uprop cb psir
 2026-11-23,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1720,34,remax infocasas uprop cb psir
-2026-11-23,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-23,c:alto-parana:hernandarias,Hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
-2026-11-23,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105826,52,remax infocasas uprop cb psir
-2026-11-23,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
-2026-11-23,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,586,45,remax infocasas uprop cb psir
+2026-11-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,8,8,remax infocasas uprop cb psir
+2026-11-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105826,52,remax infocasas uprop cb psir
+2026-11-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
+2026-11-23,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,586,45,remax infocasas uprop cb psir
 2026-11-23,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,114,114,remax infocasas uprop cb psir
 2026-11-23,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-23,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25022,92,remax infocasas uprop cb psir
@@ -14899,11 +14899,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,193,remax infocasas uprop cb psir
 2026-11-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,101,remax infocasas uprop cb psir
 2026-11-24,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1716,34,remax infocasas uprop cb psir
-2026-11-24,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-24,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-24,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105607,52,remax infocasas uprop cb psir
-2026-11-24,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
-2026-11-24,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,556,45,remax infocasas uprop cb psir
+2026-11-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105607,52,remax infocasas uprop cb psir
+2026-11-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
+2026-11-24,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,556,45,remax infocasas uprop cb psir
 2026-11-24,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,113,113,remax infocasas uprop cb psir
 2026-11-24,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-24,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25693,92,remax infocasas uprop cb psir
@@ -15149,11 +15149,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,193,remax infocasas uprop cb psir
 2026-11-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,101,remax infocasas uprop cb psir
 2026-11-25,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1716,34,remax infocasas uprop cb psir
-2026-11-25,c:alto-parana:hernandarias,Hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
-2026-11-25,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-25,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105635,52,remax infocasas uprop cb psir
-2026-11-25,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
-2026-11-25,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,556,45,remax infocasas uprop cb psir
+2026-11-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,160,160,remax infocasas uprop cb psir
+2026-11-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105635,52,remax infocasas uprop cb psir
+2026-11-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,84,remax infocasas uprop cb psir
+2026-11-25,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,556,45,remax infocasas uprop cb psir
 2026-11-25,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,113,113,remax infocasas uprop cb psir
 2026-11-25,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-25,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25707,92,remax infocasas uprop cb psir
@@ -15399,11 +15399,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,195,infocasas remax uprop cb psir
 2026-11-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,734,102,infocasas remax uprop cb psir
 2026-11-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1810,38,infocasas remax uprop cb psir
-2026-11-26,c:alto-parana:hernandarias,Hernandarias,active_sale,,157,157,infocasas remax uprop cb psir
-2026-11-26,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-26,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105770,52,infocasas remax uprop cb psir
-2026-11-26,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45000,85,infocasas remax uprop cb psir
-2026-11-26,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
+2026-11-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,157,157,infocasas remax uprop cb psir
+2026-11-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105770,52,infocasas remax uprop cb psir
+2026-11-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45000,85,infocasas remax uprop cb psir
+2026-11-26,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
 2026-11-26,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,113,113,infocasas remax uprop cb psir
 2026-11-26,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-11-26,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25776,92,infocasas remax uprop cb psir
@@ -15644,11 +15644,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73244,196,infocasas remax uprop cb psir
 2026-11-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,745,102,infocasas remax uprop cb psir
 2026-11-27,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1804,38,infocasas remax uprop cb psir
-2026-11-27,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,infocasas remax uprop cb psir
-2026-11-27,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-27,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105451,52,infocasas remax uprop cb psir
-2026-11-27,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45397,84,infocasas remax uprop cb psir
-2026-11-27,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
+2026-11-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,infocasas remax uprop cb psir
+2026-11-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105451,52,infocasas remax uprop cb psir
+2026-11-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45397,84,infocasas remax uprop cb psir
+2026-11-27,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
 2026-11-27,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,113,113,infocasas remax uprop cb psir
 2026-11-27,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-11-27,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25614,92,infocasas remax uprop cb psir
@@ -15889,11 +15889,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73244,198,infocasas remax uprop cb psir
 2026-11-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,745,102,infocasas remax uprop cb psir
 2026-11-28,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1807,39,infocasas remax uprop cb psir
-2026-11-28,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,infocasas remax uprop cb psir
-2026-11-28,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-28,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105789,52,infocasas remax uprop cb psir
-2026-11-28,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45550,84,infocasas remax uprop cb psir
-2026-11-28,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
+2026-11-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,infocasas remax uprop cb psir
+2026-11-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105789,52,infocasas remax uprop cb psir
+2026-11-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45550,84,infocasas remax uprop cb psir
+2026-11-28,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
 2026-11-28,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,113,113,infocasas remax uprop cb psir
 2026-11-28,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-11-28,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25785,92,infocasas remax uprop cb psir
@@ -16134,11 +16134,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,199,infocasas remax uprop cb psir
 2026-11-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,745,102,infocasas remax uprop cb psir
 2026-11-29,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1810,38,infocasas remax uprop cb psir
-2026-11-29,c:alto-parana:hernandarias,Hernandarias,active_sale,,156,156,infocasas remax uprop cb psir
-2026-11-29,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-29,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105789,52,infocasas remax uprop cb psir
-2026-11-29,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45550,84,infocasas remax uprop cb psir
-2026-11-29,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
+2026-11-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,156,156,infocasas remax uprop cb psir
+2026-11-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105789,52,infocasas remax uprop cb psir
+2026-11-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45550,84,infocasas remax uprop cb psir
+2026-11-29,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
 2026-11-29,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,114,114,infocasas remax uprop cb psir
 2026-11-29,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-11-29,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,25785,92,infocasas remax uprop cb psir
@@ -16379,11 +16379,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-30,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,74244,198,infocasas remax uprop cb psir
 2026-11-30,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,103,infocasas remax uprop cb psir
 2026-11-30,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1807,39,infocasas remax uprop cb psir
-2026-11-30,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,infocasas remax uprop cb psir
-2026-11-30,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-30,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,105789,52,infocasas remax uprop cb psir
-2026-11-30,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45550,84,infocasas remax uprop cb psir
-2026-11-30,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
+2026-11-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,infocasas remax uprop cb psir
+2026-11-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,105789,52,infocasas remax uprop cb psir
+2026-11-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45550,84,infocasas remax uprop cb psir
+2026-11-30,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,556,45,infocasas remax uprop cb psir
 2026-11-30,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,115,115,infocasas remax uprop cb psir
 2026-11-30,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-11-30,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26567,91,infocasas remax uprop cb psir
@@ -16578,11 +16578,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-02,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,45518,58,infocasas remax uprop cb psir
 2026-12-02,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,21769,96,infocasas remax uprop cb psir
 2026-12-02,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,673,53,infocasas remax uprop cb psir
-2026-12-02,c:central:nueva-asuncion,c:central:nueva-asuncion,active_sale,,101,101,infocasas remax uprop cb psir
-2026-12-02,c:central:nueva-asuncion,c:central:nueva-asuncion,active_rent,,0,0,infocasas remax uprop cb psir
-2026-12-02,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,casa,580000,27,infocasas remax uprop cb psir
-2026-12-02,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,terreno,169400,73,infocasas remax uprop cb psir
-2026-12-02,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_usd_per_m2_built,casa,1450,26,infocasas remax uprop cb psir
+2026-12-02,c:central:nueva-asuncion,Nueva Asunción,active_sale,,101,101,infocasas remax uprop cb psir
+2026-12-02,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop cb psir
+2026-12-02,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,580000,27,infocasas remax uprop cb psir
+2026-12-02,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,169400,73,infocasas remax uprop cb psir
+2026-12-02,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1450,26,infocasas remax uprop cb psir
 2026-12-02,d:itapua,Itapúa,active_sale,,1573,1573,infocasas remax uprop cb psir
 2026-12-02,d:itapua,Itapúa,active_rent,,146,146,infocasas remax uprop cb psir
 2026-12-02,d:itapua,Itapúa,asking_price_usd,casa,120325,315,infocasas remax uprop cb psir
@@ -16628,11 +16628,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,201,infocasas remax uprop cb psir
 2026-12-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,750,105,infocasas remax uprop cb psir
 2026-12-02,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1822,38,infocasas remax uprop cb psir
-2026-12-02,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,infocasas remax uprop cb psir
-2026-12-02,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-02,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106455,52,infocasas remax uprop cb psir
-2026-12-02,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45852,84,infocasas remax uprop cb psir
-2026-12-02,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,563,45,infocasas remax uprop cb psir
+2026-12-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,infocasas remax uprop cb psir
+2026-12-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106455,52,infocasas remax uprop cb psir
+2026-12-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45852,84,infocasas remax uprop cb psir
+2026-12-02,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,563,45,infocasas remax uprop cb psir
 2026-12-02,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,115,115,infocasas remax uprop cb psir
 2026-12-02,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-02,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26915,91,infocasas remax uprop cb psir
@@ -16827,11 +16827,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-03,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,45315,58,infocasas remax uprop cb psir
 2026-12-03,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,22066,100,infocasas remax uprop cb psir
 2026-12-03,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,670,53,infocasas remax uprop cb psir
-2026-12-03,c:central:nueva-asuncion,c:central:nueva-asuncion,active_sale,,102,102,infocasas remax uprop cb psir
-2026-12-03,c:central:nueva-asuncion,c:central:nueva-asuncion,active_rent,,0,0,infocasas remax uprop cb psir
-2026-12-03,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,casa,580000,27,infocasas remax uprop cb psir
-2026-12-03,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,terreno,178270,74,infocasas remax uprop cb psir
-2026-12-03,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_usd_per_m2_built,casa,1450,26,infocasas remax uprop cb psir
+2026-12-03,c:central:nueva-asuncion,Nueva Asunción,active_sale,,102,102,infocasas remax uprop cb psir
+2026-12-03,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop cb psir
+2026-12-03,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,580000,27,infocasas remax uprop cb psir
+2026-12-03,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,178270,74,infocasas remax uprop cb psir
+2026-12-03,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1450,26,infocasas remax uprop cb psir
 2026-12-03,d:itapua,Itapúa,active_sale,,1570,1570,infocasas remax uprop cb psir
 2026-12-03,d:itapua,Itapúa,active_rent,,145,145,infocasas remax uprop cb psir
 2026-12-03,d:itapua,Itapúa,asking_price_usd,casa,122941,313,infocasas remax uprop cb psir
@@ -16872,11 +16872,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73000,201,infocasas remax uprop cb psir
 2026-12-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,745,104,infocasas remax uprop cb psir
 2026-12-03,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1818,38,infocasas remax uprop cb psir
-2026-12-03,c:alto-parana:hernandarias,Hernandarias,active_sale,,155,155,infocasas remax uprop cb psir
-2026-12-03,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-03,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106225,52,infocasas remax uprop cb psir
-2026-12-03,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,45748,84,infocasas remax uprop cb psir
-2026-12-03,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,560,45,infocasas remax uprop cb psir
+2026-12-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,155,155,infocasas remax uprop cb psir
+2026-12-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106225,52,infocasas remax uprop cb psir
+2026-12-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,45748,84,infocasas remax uprop cb psir
+2026-12-03,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,560,45,infocasas remax uprop cb psir
 2026-12-03,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,115,115,infocasas remax uprop cb psir
 2026-12-03,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-03,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26795,91,infocasas remax uprop cb psir
@@ -17071,11 +17071,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-04,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,45361,58,infocasas remax uprop cb psir
 2026-12-04,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,22089,96,infocasas remax uprop cb psir
 2026-12-04,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,671,53,infocasas remax uprop cb psir
-2026-12-04,c:central:nueva-asuncion,c:central:nueva-asuncion,active_sale,,102,102,infocasas remax uprop cb psir
-2026-12-04,c:central:nueva-asuncion,c:central:nueva-asuncion,active_rent,,0,0,infocasas remax uprop cb psir
-2026-12-04,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,casa,580000,27,infocasas remax uprop cb psir
-2026-12-04,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,terreno,178270,74,infocasas remax uprop cb psir
-2026-12-04,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_usd_per_m2_built,casa,1450,26,infocasas remax uprop cb psir
+2026-12-04,c:central:nueva-asuncion,Nueva Asunción,active_sale,,102,102,infocasas remax uprop cb psir
+2026-12-04,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop cb psir
+2026-12-04,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,580000,27,infocasas remax uprop cb psir
+2026-12-04,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,178270,74,infocasas remax uprop cb psir
+2026-12-04,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1450,26,infocasas remax uprop cb psir
 2026-12-04,d:itapua,Itapúa,active_sale,,1571,1571,infocasas remax uprop cb psir
 2026-12-04,d:itapua,Itapúa,active_rent,,146,146,infocasas remax uprop cb psir
 2026-12-04,d:itapua,Itapúa,asking_price_usd,casa,123065,314,infocasas remax uprop cb psir
@@ -17116,11 +17116,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,199,infocasas remax uprop cb psir
 2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,103,infocasas remax uprop cb psir
 2026-12-04,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1770,41,infocasas remax uprop cb psir
-2026-12-04,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,infocasas remax uprop cb psir
-2026-12-04,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-04,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106277,52,infocasas remax uprop cb psir
-2026-12-04,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46544,83,infocasas remax uprop cb psir
-2026-12-04,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,561,45,infocasas remax uprop cb psir
+2026-12-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,infocasas remax uprop cb psir
+2026-12-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106277,52,infocasas remax uprop cb psir
+2026-12-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46544,83,infocasas remax uprop cb psir
+2026-12-04,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,561,45,infocasas remax uprop cb psir
 2026-12-04,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,116,116,infocasas remax uprop cb psir
 2026-12-04,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-04,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26822,92,infocasas remax uprop cb psir
@@ -17315,11 +17315,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-05,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,45630,58,infocasas remax uprop cb psir
 2026-12-05,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,22220,94,infocasas remax uprop cb psir
 2026-12-05,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,675,53,infocasas remax uprop cb psir
-2026-12-05,c:central:nueva-asuncion,c:central:nueva-asuncion,active_sale,,104,104,infocasas remax uprop cb psir
-2026-12-05,c:central:nueva-asuncion,c:central:nueva-asuncion,active_rent,,0,0,infocasas remax uprop cb psir
-2026-12-05,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,casa,602500,26,infocasas remax uprop cb psir
-2026-12-05,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,terreno,181539,77,infocasas remax uprop cb psir
-2026-12-05,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop cb psir
+2026-12-05,c:central:nueva-asuncion,Nueva Asunción,active_sale,,104,104,infocasas remax uprop cb psir
+2026-12-05,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop cb psir
+2026-12-05,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,602500,26,infocasas remax uprop cb psir
+2026-12-05,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,181539,77,infocasas remax uprop cb psir
+2026-12-05,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop cb psir
 2026-12-05,d:itapua,Itapúa,active_sale,,1573,1573,infocasas remax uprop cb psir
 2026-12-05,d:itapua,Itapúa,active_rent,,146,146,infocasas remax uprop cb psir
 2026-12-05,d:itapua,Itapúa,asking_price_usd,casa,123796,315,infocasas remax uprop cb psir
@@ -17360,11 +17360,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,199,infocasas remax uprop cb psir
 2026-12-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,104,infocasas remax uprop cb psir
 2026-12-05,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1780,41,infocasas remax uprop cb psir
-2026-12-05,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,infocasas remax uprop cb psir
-2026-12-05,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-05,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop cb psir
-2026-12-05,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop cb psir
-2026-12-05,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop cb psir
+2026-12-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,infocasas remax uprop cb psir
+2026-12-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop cb psir
+2026-12-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop cb psir
+2026-12-05,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop cb psir
 2026-12-05,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,116,116,infocasas remax uprop cb psir
 2026-12-05,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-05,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26981,92,infocasas remax uprop cb psir
@@ -17559,11 +17559,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-06,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,45630,58,infocasas remax uprop cb psir
 2026-12-06,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,22220,95,infocasas remax uprop cb psir
 2026-12-06,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,704,52,infocasas remax uprop cb psir
-2026-12-06,c:central:nueva-asuncion,c:central:nueva-asuncion,active_sale,,106,106,infocasas remax uprop cb psir
-2026-12-06,c:central:nueva-asuncion,c:central:nueva-asuncion,active_rent,,0,0,infocasas remax uprop cb psir
-2026-12-06,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,casa,602500,26,infocasas remax uprop cb psir
-2026-12-06,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,terreno,184848,79,infocasas remax uprop cb psir
-2026-12-06,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop cb psir
+2026-12-06,c:central:nueva-asuncion,Nueva Asunción,active_sale,,106,106,infocasas remax uprop cb psir
+2026-12-06,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop cb psir
+2026-12-06,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,602500,26,infocasas remax uprop cb psir
+2026-12-06,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,184848,79,infocasas remax uprop cb psir
+2026-12-06,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop cb psir
 2026-12-06,d:itapua,Itapúa,active_sale,,1573,1573,infocasas remax uprop cb psir
 2026-12-06,d:itapua,Itapúa,active_rent,,147,147,infocasas remax uprop cb psir
 2026-12-06,d:itapua,Itapúa,asking_price_usd,casa,123796,315,infocasas remax uprop cb psir
@@ -17604,11 +17604,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,199,infocasas remax uprop cb psir
 2026-12-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,740,104,infocasas remax uprop cb psir
 2026-12-06,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1759,42,infocasas remax uprop cb psir
-2026-12-06,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,infocasas remax uprop cb psir
-2026-12-06,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-06,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop cb psir
-2026-12-06,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop cb psir
-2026-12-06,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop cb psir
+2026-12-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,infocasas remax uprop cb psir
+2026-12-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop cb psir
+2026-12-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop cb psir
+2026-12-06,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop cb psir
 2026-12-06,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,116,116,infocasas remax uprop cb psir
 2026-12-06,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-06,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26981,92,infocasas remax uprop cb psir
@@ -17803,11 +17803,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-07,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,44439,55,infocasas remax uprop cb psir
 2026-12-07,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,22220,97,infocasas remax uprop cb psir
 2026-12-07,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,675,49,infocasas remax uprop cb psir
-2026-12-07,c:central:nueva-asuncion,c:central:nueva-asuncion,active_sale,,106,106,infocasas remax uprop cb psir
-2026-12-07,c:central:nueva-asuncion,c:central:nueva-asuncion,active_rent,,0,0,infocasas remax uprop cb psir
-2026-12-07,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,casa,602500,26,infocasas remax uprop cb psir
-2026-12-07,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,terreno,184848,79,infocasas remax uprop cb psir
-2026-12-07,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop cb psir
+2026-12-07,c:central:nueva-asuncion,Nueva Asunción,active_sale,,106,106,infocasas remax uprop cb psir
+2026-12-07,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop cb psir
+2026-12-07,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,602500,26,infocasas remax uprop cb psir
+2026-12-07,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,184848,79,infocasas remax uprop cb psir
+2026-12-07,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop cb psir
 2026-12-07,d:itapua,Itapúa,active_sale,,1578,1578,infocasas remax uprop cb psir
 2026-12-07,d:itapua,Itapúa,active_rent,,147,147,infocasas remax uprop cb psir
 2026-12-07,d:itapua,Itapúa,asking_price_usd,casa,123796,315,infocasas remax uprop cb psir
@@ -17848,11 +17848,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73488,199,infocasas remax uprop cb psir
 2026-12-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,741,105,infocasas remax uprop cb psir
 2026-12-07,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1780,41,infocasas remax uprop cb psir
-2026-12-07,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,infocasas remax uprop cb psir
-2026-12-07,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-07,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop cb psir
-2026-12-07,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop cb psir
-2026-12-07,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop cb psir
+2026-12-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,infocasas remax uprop cb psir
+2026-12-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop cb psir
+2026-12-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop cb psir
+2026-12-07,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop cb psir
 2026-12-07,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,116,116,infocasas remax uprop cb psir
 2026-12-07,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-07,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26981,92,infocasas remax uprop cb psir
@@ -18042,11 +18042,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-08,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,45233,57,infocasas remax uprop psir
 2026-12-08,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,22220,100,infocasas remax uprop psir
 2026-12-08,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,704,50,infocasas remax uprop psir
-2026-12-08,c:central:nueva-asuncion,c:central:nueva-asuncion,active_sale,,105,105,infocasas remax uprop psir
-2026-12-08,c:central:nueva-asuncion,c:central:nueva-asuncion,active_rent,,0,0,infocasas remax uprop psir
-2026-12-08,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,casa,602500,26,infocasas remax uprop psir
-2026-12-08,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_price_usd,terreno,185271,78,infocasas remax uprop psir
-2026-12-08,c:central:nueva-asuncion,c:central:nueva-asuncion,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop psir
+2026-12-08,c:central:nueva-asuncion,Nueva Asunción,active_sale,,105,105,infocasas remax uprop psir
+2026-12-08,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop psir
+2026-12-08,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,602500,26,infocasas remax uprop psir
+2026-12-08,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,185271,78,infocasas remax uprop psir
+2026-12-08,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop psir
 2026-12-08,d:itapua,Itapúa,active_sale,,1577,1577,infocasas remax uprop psir
 2026-12-08,d:itapua,Itapúa,active_rent,,147,147,infocasas remax uprop psir
 2026-12-08,d:itapua,Itapúa,asking_price_usd,casa,124398,316,infocasas remax uprop psir
@@ -18087,11 +18087,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,73244,198,infocasas remax uprop psir
 2026-12-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,741,105,infocasas remax uprop psir
 2026-12-08,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1780,41,infocasas remax uprop psir
-2026-12-08,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,infocasas remax uprop psir
-2026-12-08,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop psir
-2026-12-08,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop psir
-2026-12-08,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop psir
-2026-12-08,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop psir
+2026-12-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,infocasas remax uprop psir
+2026-12-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop psir
+2026-12-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop psir
+2026-12-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop psir
+2026-12-08,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop psir
 2026-12-08,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,117,117,infocasas remax uprop psir
 2026-12-08,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop psir
 2026-12-08,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26981,93,infocasas remax uprop psir
@@ -18321,11 +18321,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,74244,198,infocasas remax uprop psir
 2026-12-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,741,105,infocasas remax uprop psir
 2026-12-10,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1759,42,infocasas remax uprop psir
-2026-12-10,c:alto-parana:hernandarias,Hernandarias,active_sale,,154,154,infocasas remax uprop psir
-2026-12-10,c:alto-parana:hernandarias,Hernandarias,active_rent,,7,7,infocasas remax uprop psir
-2026-12-10,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop psir
-2026-12-10,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop psir
-2026-12-10,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop psir
+2026-12-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_sale,,154,154,infocasas remax uprop psir
+2026-12-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,active_rent,,7,7,infocasas remax uprop psir
+2026-12-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,casa,106582,52,infocasas remax uprop psir
+2026-12-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_price_usd,terreno,46820,83,infocasas remax uprop psir
+2026-12-10,c:alto-parana:hernandarias,c:alto-parana:hernandarias,asking_usd_per_m2_built,casa,564,45,infocasas remax uprop psir
 2026-12-10,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,116,116,infocasas remax uprop psir
 2026-12-10,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop psir
 2026-12-10,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,26981,92,infocasas remax uprop psir
@@ -18387,3 +18387,237 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-10,d:amambay,Amambay,active_rent,,0,0,infocasas remax uprop psir
 2026-12-10,d:alto-paraguay,Alto Paraguay,active_sale,,10,10,infocasas remax uprop psir
 2026-12-10,d:alto-paraguay,Alto Paraguay,active_rent,,0,0,infocasas remax uprop psir
+2026-12-11,py,Paraguay,active_sale,,24279,24279,infocasas remax uprop psir
+2026-12-11,py,Paraguay,active_rent,,5658,5658,infocasas remax uprop psir
+2026-12-11,py,Paraguay,asking_price_usd,casa,160000,9306,infocasas remax uprop psir
+2026-12-11,py,Paraguay,asking_price_usd,departamento,105000,5598,infocasas remax uprop psir
+2026-12-11,py,Paraguay,asking_price_usd,duplex,120031,270,infocasas remax uprop psir
+2026-12-11,py,Paraguay,asking_price_usd,terreno,62433,7826,infocasas remax uprop psir
+2026-12-11,py,Paraguay,asking_usd_per_m2_built,casa,821,7712,infocasas remax uprop psir
+2026-12-11,py,Paraguay,asking_usd_per_m2_built,departamento,1732,2811,infocasas remax uprop psir
+2026-12-11,py,Paraguay,asking_rent_usd_month,departamento,928,3223,infocasas remax uprop psir
+2026-12-11,py,Paraguay,asking_rent_usd_month,casa,2000,1664,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,active_sale,,9764,9764,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,active_rent,,4644,4644,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,asking_price_usd,casa,295000,4001,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,asking_price_usd,departamento,113000,4491,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,asking_price_usd,duplex,173691,34,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,asking_price_usd,terreno,202052,832,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,asking_usd_per_m2_built,casa,992,3320,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,asking_usd_per_m2_built,departamento,1778,2495,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,asking_rent_usd_month,departamento,961,2926,infocasas remax uprop psir
+2026-12-11,d:asuncion,Asunción,asking_rent_usd_month,casa,2401,1448,infocasas remax uprop psir
+2026-12-11,d:central,Central,active_sale,,10045,10045,infocasas remax uprop psir
+2026-12-11,d:central,Central,active_rent,,691,691,infocasas remax uprop psir
+2026-12-11,d:central,Central,asking_price_usd,casa,104055,4392,infocasas remax uprop psir
+2026-12-11,d:central,Central,asking_price_usd,departamento,75930,761,infocasas remax uprop psir
+2026-12-11,d:central,Central,asking_price_usd,duplex,112059,193,infocasas remax uprop psir
+2026-12-11,d:central,Central,asking_price_usd,terreno,62433,4345,infocasas remax uprop psir
+2026-12-11,d:central,Central,asking_usd_per_m2_built,casa,707,3629,infocasas remax uprop psir
+2026-12-11,d:central,Central,asking_usd_per_m2_built,departamento,1219,217,infocasas remax uprop psir
+2026-12-11,d:central,Central,asking_rent_usd_month,departamento,544,233,infocasas remax uprop psir
+2026-12-11,d:central,Central,asking_rent_usd_month,casa,720,122,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,active_sale,,2095,2095,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,active_rent,,147,147,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,asking_price_usd,casa,104055,945,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,asking_price_usd,departamento,81316,304,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,asking_price_usd,duplex,123265,76,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,asking_price_usd,terreno,76040,712,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,asking_usd_per_m2_built,casa,850,754,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,asking_usd_per_m2_built,departamento,1270,72,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,asking_rent_usd_month,departamento,608,77,infocasas remax uprop psir
+2026-12-11,c:central:luque,Luque,asking_rent_usd_month,casa,736,33,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,active_sale,,906,906,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,active_rent,,77,77,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,asking_price_usd,casa,152080,466,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,asking_price_usd,departamento,87000,81,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,asking_price_usd,duplex,113660,28,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,asking_price_usd,terreno,88046,299,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,asking_usd_per_m2_built,casa,710,377,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,asking_usd_per_m2_built,departamento,1140,38,infocasas remax uprop psir
+2026-12-11,c:central:lambare,Lambaré,asking_rent_usd_month,departamento,560,37,infocasas remax uprop psir
+2026-12-11,c:central:san-lorenzo,San Lorenzo,active_sale,,885,885,infocasas remax uprop psir
+2026-12-11,c:central:san-lorenzo,San Lorenzo,active_rent,,148,148,infocasas remax uprop psir
+2026-12-11,c:central:san-lorenzo,San Lorenzo,asking_price_usd,casa,120063,467,infocasas remax uprop psir
+2026-12-11,c:central:san-lorenzo,San Lorenzo,asking_price_usd,departamento,57523,58,infocasas remax uprop psir
+2026-12-11,c:central:san-lorenzo,San Lorenzo,asking_price_usd,duplex,113431,32,infocasas remax uprop psir
+2026-12-11,c:central:san-lorenzo,San Lorenzo,asking_price_usd,terreno,80042,280,infocasas remax uprop psir
+2026-12-11,c:central:san-lorenzo,San Lorenzo,asking_usd_per_m2_built,casa,730,370,infocasas remax uprop psir
+2026-12-11,c:central:san-lorenzo,San Lorenzo,asking_rent_usd_month,departamento,320,48,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,active_sale,,808,808,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,active_rent,,137,137,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,casa,158643,381,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,departamento,67235,152,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,terreno,120063,222,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,casa,776,311,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,departamento,1151,51,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,asking_rent_usd_month,departamento,560,42,infocasas remax uprop psir
+2026-12-11,c:central:fernando-de-la-mora,Fernando de la Mora,asking_rent_usd_month,casa,880,24,infocasas remax uprop psir
+2026-12-11,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_sale,,605,605,infocasas remax uprop psir
+2026-12-11,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_rent,,36,36,infocasas remax uprop psir
+2026-12-11,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,casa,124865,199,infocasas remax uprop psir
+2026-12-11,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,departamento,62068,112,infocasas remax uprop psir
+2026-12-11,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,terreno,94449,245,infocasas remax uprop psir
+2026-12-11,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_usd_per_m2_built,casa,756,162,infocasas remax uprop psir
+2026-12-11,c:central:nemby,Ñemby,active_sale,,569,569,infocasas remax uprop psir
+2026-12-11,c:central:nemby,Ñemby,active_rent,,39,39,infocasas remax uprop psir
+2026-12-11,c:central:nemby,Ñemby,asking_price_usd,casa,72038,275,infocasas remax uprop psir
+2026-12-11,c:central:nemby,Ñemby,asking_price_usd,terreno,53948,258,infocasas remax uprop psir
+2026-12-11,c:central:nemby,Ñemby,asking_usd_per_m2_built,casa,640,247,infocasas remax uprop psir
+2026-12-11,c:central:capiata,Capiatá,active_sale,,532,532,infocasas remax uprop psir
+2026-12-11,c:central:capiata,Capiatá,active_rent,,31,31,infocasas remax uprop psir
+2026-12-11,c:central:capiata,Capiatá,asking_price_usd,casa,61632,262,infocasas remax uprop psir
+2026-12-11,c:central:capiata,Capiatá,asking_price_usd,terreno,36019,232,infocasas remax uprop psir
+2026-12-11,c:central:capiata,Capiatá,asking_usd_per_m2_built,casa,596,220,infocasas remax uprop psir
+2026-12-11,c:central:limpio,Limpio,active_sale,,514,514,infocasas remax uprop psir
+2026-12-11,c:central:limpio,Limpio,active_rent,,7,7,infocasas remax uprop psir
+2026-12-11,c:central:limpio,Limpio,asking_price_usd,casa,59231,251,infocasas remax uprop psir
+2026-12-11,c:central:limpio,Limpio,asking_price_usd,departamento,58620,24,infocasas remax uprop psir
+2026-12-11,c:central:limpio,Limpio,asking_price_usd,terreno,34626,209,infocasas remax uprop psir
+2026-12-11,c:central:limpio,Limpio,asking_usd_per_m2_built,casa,667,209,infocasas remax uprop psir
+2026-12-11,c:central:villa-elisa,Villa Elisa,active_sale,,505,505,infocasas remax uprop psir
+2026-12-11,c:central:villa-elisa,Villa Elisa,active_rent,,15,15,infocasas remax uprop psir
+2026-12-11,c:central:villa-elisa,Villa Elisa,asking_price_usd,casa,96050,268,infocasas remax uprop psir
+2026-12-11,c:central:villa-elisa,Villa Elisa,asking_price_usd,terreno,60832,211,infocasas remax uprop psir
+2026-12-11,c:central:villa-elisa,Villa Elisa,asking_usd_per_m2_built,casa,675,221,infocasas remax uprop psir
+2026-12-11,c:central:aregua,Areguá,active_sale,,437,437,infocasas remax uprop psir
+2026-12-11,c:central:aregua,Areguá,active_rent,,3,3,infocasas remax uprop psir
+2026-12-11,c:central:aregua,Areguá,asking_price_usd,casa,98025,154,infocasas remax uprop psir
+2026-12-11,c:central:aregua,Areguá,asking_price_usd,terreno,30416,271,infocasas remax uprop psir
+2026-12-11,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,640,127,infocasas remax uprop psir
+2026-12-11,c:central:itaugua,Itauguá,active_sale,,418,418,infocasas remax uprop psir
+2026-12-11,c:central:itaugua,Itauguá,active_rent,,17,17,infocasas remax uprop psir
+2026-12-11,c:central:itaugua,Itauguá,asking_price_usd,casa,74439,139,infocasas remax uprop psir
+2026-12-11,c:central:itaugua,Itauguá,asking_price_usd,terreno,31216,263,infocasas remax uprop psir
+2026-12-11,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,544,131,infocasas remax uprop psir
+2026-12-11,c:central:ypacarai,Ypacaraí,active_sale,,304,304,infocasas remax uprop psir
+2026-12-11,c:central:ypacarai,Ypacaraí,active_rent,,2,2,infocasas remax uprop psir
+2026-12-11,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,80042,83,infocasas remax uprop psir
+2026-12-11,c:central:ypacarai,Ypacaraí,asking_price_usd,terreno,37772,215,infocasas remax uprop psir
+2026-12-11,c:central:ypacarai,Ypacaraí,asking_usd_per_m2_built,casa,570,74,infocasas remax uprop psir
+2026-12-11,c:central:villeta,Villeta,active_sale,,250,250,infocasas remax uprop psir
+2026-12-11,c:central:villeta,Villeta,active_rent,,11,11,infocasas remax uprop psir
+2026-12-11,c:central:villeta,Villeta,asking_price_usd,casa,108057,98,infocasas remax uprop psir
+2026-12-11,c:central:villeta,Villeta,asking_price_usd,terreno,237059,142,infocasas remax uprop psir
+2026-12-11,c:central:villeta,Villeta,asking_usd_per_m2_built,casa,661,79,infocasas remax uprop psir
+2026-12-11,c:central:ita,Itá,active_sale,,201,201,infocasas remax uprop psir
+2026-12-11,c:central:ita,Itá,active_rent,,3,3,infocasas remax uprop psir
+2026-12-11,c:central:ita,Itá,asking_price_usd,casa,72038,66,infocasas remax uprop psir
+2026-12-11,c:central:ita,Itá,asking_price_usd,terreno,108057,130,infocasas remax uprop psir
+2026-12-11,c:central:ita,Itá,asking_usd_per_m2_built,casa,632,58,infocasas remax uprop psir
+2026-12-11,c:central:san-antonio,San Antonio,active_sale,,179,179,infocasas remax uprop psir
+2026-12-11,c:central:san-antonio,San Antonio,active_rent,,6,6,infocasas remax uprop psir
+2026-12-11,c:central:san-antonio,San Antonio,asking_price_usd,casa,73639,87,infocasas remax uprop psir
+2026-12-11,c:central:san-antonio,San Antonio,asking_price_usd,terreno,51067,86,infocasas remax uprop psir
+2026-12-11,c:central:san-antonio,San Antonio,asking_usd_per_m2_built,casa,513,80,infocasas remax uprop psir
+2026-12-11,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,active_sale,,170,170,infocasas remax uprop psir
+2026-12-11,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,active_rent,,2,2,infocasas remax uprop psir
+2026-12-11,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,44823,63,infocasas remax uprop psir
+2026-12-11,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,22412,101,infocasas remax uprop psir
+2026-12-11,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,652,55,infocasas remax uprop psir
+2026-12-11,c:central:nueva-asuncion,Nueva Asunción,active_sale,,101,101,infocasas remax uprop psir
+2026-12-11,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop psir
+2026-12-11,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,602500,26,infocasas remax uprop psir
+2026-12-11,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,177124,74,infocasas remax uprop psir
+2026-12-11,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1487,25,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,active_sale,,1581,1581,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,active_rent,,148,148,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,asking_price_usd,casa,124865,316,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,asking_price_usd,departamento,90000,171,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,asking_price_usd,duplex,91248,32,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,asking_price_usd,terreno,32017,893,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,asking_usd_per_m2_built,casa,694,273,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,asking_usd_per_m2_built,departamento,1159,42,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,asking_rent_usd_month,departamento,448,51,infocasas remax uprop psir
+2026-12-11,d:itapua,Itapúa,asking_rent_usd_month,casa,840,28,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,active_sale,,769,769,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,active_rent,,102,102,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,asking_price_usd,casa,137297,160,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,asking_price_usd,departamento,92000,163,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,asking_price_usd,duplex,91248,22,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,asking_price_usd,terreno,48025,338,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,casa,700,141,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,departamento,1136,39,infocasas remax uprop psir
+2026-12-11,c:itapua:encarnacion,Encarnación,asking_rent_usd_month,departamento,424,48,infocasas remax uprop psir
+2026-12-11,c:itapua:san-juan-del-parana,San Juan del Paraná,active_sale,,161,161,infocasas remax uprop psir
+2026-12-11,c:itapua:san-juan-del-parana,San Juan del Paraná,active_rent,,4,4,infocasas remax uprop psir
+2026-12-11,c:itapua:san-juan-del-parana,San Juan del Paraná,asking_price_usd,casa,130039,21,infocasas remax uprop psir
+2026-12-11,c:itapua:san-juan-del-parana,San Juan del Paraná,asking_price_usd,terreno,13607,125,infocasas remax uprop psir
+2026-12-11,c:itapua:capitan-miranda,Capitán Miranda,active_sale,,114,114,infocasas remax uprop psir
+2026-12-11,c:itapua:capitan-miranda,Capitán Miranda,active_rent,,17,17,infocasas remax uprop psir
+2026-12-11,c:itapua:capitan-miranda,Capitán Miranda,asking_price_usd,terreno,19770,95,infocasas remax uprop psir
+2026-12-11,d:alto-parana,Alto Paraná,active_sale,,1013,1013,infocasas remax uprop psir
+2026-12-11,d:alto-parana,Alto Paraná,active_rent,,61,61,infocasas remax uprop psir
+2026-12-11,d:alto-parana,Alto Paraná,asking_price_usd,casa,129480,243,infocasas remax uprop psir
+2026-12-11,d:alto-parana,Alto Paraná,asking_price_usd,departamento,89000,131,infocasas remax uprop psir
+2026-12-11,d:alto-parana,Alto Paraná,asking_price_usd,terreno,60832,496,infocasas remax uprop psir
+2026-12-11,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,casa,709,218,infocasas remax uprop psir
+2026-12-11,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,departamento,1774,42,infocasas remax uprop psir
+2026-12-11,c:alto-parana:ciudad-del-este,Ciudad del Este,active_sale,,490,490,infocasas remax uprop psir
+2026-12-11,c:alto-parana:ciudad-del-este,Ciudad del Este,active_rent,,32,32,infocasas remax uprop psir
+2026-12-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,casa,136071,111,infocasas remax uprop psir
+2026-12-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,departamento,88503,122,infocasas remax uprop psir
+2026-12-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,74244,198,infocasas remax uprop psir
+2026-12-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,747,103,infocasas remax uprop psir
+2026-12-11,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1796,41,infocasas remax uprop psir
+2026-12-11,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,115,115,infocasas remax uprop psir
+2026-12-11,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop psir
+2026-12-11,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,27214,91,infocasas remax uprop psir
+2026-12-11,d:cordillera,Cordillera,active_sale,,944,944,infocasas remax uprop psir
+2026-12-11,d:cordillera,Cordillera,active_rent,,52,52,infocasas remax uprop psir
+2026-12-11,d:cordillera,Cordillera,asking_price_usd,casa,190000,195,infocasas remax uprop psir
+2026-12-11,d:cordillera,Cordillera,asking_price_usd,departamento,244751,26,infocasas remax uprop psir
+2026-12-11,d:cordillera,Cordillera,asking_price_usd,terreno,43223,653,infocasas remax uprop psir
+2026-12-11,d:cordillera,Cordillera,asking_usd_per_m2_built,casa,889,163,infocasas remax uprop psir
+2026-12-11,d:cordillera,Cordillera,asking_rent_usd_month,casa,1281,36,infocasas remax uprop psir
+2026-12-11,c:cordillera:san-bernardino,San Bernardino,active_sale,,393,393,infocasas remax uprop psir
+2026-12-11,c:cordillera:san-bernardino,San Bernardino,active_rent,,28,28,infocasas remax uprop psir
+2026-12-11,c:cordillera:san-bernardino,San Bernardino,asking_price_usd,casa,222059,104,infocasas remax uprop psir
+2026-12-11,c:cordillera:san-bernardino,San Bernardino,asking_price_usd,terreno,58690,265,infocasas remax uprop psir
+2026-12-11,c:cordillera:san-bernardino,San Bernardino,asking_usd_per_m2_built,casa,1033,89,infocasas remax uprop psir
+2026-12-11,c:cordillera:san-bernardino,San Bernardino,asking_rent_usd_month,casa,1545,24,infocasas remax uprop psir
+2026-12-11,c:cordillera:caacupe,Caacupé,active_sale,,178,178,infocasas remax uprop psir
+2026-12-11,c:cordillera:caacupe,Caacupé,active_rent,,6,6,infocasas remax uprop psir
+2026-12-11,c:cordillera:caacupe,Caacupé,asking_price_usd,casa,81643,32,infocasas remax uprop psir
+2026-12-11,c:cordillera:caacupe,Caacupé,asking_price_usd,terreno,13607,130,infocasas remax uprop psir
+2026-12-11,c:cordillera:caacupe,Caacupé,asking_usd_per_m2_built,casa,436,27,infocasas remax uprop psir
+2026-12-11,c:cordillera:altos,Altos,active_sale,,137,137,infocasas remax uprop psir
+2026-12-11,c:cordillera:altos,Altos,active_rent,,11,11,infocasas remax uprop psir
+2026-12-11,c:cordillera:altos,Altos,asking_price_usd,casa,276975,24,infocasas remax uprop psir
+2026-12-11,c:cordillera:altos,Altos,asking_price_usd,terreno,43895,98,infocasas remax uprop psir
+2026-12-11,c:cordillera:altos,Altos,asking_usd_per_m2_built,casa,1094,21,infocasas remax uprop psir
+2026-12-11,d:boqueron,Boquerón,active_sale,,151,151,infocasas remax uprop psir
+2026-12-11,d:boqueron,Boquerón,active_rent,,34,34,infocasas remax uprop psir
+2026-12-11,d:boqueron,Boquerón,asking_price_usd,casa,77425,28,infocasas remax uprop psir
+2026-12-11,d:boqueron,Boquerón,asking_price_usd,terreno,12126,110,infocasas remax uprop psir
+2026-12-11,d:boqueron,Boquerón,asking_usd_per_m2_built,casa,548,24,infocasas remax uprop psir
+2026-12-11,d:presidente-hayes,Presidente Hayes,active_sale,,162,162,infocasas remax uprop psir
+2026-12-11,d:presidente-hayes,Presidente Hayes,active_rent,,1,1,infocasas remax uprop psir
+2026-12-11,d:presidente-hayes,Presidente Hayes,asking_price_usd,terreno,72500,134,infocasas remax uprop psir
+2026-12-11,d:paraguari,Paraguarí,active_sale,,109,109,infocasas remax uprop psir
+2026-12-11,d:paraguari,Paraguarí,active_rent,,2,2,infocasas remax uprop psir
+2026-12-11,d:paraguari,Paraguarí,asking_price_usd,terreno,35619,64,infocasas remax uprop psir
+2026-12-11,d:caaguazu,Caaguazú,active_sale,,68,68,infocasas remax uprop psir
+2026-12-11,d:caaguazu,Caaguazú,active_rent,,2,2,infocasas remax uprop psir
+2026-12-11,d:caaguazu,Caaguazú,asking_price_usd,terreno,75021,42,infocasas remax uprop psir
+2026-12-11,d:misiones,Misiones,active_sale,,64,64,infocasas remax uprop psir
+2026-12-11,d:misiones,Misiones,active_rent,,2,2,infocasas remax uprop psir
+2026-12-11,d:misiones,Misiones,asking_price_usd,terreno,35218,37,infocasas remax uprop psir
+2026-12-11,d:guaira,Guairá,active_sale,,41,41,infocasas remax uprop psir
+2026-12-11,d:guaira,Guairá,active_rent,,1,1,infocasas remax uprop psir
+2026-12-11,d:guaira,Guairá,asking_price_usd,terreno,23769,30,infocasas remax uprop psir
+2026-12-11,d:san-pedro,San Pedro,active_sale,,37,37,infocasas remax uprop psir
+2026-12-11,d:san-pedro,San Pedro,active_rent,,0,0,infocasas remax uprop psir
+2026-12-11,d:san-pedro,San Pedro,asking_price_usd,terreno,112059,27,infocasas remax uprop psir
+2026-12-11,d:caazapa,Caazapá,active_sale,,26,26,infocasas remax uprop psir
+2026-12-11,d:caazapa,Caazapá,active_rent,,4,4,infocasas remax uprop psir
+2026-12-11,d:concepcion,Concepción,active_sale,,21,21,infocasas remax uprop psir
+2026-12-11,d:concepcion,Concepción,active_rent,,0,0,infocasas remax uprop psir
+2026-12-11,d:canindeyu,Canindeyú,active_sale,,19,19,infocasas remax uprop psir
+2026-12-11,d:canindeyu,Canindeyú,active_rent,,1,1,infocasas remax uprop psir
+2026-12-11,d:neembucu,Ñeembucú,active_sale,,18,18,infocasas remax uprop psir
+2026-12-11,d:neembucu,Ñeembucú,active_rent,,0,0,infocasas remax uprop psir
+2026-12-11,d:amambay,Amambay,active_sale,,13,13,infocasas remax uprop psir
+2026-12-11,d:amambay,Amambay,active_rent,,0,0,infocasas remax uprop psir
+2026-12-11,d:alto-paraguay,Alto Paraguay,active_sale,,10,10,infocasas remax uprop psir
+2026-12-11,d:alto-paraguay,Alto Paraguay,active_rent,,0,0,infocasas remax uprop psir

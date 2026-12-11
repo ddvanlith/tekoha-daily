@@ -4,13 +4,13 @@ py,Paraguay,sale,casa,2025-10-01,98,-4.2,36.7,-7.8,60
 py,Paraguay,sale,casa,2026-01-01,74,-2.3,40.5,-6.8,43
 py,Paraguay,sale,casa,2026-04-01,86,-3.7,37.2,-6.3,51
 py,Paraguay,sale,casa,2026-07-01,86,-4,34.9,-7.8,54
-py,Paraguay,sale,casa,2026-10-01,52,-3.2,30.8,-5.5,34
+py,Paraguay,sale,casa,2026-10-01,53,-3.3,30.2,-5.7,35
 py,Paraguay,sale,departamento,2025-07-01,7,,,,3
 py,Paraguay,sale,departamento,2025-10-01,30,-0.1,46.7,,15
 py,Paraguay,sale,departamento,2026-01-01,35,-5.6,22.9,,26
 py,Paraguay,sale,departamento,2026-04-01,42,0,61.9,,16
 py,Paraguay,sale,departamento,2026-07-01,49,0,57.1,,18
-py,Paraguay,sale,departamento,2026-10-01,19,,,,6
+py,Paraguay,sale,departamento,2026-10-01,20,,,,7
 py,Paraguay,sale,duplex,2025-07-01,5,,,,4
 py,Paraguay,sale,duplex,2025-10-01,16,,,,13
 py,Paraguay,sale,duplex,2026-01-01,13,,,,10
@@ -22,13 +22,13 @@ py,Paraguay,sale,terreno,2025-10-01,142,-3,39.4,-9.2,82
 py,Paraguay,sale,terreno,2026-01-01,143,-3.4,42,-7.4,82
 py,Paraguay,sale,terreno,2026-04-01,120,-4.4,37.5,-7.2,75
 py,Paraguay,sale,terreno,2026-07-01,149,-3.6,39.6,-9.1,90
-py,Paraguay,sale,terreno,2026-10-01,78,-3.5,37.2,-8.6,45
+py,Paraguay,sale,terreno,2026-10-01,79,-3.6,36.7,-8.1,46
 py,Paraguay,sale,all,2025-07-01,106,-4.8,34,-9.1,67
 py,Paraguay,sale,all,2025-10-01,307,-3,37.8,-7.9,183
 py,Paraguay,sale,all,2026-01-01,280,-3.4,38.2,-6.9,170
 py,Paraguay,sale,all,2026-04-01,283,-2.8,39.9,-6.7,163
 py,Paraguay,sale,all,2026-07-01,316,-2.8,41.8,-7.1,178
-py,Paraguay,sale,all,2026-10-01,172,-2.9,37.8,-5.8,100
+py,Paraguay,sale,all,2026-10-01,175,-3,37.1,-5.7,103
 py,Paraguay,rent,casa,2025-07-01,46,0,69.6,,11
 py,Paraguay,rent,casa,2025-10-01,101,0,79.2,,17
 py,Paraguay,rent,casa,2026-01-01,124,0,79,,25
@@ -40,7 +40,7 @@ py,Paraguay,rent,departamento,2025-10-01,197,0,76.1,-6.7,41
 py,Paraguay,rent,departamento,2026-01-01,246,0,78.9,-7.7,47
 py,Paraguay,rent,departamento,2026-04-01,224,0,80.4,-7.6,40
 py,Paraguay,rent,departamento,2026-07-01,220,0,77.7,-6.7,46
-py,Paraguay,rent,departamento,2026-10-01,138,0,72.5,-6,30
+py,Paraguay,rent,departamento,2026-10-01,137,0,72.3,-6,30
 py,Paraguay,rent,all,2025-07-01,217,0,67.3,-9.1,61
 py,Paraguay,rent,all,2025-10-01,485,0,73.8,-9.1,115
 py,Paraguay,rent,all,2026-01-01,537,0,76,-8.7,120
@@ -58,7 +58,7 @@ d:asuncion,Asunción,sale,departamento,2025-10-01,18,,,,9
 d:asuncion,Asunción,sale,departamento,2026-01-01,31,-6.6,19.4,,24
 d:asuncion,Asunción,sale,departamento,2026-04-01,27,,,,10
 d:asuncion,Asunción,sale,departamento,2026-07-01,42,0,59.5,,15
-d:asuncion,Asunción,sale,departamento,2026-10-01,12,,,,5
+d:asuncion,Asunción,sale,departamento,2026-10-01,13,,,,6
 d:asuncion,Asunción,sale,duplex,2025-07-01,1,,,,1
 d:asuncion,Asunción,sale,duplex,2025-10-01,1,,,,0
 d:asuncion,Asunción,sale,duplex,2026-07-01,1,,,,1
@@ -74,7 +74,7 @@ d:asuncion,Asunción,sale,all,2025-10-01,49,-3.2,38.8,,29
 d:asuncion,Asunción,sale,all,2026-01-01,64,-6.6,28.1,-7.7,45
 d:asuncion,Asunción,sale,all,2026-04-01,56,-0.9,44.6,-6.8,30
 d:asuncion,Asunción,sale,all,2026-07-01,62,0,48.4,,29
-d:asuncion,Asunción,sale,all,2026-10-01,31,-3.1,32.3,,19
+d:asuncion,Asunción,sale,all,2026-10-01,32,-3.6,31.3,,20
 d:asuncion,Asunción,rent,casa,2025-07-01,12,,,,1
 d:asuncion,Asunción,rent,casa,2025-10-01,20,,,,6
 d:asuncion,Asunción,rent,casa,2026-01-01,15,,,,6
@@ -86,13 +86,13 @@ d:asuncion,Asunción,rent,departamento,2025-10-01,104,0,77.9,,21
 d:asuncion,Asunción,rent,departamento,2026-01-01,130,0,73.1,-7.7,34
 d:asuncion,Asunción,rent,departamento,2026-04-01,96,0,74,,24
 d:asuncion,Asunción,rent,departamento,2026-07-01,101,0,70.3,,29
-d:asuncion,Asunción,rent,departamento,2026-10-01,66,0,71.2,,15
+d:asuncion,Asunción,rent,departamento,2026-10-01,65,0,70.8,,15
 d:asuncion,Asunción,rent,all,2025-07-01,89,0,70.8,,20
 d:asuncion,Asunción,rent,all,2025-10-01,183,0,72.7,-6.4,45
 d:asuncion,Asunción,rent,all,2026-01-01,190,0,66.8,-7.8,60
 d:asuncion,Asunción,rent,all,2026-04-01,156,0,71.2,-7.7,43
 d:asuncion,Asunción,rent,all,2026-07-01,178,0,68,-8.3,53
-d:asuncion,Asunción,rent,all,2026-10-01,120,0,64.2,-9.4,38
+d:asuncion,Asunción,rent,all,2026-10-01,119,0,63.9,-9.4,38
 d:central,Central,sale,casa,2025-07-01,20,,,,10
 d:central,Central,sale,casa,2025-10-01,66,-3.8,34.8,-7,41
 d:central,Central,sale,casa,2026-01-01,35,-2.1,42.9,,20
@@ -110,13 +110,13 @@ d:central,Central,sale,terreno,2025-10-01,78,-3.1,39.7,-11.1,45
 d:central,Central,sale,terreno,2026-01-01,82,-3.8,36.6,-7.9,52
 d:central,Central,sale,terreno,2026-04-01,75,-4.5,36,-7.1,48
 d:central,Central,sale,terreno,2026-07-01,78,-4.9,33.3,-9.4,52
-d:central,Central,sale,terreno,2026-10-01,40,0,50,,19
+d:central,Central,sale,terreno,2026-10-01,41,0,48.8,,20
 d:central,Central,sale,all,2025-07-01,57,-6.3,26.3,-9.1,40
 d:central,Central,sale,all,2025-10-01,173,-2.9,34.7,-7.9,108
 d:central,Central,sale,all,2026-01-01,138,-3.3,37.7,-6.8,86
 d:central,Central,sale,all,2026-04-01,157,-3,36.9,-6.2,94
 d:central,Central,sale,all,2026-07-01,160,-4.3,35.6,-7.9,102
-d:central,Central,sale,all,2026-10-01,88,-2.6,39.8,-5.1,51
+d:central,Central,sale,all,2026-10-01,89,-2.9,39.3,-5.1,52
 d:central,Central,sale,departamento,2025-10-01,8,,,,5
 d:central,Central,sale,departamento,2026-01-01,4,,,,2
 d:central,Central,sale,departamento,2026-04-01,12,,,,6
@@ -157,13 +157,13 @@ c:central:luque,Luque,sale,terreno,2025-10-01,18,,,,10
 c:central:luque,Luque,sale,terreno,2026-01-01,16,,,,11
 c:central:luque,Luque,sale,terreno,2026-04-01,22,,,,13
 c:central:luque,Luque,sale,terreno,2026-07-01,13,,,,9
-c:central:luque,Luque,sale,terreno,2026-10-01,14,,,,6
+c:central:luque,Luque,sale,terreno,2026-10-01,15,,,,7
 c:central:luque,Luque,sale,all,2025-07-01,13,,,,6
 c:central:luque,Luque,sale,all,2025-10-01,43,-0.8,39.5,,23
 c:central:luque,Luque,sale,all,2026-01-01,27,,,,17
 c:central:luque,Luque,sale,all,2026-04-01,41,-2.9,39,,22
 c:central:luque,Luque,sale,all,2026-07-01,27,,,,17
-c:central:luque,Luque,sale,all,2026-10-01,30,-2.1,36.7,,18
+c:central:luque,Luque,sale,all,2026-10-01,31,-2.4,35.5,,19
 c:central:luque,Luque,sale,departamento,2025-10-01,3,,,,2
 c:central:luque,Luque,sale,departamento,2026-01-01,1,,,,0
 c:central:luque,Luque,sale,departamento,2026-04-01,4,,,,3
@@ -733,7 +733,7 @@ d:alto-parana,Alto Paraná,rent,all,2025-10-01,39,0,92.3,,3
 d:alto-parana,Alto Paraná,rent,all,2026-01-01,49,0,79.6,,8
 d:alto-parana,Alto Paraná,rent,all,2026-04-01,46,0,89.1,,4
 d:alto-parana,Alto Paraná,rent,all,2026-07-01,45,0,80,,7
-d:alto-parana,Alto Paraná,rent,all,2026-10-01,38,0,78.9,,8
+d:alto-parana,Alto Paraná,rent,all,2026-10-01,39,0,79.5,,8
 d:alto-parana,Alto Paraná,rent,departamento,2025-10-01,1,,,,0
 d:alto-parana,Alto Paraná,rent,departamento,2026-01-01,13,,,,1
 d:alto-parana,Alto Paraná,rent,departamento,2026-04-01,11,,,,1
@@ -765,7 +765,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2025-10-01,15,,,,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-01-01,22,,,,7
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-04-01,22,,,,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-07-01,23,,,,5
-c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-10-01,19,,,,4
+c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-10-01,20,,,,4
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,casa,2025-10-01,2,,,,0
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,casa,2026-01-01,9,,,,5
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,casa,2026-04-01,4,,,,0
@@ -776,34 +776,6 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-01-01,8,,,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-04-01,8,,,,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-07-01,3,,,,0
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-10-01,4,,,,1
-c:alto-parana:hernandarias,Hernandarias,sale,terreno,2025-07-01,4,,,,3
-c:alto-parana:hernandarias,Hernandarias,sale,terreno,2025-10-01,9,,,,6
-c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-01-01,3,,,,2
-c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-04-01,4,,,,2
-c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-07-01,5,,,,3
-c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-10-01,1,,,,1
-c:alto-parana:hernandarias,Hernandarias,sale,all,2025-07-01,4,,,,3
-c:alto-parana:hernandarias,Hernandarias,sale,all,2025-10-01,12,,,,8
-c:alto-parana:hernandarias,Hernandarias,sale,all,2026-01-01,5,,,,4
-c:alto-parana:hernandarias,Hernandarias,sale,all,2026-04-01,4,,,,2
-c:alto-parana:hernandarias,Hernandarias,sale,all,2026-07-01,7,,,,4
-c:alto-parana:hernandarias,Hernandarias,sale,all,2026-10-01,3,,,,2
-c:alto-parana:hernandarias,Hernandarias,sale,casa,2025-10-01,3,,,,2
-c:alto-parana:hernandarias,Hernandarias,sale,casa,2026-01-01,2,,,,2
-c:alto-parana:hernandarias,Hernandarias,sale,casa,2026-07-01,2,,,,1
-c:alto-parana:hernandarias,Hernandarias,sale,casa,2026-10-01,2,,,,1
-c:alto-parana:hernandarias,Hernandarias,rent,casa,2025-07-01,1,,,,1
-c:alto-parana:hernandarias,Hernandarias,rent,casa,2025-10-01,1,,,,1
-c:alto-parana:hernandarias,Hernandarias,rent,casa,2026-01-01,1,,,,0
-c:alto-parana:hernandarias,Hernandarias,rent,casa,2026-04-01,1,,,,0
-c:alto-parana:hernandarias,Hernandarias,rent,casa,2026-07-01,2,,,,0
-c:alto-parana:hernandarias,Hernandarias,rent,casa,2026-10-01,2,,,,1
-c:alto-parana:hernandarias,Hernandarias,rent,all,2025-07-01,1,,,,1
-c:alto-parana:hernandarias,Hernandarias,rent,all,2025-10-01,1,,,,1
-c:alto-parana:hernandarias,Hernandarias,rent,all,2026-01-01,1,,,,0
-c:alto-parana:hernandarias,Hernandarias,rent,all,2026-04-01,1,,,,0
-c:alto-parana:hernandarias,Hernandarias,rent,all,2026-07-01,3,,,,0
-c:alto-parana:hernandarias,Hernandarias,rent,all,2026-10-01,3,,,,1
 c:alto-parana:minga-guazu,Minga Guazú,sale,terreno,2025-10-01,1,,,,1
 c:alto-parana:minga-guazu,Minga Guazú,sale,terreno,2026-04-01,1,,,,0
 c:alto-parana:minga-guazu,Minga Guazú,sale,terreno,2026-07-01,1,,,,0
@@ -822,7 +794,7 @@ d:cordillera,Cordillera,sale,casa,2025-10-01,5,,,,3
 d:cordillera,Cordillera,sale,casa,2026-01-01,4,,,,2
 d:cordillera,Cordillera,sale,casa,2026-04-01,3,,,,1
 d:cordillera,Cordillera,sale,casa,2026-07-01,7,,,,2
-d:cordillera,Cordillera,sale,casa,2026-10-01,3,,,,2
+d:cordillera,Cordillera,sale,casa,2026-10-01,4,,,,3
 d:cordillera,Cordillera,sale,terreno,2025-07-01,3,,,,2
 d:cordillera,Cordillera,sale,terreno,2025-10-01,7,,,,3
 d:cordillera,Cordillera,sale,terreno,2026-01-01,11,,,,7
@@ -834,7 +806,7 @@ d:cordillera,Cordillera,sale,all,2025-10-01,12,,,,6
 d:cordillera,Cordillera,sale,all,2026-01-01,16,,,,10
 d:cordillera,Cordillera,sale,all,2026-04-01,21,,,,16
 d:cordillera,Cordillera,sale,all,2026-07-01,16,,,,11
-d:cordillera,Cordillera,sale,all,2026-10-01,10,,,,6
+d:cordillera,Cordillera,sale,all,2026-10-01,11,,,,7
 d:cordillera,Cordillera,rent,casa,2025-07-01,1,,,,0
 d:cordillera,Cordillera,rent,casa,2025-10-01,4,,,,0
 d:cordillera,Cordillera,rent,casa,2026-01-01,1,,,,0
