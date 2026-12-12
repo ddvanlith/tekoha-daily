@@ -52,7 +52,7 @@ py,Paraguay,sale,2026-08-03,53
 py,Paraguay,sale,2026-08-10,45
 py,Paraguay,sale,2026-08-17,45
 py,Paraguay,sale,2026-08-24,46
-py,Paraguay,sale,2026-08-31,44
+py,Paraguay,sale,2026-08-31,45
 py,Paraguay,sale,2026-09-07,39
 py,Paraguay,sale,2026-09-14,50
 py,Paraguay,sale,2026-09-21,43
@@ -65,8 +65,8 @@ py,Paraguay,sale,2026-11-02,32
 py,Paraguay,sale,2026-11-09,33
 py,Paraguay,sale,2026-11-16,40
 py,Paraguay,sale,2026-11-23,32
-py,Paraguay,sale,2026-11-30,22
-py,Paraguay,sale,2026-12-07,4
+py,Paraguay,sale,2026-11-30,24
+py,Paraguay,sale,2026-12-07,6
 py,Paraguay,rent,2025-08-25,44
 py,Paraguay,rent,2025-09-01,35
 py,Paraguay,rent,2025-09-08,43
@@ -102,14 +102,14 @@ py,Paraguay,rent,2026-03-30,36
 py,Paraguay,rent,2026-04-06,43
 py,Paraguay,rent,2026-04-13,48
 py,Paraguay,rent,2026-04-20,44
-py,Paraguay,rent,2026-04-27,54
+py,Paraguay,rent,2026-04-27,55
 py,Paraguay,rent,2026-05-04,44
 py,Paraguay,rent,2026-05-11,32
 py,Paraguay,rent,2026-05-18,46
 py,Paraguay,rent,2026-05-25,62
 py,Paraguay,rent,2026-06-01,51
 py,Paraguay,rent,2026-06-08,47
-py,Paraguay,rent,2026-06-15,41
+py,Paraguay,rent,2026-06-15,42
 py,Paraguay,rent,2026-06-22,52
 py,Paraguay,rent,2026-06-29,58
 py,Paraguay,rent,2026-07-06,44
@@ -125,16 +125,16 @@ py,Paraguay,rent,2026-09-07,54
 py,Paraguay,rent,2026-09-14,47
 py,Paraguay,rent,2026-09-21,45
 py,Paraguay,rent,2026-09-28,67
-py,Paraguay,rent,2026-10-05,53
+py,Paraguay,rent,2026-10-05,54
 py,Paraguay,rent,2026-10-12,45
 py,Paraguay,rent,2026-10-19,46
 py,Paraguay,rent,2026-10-26,49
 py,Paraguay,rent,2026-11-02,47
 py,Paraguay,rent,2026-11-09,43
 py,Paraguay,rent,2026-11-16,32
-py,Paraguay,rent,2026-11-23,38
-py,Paraguay,rent,2026-11-30,28
-py,Paraguay,rent,2026-12-07,2
+py,Paraguay,rent,2026-11-23,39
+py,Paraguay,rent,2026-11-30,29
+py,Paraguay,rent,2026-12-07,5
 d:asuncion,Asunción,sale,2025-08-25,13
 d:asuncion,Asunción,sale,2025-09-01,12
 d:asuncion,Asunción,sale,2025-09-08,11
@@ -268,8 +268,8 @@ d:asuncion,Asunción,rent,2026-10-26,20
 d:asuncion,Asunción,rent,2026-11-02,14
 d:asuncion,Asunción,rent,2026-11-09,15
 d:asuncion,Asunción,rent,2026-11-16,13
-d:asuncion,Asunción,rent,2026-11-23,12
-d:asuncion,Asunción,rent,2026-11-30,13
+d:asuncion,Asunción,rent,2026-11-23,13
+d:asuncion,Asunción,rent,2026-11-30,14
 d:asuncion,Asunción,rent,2026-12-07,1
 d:central,Central,sale,2025-08-25,20
 d:central,Central,sale,2025-09-01,8
@@ -324,7 +324,7 @@ d:central,Central,sale,2026-08-03,23
 d:central,Central,sale,2026-08-10,16
 d:central,Central,sale,2026-08-17,17
 d:central,Central,sale,2026-08-24,16
-d:central,Central,sale,2026-08-31,14
+d:central,Central,sale,2026-08-31,15
 d:central,Central,sale,2026-09-07,14
 d:central,Central,sale,2026-09-14,20
 d:central,Central,sale,2026-09-21,16
@@ -337,7 +337,7 @@ d:central,Central,sale,2026-11-02,7
 d:central,Central,sale,2026-11-09,15
 d:central,Central,sale,2026-11-16,16
 d:central,Central,sale,2026-11-23,12
-d:central,Central,sale,2026-11-30,9
+d:central,Central,sale,2026-11-30,11
 d:central,Central,sale,2026-12-07,1
 d:central,Central,rent,2025-08-25,19
 d:central,Central,rent,2025-09-01,11
@@ -374,14 +374,14 @@ d:central,Central,rent,2026-03-30,14
 d:central,Central,rent,2026-04-06,15
 d:central,Central,rent,2026-04-13,18
 d:central,Central,rent,2026-04-20,21
-d:central,Central,rent,2026-04-27,22
+d:central,Central,rent,2026-04-27,23
 d:central,Central,rent,2026-05-04,24
 d:central,Central,rent,2026-05-11,12
 d:central,Central,rent,2026-05-18,18
 d:central,Central,rent,2026-05-25,22
 d:central,Central,rent,2026-06-01,23
 d:central,Central,rent,2026-06-08,21
-d:central,Central,rent,2026-06-15,15
+d:central,Central,rent,2026-06-15,16
 d:central,Central,rent,2026-06-22,19
 d:central,Central,rent,2026-06-29,22
 d:central,Central,rent,2026-07-06,12
@@ -406,6 +406,7 @@ d:central,Central,rent,2026-11-09,13
 d:central,Central,rent,2026-11-16,10
 d:central,Central,rent,2026-11-23,16
 d:central,Central,rent,2026-11-30,8
+d:central,Central,rent,2026-12-07,2
 c:central:luque,Luque,sale,2025-08-25,8
 c:central:luque,Luque,sale,2025-09-01,4
 c:central:luque,Luque,sale,2025-09-08,3
@@ -536,6 +537,7 @@ c:central:luque,Luque,rent,2026-11-09,3
 c:central:luque,Luque,rent,2026-11-16,1
 c:central:luque,Luque,rent,2026-11-23,7
 c:central:luque,Luque,rent,2026-11-30,2
+c:central:luque,Luque,rent,2026-12-07,1
 c:central:lambare,Lambaré,sale,2025-08-25,3
 c:central:lambare,Lambaré,sale,2025-09-22,4
 c:central:lambare,Lambaré,sale,2025-09-29,2
@@ -853,7 +855,7 @@ c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-05-18,6
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-05-25,4
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-06-01,6
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-06-08,3
-c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-06-15,2
+c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-06-15,3
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-06-22,4
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-06-29,3
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-07-13,3
@@ -907,7 +909,7 @@ c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2026-10-05,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2026-10-19,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2026-10-26,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2026-11-16,1
-c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2026-11-30,1
+c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2026-11-30,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2025-09-01,1
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2025-09-08,3
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2025-09-15,2
@@ -929,7 +931,7 @@ c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-03-30,3
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-04-06,3
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-04-13,4
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-04-20,2
-c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-04-27,2
+c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-04-27,3
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-05-04,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-05-25,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-06-01,1
@@ -1092,49 +1094,7 @@ c:central:capiata,Capiatá,rent,2026-09-28,2
 c:central:capiata,Capiatá,rent,2026-10-05,2
 c:central:capiata,Capiatá,rent,2026-10-26,1
 c:central:capiata,Capiatá,rent,2026-11-23,1
-c:central:limpio,Limpio,sale,2025-08-25,1
-c:central:limpio,Limpio,sale,2025-09-01,1
-c:central:limpio,Limpio,sale,2025-09-08,1
-c:central:limpio,Limpio,sale,2025-09-29,1
-c:central:limpio,Limpio,sale,2025-10-06,2
-c:central:limpio,Limpio,sale,2025-11-03,1
-c:central:limpio,Limpio,sale,2025-12-01,3
-c:central:limpio,Limpio,sale,2025-12-15,3
-c:central:limpio,Limpio,sale,2026-01-12,1
-c:central:limpio,Limpio,sale,2026-01-26,1
-c:central:limpio,Limpio,sale,2026-03-09,1
-c:central:limpio,Limpio,sale,2026-03-30,5
-c:central:limpio,Limpio,sale,2026-04-06,1
-c:central:limpio,Limpio,sale,2026-04-13,1
-c:central:limpio,Limpio,sale,2026-06-08,2
-c:central:limpio,Limpio,sale,2026-06-29,1
-c:central:limpio,Limpio,sale,2026-07-13,2
-c:central:limpio,Limpio,sale,2026-07-20,1
-c:central:limpio,Limpio,sale,2026-08-10,3
-c:central:limpio,Limpio,sale,2026-08-24,1
-c:central:limpio,Limpio,sale,2026-09-07,2
-c:central:limpio,Limpio,sale,2026-09-14,4
-c:central:limpio,Limpio,sale,2026-09-21,1
-c:central:limpio,Limpio,sale,2026-10-12,1
-c:central:limpio,Limpio,sale,2026-11-09,1
-c:central:limpio,Limpio,rent,2025-10-06,1
-c:central:limpio,Limpio,rent,2025-11-10,1
-c:central:limpio,Limpio,rent,2025-12-15,2
-c:central:limpio,Limpio,rent,2026-01-19,1
-c:central:limpio,Limpio,rent,2026-02-09,2
-c:central:limpio,Limpio,rent,2026-04-13,2
-c:central:limpio,Limpio,rent,2026-05-04,2
-c:central:limpio,Limpio,rent,2026-05-11,1
-c:central:limpio,Limpio,rent,2026-05-18,2
-c:central:limpio,Limpio,rent,2026-06-08,2
-c:central:limpio,Limpio,rent,2026-06-15,2
-c:central:limpio,Limpio,rent,2026-06-29,1
-c:central:limpio,Limpio,rent,2026-07-27,2
-c:central:limpio,Limpio,rent,2026-09-07,2
-c:central:limpio,Limpio,rent,2026-09-14,4
-c:central:limpio,Limpio,rent,2026-09-21,3
-c:central:limpio,Limpio,rent,2026-10-26,1
-c:central:limpio,Limpio,rent,2026-11-09,1
+c:central:capiata,Capiatá,rent,2026-12-07,1
 c:central:villa-elisa,Villa Elisa,sale,2025-08-25,1
 c:central:villa-elisa,Villa Elisa,sale,2025-09-08,1
 c:central:villa-elisa,Villa Elisa,sale,2025-09-15,1
@@ -1217,6 +1177,49 @@ c:central:villa-elisa,Villa Elisa,rent,2026-10-26,1
 c:central:villa-elisa,Villa Elisa,rent,2026-11-02,1
 c:central:villa-elisa,Villa Elisa,rent,2026-11-09,1
 c:central:villa-elisa,Villa Elisa,rent,2026-11-16,2
+c:central:limpio,Limpio,sale,2025-08-25,1
+c:central:limpio,Limpio,sale,2025-09-01,1
+c:central:limpio,Limpio,sale,2025-09-08,1
+c:central:limpio,Limpio,sale,2025-09-29,1
+c:central:limpio,Limpio,sale,2025-10-06,2
+c:central:limpio,Limpio,sale,2025-11-03,1
+c:central:limpio,Limpio,sale,2025-12-01,3
+c:central:limpio,Limpio,sale,2025-12-15,3
+c:central:limpio,Limpio,sale,2026-01-12,1
+c:central:limpio,Limpio,sale,2026-01-26,1
+c:central:limpio,Limpio,sale,2026-03-09,1
+c:central:limpio,Limpio,sale,2026-03-30,5
+c:central:limpio,Limpio,sale,2026-04-06,1
+c:central:limpio,Limpio,sale,2026-04-13,1
+c:central:limpio,Limpio,sale,2026-06-08,2
+c:central:limpio,Limpio,sale,2026-06-29,1
+c:central:limpio,Limpio,sale,2026-07-13,2
+c:central:limpio,Limpio,sale,2026-07-20,1
+c:central:limpio,Limpio,sale,2026-08-10,3
+c:central:limpio,Limpio,sale,2026-08-24,1
+c:central:limpio,Limpio,sale,2026-09-07,2
+c:central:limpio,Limpio,sale,2026-09-14,4
+c:central:limpio,Limpio,sale,2026-09-21,1
+c:central:limpio,Limpio,sale,2026-10-12,1
+c:central:limpio,Limpio,sale,2026-11-09,1
+c:central:limpio,Limpio,rent,2025-10-06,1
+c:central:limpio,Limpio,rent,2025-11-10,1
+c:central:limpio,Limpio,rent,2025-12-15,2
+c:central:limpio,Limpio,rent,2026-01-19,1
+c:central:limpio,Limpio,rent,2026-02-09,2
+c:central:limpio,Limpio,rent,2026-04-13,2
+c:central:limpio,Limpio,rent,2026-05-04,2
+c:central:limpio,Limpio,rent,2026-05-11,1
+c:central:limpio,Limpio,rent,2026-05-18,2
+c:central:limpio,Limpio,rent,2026-06-08,2
+c:central:limpio,Limpio,rent,2026-06-15,2
+c:central:limpio,Limpio,rent,2026-06-29,1
+c:central:limpio,Limpio,rent,2026-07-27,2
+c:central:limpio,Limpio,rent,2026-09-07,2
+c:central:limpio,Limpio,rent,2026-09-14,4
+c:central:limpio,Limpio,rent,2026-09-21,3
+c:central:limpio,Limpio,rent,2026-10-26,1
+c:central:limpio,Limpio,rent,2026-11-09,1
 c:central:aregua,Areguá,sale,2025-08-25,2
 c:central:aregua,Areguá,sale,2025-09-08,1
 c:central:aregua,Areguá,sale,2025-11-24,1
@@ -1292,7 +1295,7 @@ c:central:villeta,Villeta,sale,2026-02-23,1
 c:central:villeta,Villeta,sale,2026-05-18,1
 c:central:villeta,Villeta,sale,2026-08-17,1
 c:central:villeta,Villeta,sale,2026-10-19,1
-c:central:villeta,Villeta,sale,2026-11-30,1
+c:central:villeta,Villeta,sale,2026-11-30,2
 c:central:villeta,Villeta,rent,2025-09-08,1
 c:central:villeta,Villeta,rent,2025-09-29,2
 c:central:villeta,Villeta,rent,2026-04-06,1
@@ -1322,7 +1325,7 @@ c:central:san-antonio,San Antonio,rent,2026-11-23,1
 c:central:julian-augusto-saldivar,Julián Augusto Saldívar,sale,2025-08-25,1
 c:central:julian-augusto-saldivar,Julián Augusto Saldívar,sale,2025-11-24,1
 c:central:julian-augusto-saldivar,Julián Augusto Saldívar,sale,2026-02-23,1
-c:central:julian-augusto-saldivar,Julián Augusto Saldívar,sale,2026-08-31,2
+c:central:julian-augusto-saldivar,Julián Augusto Saldívar,sale,2026-08-31,3
 d:itapua,Itapúa,sale,2025-08-25,1
 d:itapua,Itapúa,sale,2025-09-01,2
 d:itapua,Itapúa,sale,2025-09-08,4
@@ -1443,7 +1446,7 @@ d:itapua,Itapúa,rent,2026-09-07,5
 d:itapua,Itapúa,rent,2026-09-14,5
 d:itapua,Itapúa,rent,2026-09-21,11
 d:itapua,Itapúa,rent,2026-09-28,4
-d:itapua,Itapúa,rent,2026-10-05,5
+d:itapua,Itapúa,rent,2026-10-05,6
 d:itapua,Itapúa,rent,2026-10-12,1
 d:itapua,Itapúa,rent,2026-10-19,5
 d:itapua,Itapúa,rent,2026-10-26,7
@@ -1670,7 +1673,7 @@ d:alto-parana,Alto Paraná,sale,2026-11-09,6
 d:alto-parana,Alto Paraná,sale,2026-11-16,7
 d:alto-parana,Alto Paraná,sale,2026-11-23,6
 d:alto-parana,Alto Paraná,sale,2026-11-30,6
-d:alto-parana,Alto Paraná,sale,2026-12-07,1
+d:alto-parana,Alto Paraná,sale,2026-12-07,3
 d:alto-parana,Alto Paraná,rent,2025-08-25,2
 d:alto-parana,Alto Paraná,rent,2025-09-01,1
 d:alto-parana,Alto Paraná,rent,2025-09-08,4
@@ -1736,7 +1739,7 @@ d:alto-parana,Alto Paraná,rent,2026-11-02,8
 d:alto-parana,Alto Paraná,rent,2026-11-09,6
 d:alto-parana,Alto Paraná,rent,2026-11-16,5
 d:alto-parana,Alto Paraná,rent,2026-11-23,4
-d:alto-parana,Alto Paraná,rent,2026-12-07,1
+d:alto-parana,Alto Paraná,rent,2026-12-07,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2025-08-25,4
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2025-09-08,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2025-09-15,5
@@ -1799,7 +1802,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-11-09,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-11-16,5
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-11-23,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-11-30,5
-c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-12-07,1
+c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-12-07,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2025-08-25,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2025-09-08,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2025-09-15,1
@@ -1858,7 +1861,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2026-11-02,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2026-11-09,5
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2026-11-16,3
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2026-11-23,2
-c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2026-12-07,1
+c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2026-12-07,2
 c:alto-parana:minga-guazu,Minga Guazú,sale,2025-11-10,1
 c:alto-parana:minga-guazu,Minga Guazú,sale,2025-12-22,1
 c:alto-parana:minga-guazu,Minga Guazú,sale,2026-01-12,1
