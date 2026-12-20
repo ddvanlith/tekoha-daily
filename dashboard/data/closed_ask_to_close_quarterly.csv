@@ -34,7 +34,7 @@ py,Paraguay,rent,casa,2025-10-01,101,0,79.2,,17
 py,Paraguay,rent,casa,2026-01-01,124,0,79,,25
 py,Paraguay,rent,casa,2026-04-01,124,0,80.6,,22
 py,Paraguay,rent,casa,2026-07-01,134,0,76.9,,28
-py,Paraguay,rent,casa,2026-10-01,101,0,69.3,-9.5,30
+py,Paraguay,rent,casa,2026-10-01,102,0,69.6,-9.5,30
 py,Paraguay,rent,departamento,2025-07-01,91,0,78,,19
 py,Paraguay,rent,departamento,2025-10-01,197,0,76.1,-6.7,41
 py,Paraguay,rent,departamento,2026-01-01,247,0,78.9,-7.7,47
@@ -46,7 +46,7 @@ py,Paraguay,rent,all,2025-10-01,485,0,73.8,-9.1,115
 py,Paraguay,rent,all,2026-01-01,538,0,76,-8.7,120
 py,Paraguay,rent,all,2026-04-01,523,0,78.8,-8,101
 py,Paraguay,rent,all,2026-07-01,532,0,75.4,-9.1,119
-py,Paraguay,rent,all,2026-10-01,417,0,67.6,-10,123
+py,Paraguay,rent,all,2026-10-01,418,0,67.7,-10,123
 d:asuncion,Asunción,sale,casa,2025-07-01,7,,,,5
 d:asuncion,Asunción,sale,casa,2025-10-01,10,,,,8
 d:asuncion,Asunción,sale,casa,2026-01-01,22,,,,14
@@ -127,7 +127,7 @@ d:central,Central,rent,casa,2025-10-01,46,0,78.3,,9
 d:central,Central,rent,casa,2026-01-01,64,0,82.8,,10
 d:central,Central,rent,casa,2026-04-01,65,0,81.5,,12
 d:central,Central,rent,casa,2026-07-01,55,0,78.2,,11
-d:central,Central,rent,casa,2026-10-01,50,0,64,,18
+d:central,Central,rent,casa,2026-10-01,51,0,64.7,,18
 d:central,Central,rent,departamento,2025-07-01,33,0,75.8,,7
 d:central,Central,rent,departamento,2025-10-01,72,0,68.1,,19
 d:central,Central,rent,departamento,2026-01-01,82,0,81.7,,12
@@ -139,7 +139,7 @@ d:central,Central,rent,all,2025-10-01,199,0,65.3,-10,63
 d:central,Central,rent,all,2026-01-01,227,0,78.4,-9.1,45
 d:central,Central,rent,all,2026-04-01,244,0,79.1,-8,45
 d:central,Central,rent,all,2026-07-01,221,0,76,-9.1,47
-d:central,Central,rent,all,2026-10-01,173,0,59,-10,65
+d:central,Central,rent,all,2026-10-01,174,0,59.2,-10,65
 c:central:luque,Luque,sale,casa,2025-07-01,5,,,,2
 c:central:luque,Luque,sale,casa,2025-10-01,17,,,,7
 c:central:luque,Luque,sale,casa,2026-01-01,5,,,,2
@@ -304,7 +304,7 @@ c:central:fernando-de-la-mora,Fernando de la Mora,rent,casa,2025-10-01,5,,,,0
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,casa,2026-01-01,7,,,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,casa,2026-04-01,3,,,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,casa,2026-07-01,5,,,,1
-c:central:fernando-de-la-mora,Fernando de la Mora,rent,casa,2026-10-01,7,,,,2
+c:central:fernando-de-la-mora,Fernando de la Mora,rent,casa,2026-10-01,8,,,,2
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2025-07-01,4,,,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2025-10-01,26,,,,7
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2026-01-01,21,,,,3
@@ -316,7 +316,42 @@ c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2025-10-01,47,0,66,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-01-01,45,0,73.3,,10
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-04-01,43,0,97.7,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-07-01,34,0,79.4,,6
-c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-10-01,42,0,54.8,,19
+c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-10-01,43,0,55.8,,19
+c:central:nemby,Ñemby,sale,terreno,2025-07-01,4,,,,3
+c:central:nemby,Ñemby,sale,terreno,2025-10-01,6,,,,4
+c:central:nemby,Ñemby,sale,terreno,2026-01-01,11,,,,6
+c:central:nemby,Ñemby,sale,terreno,2026-04-01,6,,,,4
+c:central:nemby,Ñemby,sale,terreno,2026-07-01,10,,,,6
+c:central:nemby,Ñemby,sale,terreno,2026-10-01,1,,,,1
+c:central:nemby,Ñemby,sale,all,2025-07-01,4,,,,3
+c:central:nemby,Ñemby,sale,all,2025-10-01,9,,,,7
+c:central:nemby,Ñemby,sale,all,2026-01-01,14,,,,7
+c:central:nemby,Ñemby,sale,all,2026-04-01,10,,,,5
+c:central:nemby,Ñemby,sale,all,2026-07-01,15,,,,8
+c:central:nemby,Ñemby,sale,all,2026-10-01,3,,,,2
+c:central:nemby,Ñemby,sale,casa,2025-10-01,3,,,,3
+c:central:nemby,Ñemby,sale,casa,2026-01-01,3,,,,1
+c:central:nemby,Ñemby,sale,casa,2026-04-01,3,,,,0
+c:central:nemby,Ñemby,sale,casa,2026-07-01,4,,,,2
+c:central:nemby,Ñemby,sale,casa,2026-10-01,1,,,,0
+c:central:nemby,Ñemby,sale,duplex,2026-04-01,1,,,,1
+c:central:nemby,Ñemby,sale,duplex,2026-07-01,1,,,,0
+c:central:nemby,Ñemby,sale,duplex,2026-10-01,1,,,,1
+c:central:nemby,Ñemby,rent,departamento,2025-07-01,1,,,,1
+c:central:nemby,Ñemby,rent,departamento,2026-01-01,9,,,,0
+c:central:nemby,Ñemby,rent,departamento,2026-04-01,8,,,,1
+c:central:nemby,Ñemby,rent,departamento,2026-07-01,2,,,,0
+c:central:nemby,Ñemby,rent,all,2025-07-01,6,,,,4
+c:central:nemby,Ñemby,rent,all,2025-10-01,7,,,,1
+c:central:nemby,Ñemby,rent,all,2026-01-01,20,,,,3
+c:central:nemby,Ñemby,rent,all,2026-04-01,14,,,,2
+c:central:nemby,Ñemby,rent,all,2026-07-01,10,,,,1
+c:central:nemby,Ñemby,rent,all,2026-10-01,9,,,,7
+c:central:nemby,Ñemby,rent,casa,2025-10-01,2,,,,0
+c:central:nemby,Ñemby,rent,casa,2026-01-01,4,,,,1
+c:central:nemby,Ñemby,rent,casa,2026-04-01,5,,,,0
+c:central:nemby,Ñemby,rent,casa,2026-07-01,5,,,,1
+c:central:nemby,Ñemby,rent,casa,2026-10-01,3,,,,3
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,casa,2025-07-01,1,,,,0
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,casa,2025-10-01,2,,,,1
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,casa,2026-01-01,6,,,,5
@@ -356,41 +391,6 @@ c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,all,2026-01-01,20,,,,3
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,all,2026-04-01,23,,,,8
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,all,2026-07-01,23,,,,7
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,all,2026-10-01,14,,,,2
-c:central:nemby,Ñemby,sale,terreno,2025-07-01,4,,,,3
-c:central:nemby,Ñemby,sale,terreno,2025-10-01,6,,,,4
-c:central:nemby,Ñemby,sale,terreno,2026-01-01,11,,,,6
-c:central:nemby,Ñemby,sale,terreno,2026-04-01,6,,,,4
-c:central:nemby,Ñemby,sale,terreno,2026-07-01,10,,,,6
-c:central:nemby,Ñemby,sale,terreno,2026-10-01,1,,,,1
-c:central:nemby,Ñemby,sale,all,2025-07-01,4,,,,3
-c:central:nemby,Ñemby,sale,all,2025-10-01,9,,,,7
-c:central:nemby,Ñemby,sale,all,2026-01-01,14,,,,7
-c:central:nemby,Ñemby,sale,all,2026-04-01,10,,,,5
-c:central:nemby,Ñemby,sale,all,2026-07-01,15,,,,8
-c:central:nemby,Ñemby,sale,all,2026-10-01,3,,,,2
-c:central:nemby,Ñemby,sale,casa,2025-10-01,3,,,,3
-c:central:nemby,Ñemby,sale,casa,2026-01-01,3,,,,1
-c:central:nemby,Ñemby,sale,casa,2026-04-01,3,,,,0
-c:central:nemby,Ñemby,sale,casa,2026-07-01,4,,,,2
-c:central:nemby,Ñemby,sale,casa,2026-10-01,1,,,,0
-c:central:nemby,Ñemby,sale,duplex,2026-04-01,1,,,,1
-c:central:nemby,Ñemby,sale,duplex,2026-07-01,1,,,,0
-c:central:nemby,Ñemby,sale,duplex,2026-10-01,1,,,,1
-c:central:nemby,Ñemby,rent,departamento,2025-07-01,1,,,,1
-c:central:nemby,Ñemby,rent,departamento,2026-01-01,9,,,,0
-c:central:nemby,Ñemby,rent,departamento,2026-04-01,8,,,,1
-c:central:nemby,Ñemby,rent,departamento,2026-07-01,2,,,,0
-c:central:nemby,Ñemby,rent,all,2025-07-01,6,,,,4
-c:central:nemby,Ñemby,rent,all,2025-10-01,7,,,,1
-c:central:nemby,Ñemby,rent,all,2026-01-01,20,,,,3
-c:central:nemby,Ñemby,rent,all,2026-04-01,14,,,,2
-c:central:nemby,Ñemby,rent,all,2026-07-01,10,,,,1
-c:central:nemby,Ñemby,rent,all,2026-10-01,9,,,,7
-c:central:nemby,Ñemby,rent,casa,2025-10-01,2,,,,0
-c:central:nemby,Ñemby,rent,casa,2026-01-01,4,,,,1
-c:central:nemby,Ñemby,rent,casa,2026-04-01,5,,,,0
-c:central:nemby,Ñemby,rent,casa,2026-07-01,5,,,,1
-c:central:nemby,Ñemby,rent,casa,2026-10-01,3,,,,3
 c:central:capiata,Capiatá,sale,casa,2025-07-01,3,,,,1
 c:central:capiata,Capiatá,sale,casa,2025-10-01,8,,,,4
 c:central:capiata,Capiatá,sale,casa,2026-04-01,8,,,,5

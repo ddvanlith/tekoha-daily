@@ -1,8 +1,9 @@
 close_date,operation,place,barrio,kind,deal_records,deal_kinds,area_m2,area_basis,bedrooms,terminal_ask,ask_currency,ask_usd_sale_date_fx,close_price,close_currency,close_usd_sale_date_fx,close_per_m2,close_usd_per_m2,spread_pct,spread_basis,entry_check,days_to_close,new_since_previous_build,source,mls_id,department_market,city_market
-2026-12-18,rent,"San Lorenzo, Central",,duplex,1,,210,built,3,5000000,PYG,800,5000000,PYG,800,23810,4,0,same currency,0,24,1,remax,143096011-96,Central,San Lorenzo
-2026-12-18,sale,"Hernandarias, Alto Paraná",,terreno,1,,10000,land,,550000000,PYG,87982,530000000,PYG,84783,53000,8,-3.6,same currency,0,381,1,remax,143050087-87,Alto Paraná,Hernandarias
-2026-12-18,rent,Asunción,Herrera,oficina,1,,32,built,,2800000,PYG,448,2800000,PYG,448,87500,14,0,same currency,0,30,1,remax,143037122-105,Asunción,
-2026-12-17,sale,Asunción,Madame Lynch,oficina,1,,72,land,,186050,USD,186050,1153510000,PYG,183738,16020972,2552,-1.2,"cross-currency, at sale-date rate",0,386,1,remax,143098011-304,Asunción,
+2026-12-19,rent,"Fernando de la Mora, Central",,casa,1,,200,built,2,4500000,PYG,720,4500000,PYG,720,22500,4,0,same currency,0,45,1,remax,143072093-35,Central,Fernando de la Mora
+2026-12-18,rent,"San Lorenzo, Central",,duplex,1,,210,built,3,5000000,PYG,800,5000000,PYG,800,23810,4,0,same currency,0,24,0,remax,143096011-96,Central,San Lorenzo
+2026-12-18,sale,"Hernandarias, Alto Paraná",,terreno,1,,10000,land,,550000000,PYG,87982,530000000,PYG,84783,53000,8,-3.6,same currency,0,381,0,remax,143050087-87,Alto Paraná,Hernandarias
+2026-12-18,rent,Asunción,Herrera,oficina,1,,32,built,,2800000,PYG,448,2800000,PYG,448,87500,14,0,same currency,0,30,0,remax,143037122-105,Asunción,
+2026-12-17,sale,Asunción,Madame Lynch,oficina,1,,72,land,,186050,USD,186050,1153510000,PYG,183738,16020972,2552,-1.2,"cross-currency, at sale-date rate",0,386,0,remax,143098011-304,Asunción,
 2026-12-17,rent,"San Lorenzo, Central",,duplex,1,,148,built,3,3500000,PYG,558,3000000,PYG,478,20270,3,-14.3,same currency,0,146,0,remax,143026188-101,Central,San Lorenzo
 2026-12-17,sale,Asunción,San Vicente,terreno,1,,471,land,,600000000,PYG,95571,550000000,PYG,87607,1167728,186,-8.3,same currency,0,41,0,remax,143036162-21,Asunción,
 2026-12-17,sale,Asunción,Barrio Jara,departamento,1,,314,land,,4987110000,PYG,794375,4987110000,PYG,794375,15882516,2530,0,same currency,0,,0,remax,143063138-83,Asunción,
@@ -214,21 +215,3 @@ close_date,operation,place,barrio,kind,deal_records,deal_kinds,area_m2,area_basi
 2026-11-21,sale,Asunción,La Encarnación,casa,1,,180,built,5,120000,USD,120000,701500000,PYG,109706,3897222,609,-8.6,"cross-currency, at sale-date rate",0,254,0,remax,143072083-38,Asunción,
 2026-11-21,rent,Asunción,Recoleta,oficina,1,,,,,1000000,PYG,156,1000000,PYG,156,,,0,same currency,0,134,0,remax,143026210-5,Asunción,
 2026-11-21,rent,Asunción,Villa Morra,departamento,1,,48,land,1,4100000,PYG,641,4100000,PYG,641,85417,13,0,same currency,0,9,0,remax,143056047-129,Asunción,
-2026-11-20,sale,Asunción,Bella Vista,departamento,1,,60,land,2,73000,USD,73000,467200000,PYG,73064,7786667,1218,0.1,"cross-currency, at sale-date rate",0,44,1,remax,143098039-28,Asunción,
-2026-11-20,sale,"Lambaré, Central",,terreno,1,,372,land,,330000000,PYG,51608,330000000,PYG,51608,887097,139,0,same currency,0,22,0,remax,143063094-272,Central,Lambaré
-2026-11-20,rent,"Villa Elisa, Central",,local,1,,50,built,,1500000,PYG,235,1500000,PYG,235,30000,5,0,same currency,0,105,0,remax,143063098-64,Central,Villa Elisa
-2026-11-20,rent,Asunción,Villa Aurelia,casa,1,,90,built,2,3000000,PYG,469,3000000,PYG,469,33333,5,0,same currency,0,10,0,remax,143080226-28,Asunción,
-2026-11-20,rent,Asunción,Recoleta,terreno,1,,,,,800,USD,800,4092000,PYG,640,,,-20,"cross-currency, at sale-date rate",0,213,0,remax,143098052-32,Asunción,
-2026-11-20,rent,Asunción,Las Lomas (Carmelitas),departamento,1,,47,land,1,850,USD,850,5635500,PYG,881,119904,19,3.7,"cross-currency, at sale-date rate",0,17,0,remax,143056047-128,Asunción,
-2026-11-20,sale,"Encarnación, Itapúa",,departamento,1,,55,land,1,65000,USD,65000,416455000,PYG,65128,7537647,1179,0.2,"cross-currency, at sale-date rate",0,165,0,remax,143011007-2221,Itapúa,Encarnación
-2026-11-20,sale,"San Bernardino, Cordillera",,terreno,1,,819,land,,310000000,PYG,48480,300000000,PYG,46916,366300,57,-3.2,same currency,0,135,0,remax,143098067-36,Cordillera,San Bernardino
-2026-11-20,sale,"Encarnación, Itapúa",,terreno,1,,,,,600000000,PYG,93832,600000000,PYG,93832,,,0,same currency,0,23,0,remax,143011007-2296,Itapúa,Encarnación
-2026-11-20,sale,"Luque, Central",,casa,1,,200,built,3,700000000,PYG,109471,600000000,PYG,93832,3000000,469,-14.3,same currency,0,213,0,remax,143098041-29,Central,Luque
-2026-11-20,sale,"Encarnación, Itapúa",,terreno,1,,611,land,,42000,USD,42000,269094000,PYG,42083,440416,69,0.2,"cross-currency, at sale-date rate",0,119,0,remax,143011007-2254,Itapúa,Encarnación
-2026-11-20,rent,"Encarnación, Itapúa",,departamento,1,,200,land,3,8000000,PYG,1251,8000000,PYG,1251,40000,6,0,same currency,0,22,0,remax,143011007-2297,Itapúa,Encarnación
-2026-11-20,sale,"Lambaré, Central",,terreno,1,,205,land,,77900,USD,77900,489212000,PYG,76507,2386400,373,-1.8,"cross-currency, at sale-date rate",0,95,0,remax,143063190-419,Central,Lambaré
-2026-11-20,sale,"Luque, Central",,terreno,1,,360,land,,265000000,PYG,41443,260000000,PYG,40661,722222,113,-1.9,same currency,0,25,0,remax,143061056-167,Central,Luque
-2026-11-20,sale,"Ciudad del Este, Alto Paraná",,local,1,,,,,310000,USD,310000,1800000000,PYG,281497,,,-9.2,"cross-currency, at sale-date rate",0,1199,0,remax,143050065-25,Alto Paraná,Ciudad del Este
-2026-11-20,rent,"Ciudad del Este, Alto Paraná",,deposito,1,,,,,10409437,USD,10409437,10409437,USD,10409437,,,0,same currency,0,,0,remax,143050055-168,Alto Paraná,Ciudad del Este
-2026-11-20,sale,"Luque, Central",,casa,1,,77,built,2,399000000,PYG,62398,378000000,PYG,59114,4909091,768,-5.3,same currency,0,1,0,remax,143037122-106,Central,Luque
-2026-11-20,sale,"Santa Rita, Alto Paraná",,terreno,1,,,,,30000,USD,30000,305500000,PYG,47776,,,59.3,"cross-currency, at sale-date rate",0,505,0,remax,143065028-57,Alto Paraná,
