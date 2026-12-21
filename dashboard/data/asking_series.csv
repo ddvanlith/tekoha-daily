@@ -100,11 +100,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-23,c:central:limpio,Limpio,asking_price_usd,casa,56521,132,remax uprop cb psir prestige
 2026-09-23,c:central:limpio,Limpio,asking_price_usd,terreno,35094,182,remax uprop cb psir prestige
 2026-09-23,c:central:limpio,Limpio,asking_usd_per_m2_built,casa,698,98,remax uprop cb psir prestige
-2026-09-23,c:central:ypane,c:central:ypane,active_sale,,478,478,remax uprop cb psir prestige
-2026-09-23,c:central:ypane,c:central:ypane,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-23,c:central:ypane,c:central:ypane,asking_price_usd,casa,47242,39,remax uprop cb psir prestige
-2026-09-23,c:central:ypane,c:central:ypane,asking_price_usd,terreno,32694,146,remax uprop cb psir prestige
-2026-09-23,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,485,29,remax uprop cb psir prestige
+2026-09-23,c:central:ypane,Ypané,active_sale,,478,478,remax uprop cb psir prestige
+2026-09-23,c:central:ypane,Ypané,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-23,c:central:ypane,Ypané,asking_price_usd,casa,47242,39,remax uprop cb psir prestige
+2026-09-23,c:central:ypane,Ypané,asking_price_usd,terreno,32694,146,remax uprop cb psir prestige
+2026-09-23,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,485,29,remax uprop cb psir prestige
 2026-09-23,c:central:ypacarai,Ypacaraí,active_sale,,448,448,remax uprop cb psir prestige
 2026-09-23,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax uprop cb psir prestige
 2026-09-23,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,92796,28,remax uprop cb psir prestige
@@ -341,11 +341,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-24,c:central:aregua,Areguá,asking_price_usd,casa,84370,86,remax uprop cb psir prestige
 2026-09-24,c:central:aregua,Areguá,asking_price_usd,terreno,26998,154,remax uprop cb psir prestige
 2026-09-24,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,634,65,remax uprop cb psir prestige
-2026-09-24,c:central:ypane,c:central:ypane,active_sale,,521,521,remax uprop cb psir prestige
-2026-09-24,c:central:ypane,c:central:ypane,active_rent,,26,26,remax uprop cb psir prestige
-2026-09-24,c:central:ypane,c:central:ypane,asking_price_usd,casa,47247,39,remax uprop cb psir prestige
-2026-09-24,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28686,151,remax uprop cb psir prestige
-2026-09-24,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,485,29,remax uprop cb psir prestige
+2026-09-24,c:central:ypane,Ypané,active_sale,,521,521,remax uprop cb psir prestige
+2026-09-24,c:central:ypane,Ypané,active_rent,,26,26,remax uprop cb psir prestige
+2026-09-24,c:central:ypane,Ypané,asking_price_usd,casa,47247,39,remax uprop cb psir prestige
+2026-09-24,c:central:ypane,Ypané,asking_price_usd,terreno,28686,151,remax uprop cb psir prestige
+2026-09-24,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,485,29,remax uprop cb psir prestige
 2026-09-24,c:central:ypacarai,Ypacaraí,active_sale,,421,421,remax uprop cb psir prestige
 2026-09-24,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax uprop cb psir prestige
 2026-09-24,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,92807,28,remax uprop cb psir prestige
@@ -583,11 +583,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-25,c:central:aregua,Areguá,asking_price_usd,casa,93308,71,remax uprop cb psir prestige
 2026-09-25,c:central:aregua,Areguá,asking_price_usd,terreno,26720,134,remax uprop cb psir prestige
 2026-09-25,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,619,50,remax uprop cb psir prestige
-2026-09-25,c:central:ypane,c:central:ypane,active_sale,,444,444,remax uprop cb psir prestige
-2026-09-25,c:central:ypane,c:central:ypane,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-25,c:central:ypane,c:central:ypane,asking_price_usd,casa,47927,36,remax uprop cb psir prestige
-2026-09-25,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28841,131,remax uprop cb psir prestige
-2026-09-25,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,515,27,remax uprop cb psir prestige
+2026-09-25,c:central:ypane,Ypané,active_sale,,444,444,remax uprop cb psir prestige
+2026-09-25,c:central:ypane,Ypané,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-25,c:central:ypane,Ypané,asking_price_usd,casa,47927,36,remax uprop cb psir prestige
+2026-09-25,c:central:ypane,Ypané,asking_price_usd,terreno,28841,131,remax uprop cb psir prestige
+2026-09-25,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,515,27,remax uprop cb psir prestige
 2026-09-25,c:central:itaugua,Itauguá,active_sale,,413,413,remax uprop cb psir prestige
 2026-09-25,c:central:itaugua,Itauguá,active_rent,,24,24,remax uprop cb psir prestige
 2026-09-25,c:central:itaugua,Itauguá,asking_price_usd,casa,59378,64,remax uprop cb psir prestige
@@ -818,11 +818,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,departamento,60000,88,remax uprop cb psir prestige
 2026-09-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,terreno,91385,166,remax uprop cb psir prestige
 2026-09-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_usd_per_m2_built,casa,690,79,remax uprop cb psir prestige
-2026-09-26,c:central:ypane,c:central:ypane,active_sale,,447,447,remax uprop cb psir prestige
-2026-09-26,c:central:ypane,c:central:ypane,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-26,c:central:ypane,c:central:ypane,asking_price_usd,casa,48087,36,remax uprop cb psir prestige
-2026-09-26,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28937,131,remax uprop cb psir prestige
-2026-09-26,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,517,27,remax uprop cb psir prestige
+2026-09-26,c:central:ypane,Ypané,active_sale,,447,447,remax uprop cb psir prestige
+2026-09-26,c:central:ypane,Ypané,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-26,c:central:ypane,Ypané,asking_price_usd,casa,48087,36,remax uprop cb psir prestige
+2026-09-26,c:central:ypane,Ypané,asking_price_usd,terreno,28937,131,remax uprop cb psir prestige
+2026-09-26,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,517,27,remax uprop cb psir prestige
 2026-09-26,c:central:itaugua,Itauguá,active_sale,,419,419,remax uprop cb psir prestige
 2026-09-26,c:central:itaugua,Itauguá,active_rent,,24,24,remax uprop cb psir prestige
 2026-09-26,c:central:itaugua,Itauguá,asking_price_usd,casa,59577,65,remax uprop cb psir prestige
@@ -1053,11 +1053,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-27,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,departamento,60000,88,remax uprop cb psir prestige
 2026-09-27,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,terreno,91385,166,remax uprop cb psir prestige
 2026-09-27,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_usd_per_m2_built,casa,690,79,remax uprop cb psir prestige
-2026-09-27,c:central:ypane,c:central:ypane,active_sale,,435,435,remax uprop cb psir prestige
-2026-09-27,c:central:ypane,c:central:ypane,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-27,c:central:ypane,c:central:ypane,asking_price_usd,casa,48087,36,remax uprop cb psir prestige
-2026-09-27,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28937,129,remax uprop cb psir prestige
-2026-09-27,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,517,27,remax uprop cb psir prestige
+2026-09-27,c:central:ypane,Ypané,active_sale,,435,435,remax uprop cb psir prestige
+2026-09-27,c:central:ypane,Ypané,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-27,c:central:ypane,Ypané,asking_price_usd,casa,48087,36,remax uprop cb psir prestige
+2026-09-27,c:central:ypane,Ypané,asking_price_usd,terreno,28937,129,remax uprop cb psir prestige
+2026-09-27,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,517,27,remax uprop cb psir prestige
 2026-09-27,c:central:itaugua,Itauguá,active_sale,,418,418,remax uprop cb psir prestige
 2026-09-27,c:central:itaugua,Itauguá,active_rent,,24,24,remax uprop cb psir prestige
 2026-09-27,c:central:itaugua,Itauguá,asking_price_usd,casa,59577,65,remax uprop cb psir prestige
@@ -1288,11 +1288,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-28,c:central:aregua,Areguá,asking_price_usd,casa,93621,71,remax uprop cb psir prestige
 2026-09-28,c:central:aregua,Areguá,asking_price_usd,terreno,26810,134,remax uprop cb psir prestige
 2026-09-28,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,621,50,remax uprop cb psir prestige
-2026-09-28,c:central:ypane,c:central:ypane,active_sale,,425,425,remax uprop cb psir prestige
-2026-09-28,c:central:ypane,c:central:ypane,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-28,c:central:ypane,c:central:ypane,asking_price_usd,casa,48087,36,remax uprop cb psir prestige
-2026-09-28,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28937,129,remax uprop cb psir prestige
-2026-09-28,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,517,27,remax uprop cb psir prestige
+2026-09-28,c:central:ypane,Ypané,active_sale,,425,425,remax uprop cb psir prestige
+2026-09-28,c:central:ypane,Ypané,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-28,c:central:ypane,Ypané,asking_price_usd,casa,48087,36,remax uprop cb psir prestige
+2026-09-28,c:central:ypane,Ypané,asking_price_usd,terreno,28937,129,remax uprop cb psir prestige
+2026-09-28,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,517,27,remax uprop cb psir prestige
 2026-09-28,c:central:itaugua,Itauguá,active_sale,,421,421,remax uprop cb psir prestige
 2026-09-28,c:central:itaugua,Itauguá,active_rent,,24,24,remax uprop cb psir prestige
 2026-09-28,c:central:itaugua,Itauguá,asking_price_usd,casa,59577,65,remax uprop cb psir prestige
@@ -1528,11 +1528,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-09-29,c:central:itaugua,Itauguá,asking_price_usd,casa,59577,65,remax uprop cb psir prestige
 2026-09-29,c:central:itaugua,Itauguá,asking_price_usd,terreno,23831,147,remax uprop cb psir prestige
 2026-09-29,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,596,61,remax uprop cb psir prestige
-2026-09-29,c:central:ypane,c:central:ypane,active_sale,,401,401,remax uprop cb psir prestige
-2026-09-29,c:central:ypane,c:central:ypane,active_rent,,7,7,remax uprop cb psir prestige
-2026-09-29,c:central:ypane,c:central:ypane,asking_price_usd,casa,48087,36,remax uprop cb psir prestige
-2026-09-29,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28937,129,remax uprop cb psir prestige
-2026-09-29,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,517,27,remax uprop cb psir prestige
+2026-09-29,c:central:ypane,Ypané,active_sale,,401,401,remax uprop cb psir prestige
+2026-09-29,c:central:ypane,Ypané,active_rent,,7,7,remax uprop cb psir prestige
+2026-09-29,c:central:ypane,Ypané,asking_price_usd,casa,48087,36,remax uprop cb psir prestige
+2026-09-29,c:central:ypane,Ypané,asking_price_usd,terreno,28937,129,remax uprop cb psir prestige
+2026-09-29,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,517,27,remax uprop cb psir prestige
 2026-09-29,c:central:villeta,Villeta,active_sale,,306,306,remax uprop cb psir prestige
 2026-09-29,c:central:villeta,Villeta,active_rent,,9,9,remax uprop cb psir prestige
 2026-09-29,c:central:villeta,Villeta,asking_price_usd,casa,62981,22,remax uprop cb psir prestige
@@ -1763,11 +1763,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-01,c:central:itaugua,Itauguá,asking_price_usd,casa,60117,66,remax uprop cb psir prestige
 2026-10-01,c:central:itaugua,Itauguá,asking_price_usd,terreno,24047,147,remax uprop cb psir prestige
 2026-10-01,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,598,62,remax uprop cb psir prestige
-2026-10-01,c:central:ypane,c:central:ypane,active_sale,,364,364,remax uprop cb psir prestige
-2026-10-01,c:central:ypane,c:central:ypane,active_rent,,7,7,remax uprop cb psir prestige
-2026-10-01,c:central:ypane,c:central:ypane,asking_price_usd,casa,48093,35,remax uprop cb psir prestige
-2026-10-01,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29200,129,remax uprop cb psir prestige
-2026-10-01,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,533,26,remax uprop cb psir prestige
+2026-10-01,c:central:ypane,Ypané,active_sale,,364,364,remax uprop cb psir prestige
+2026-10-01,c:central:ypane,Ypané,active_rent,,7,7,remax uprop cb psir prestige
+2026-10-01,c:central:ypane,Ypané,asking_price_usd,casa,48093,35,remax uprop cb psir prestige
+2026-10-01,c:central:ypane,Ypané,asking_price_usd,terreno,29200,129,remax uprop cb psir prestige
+2026-10-01,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,533,26,remax uprop cb psir prestige
 2026-10-01,c:central:villeta,Villeta,active_sale,,276,276,remax uprop cb psir prestige
 2026-10-01,c:central:villeta,Villeta,active_rent,,9,9,remax uprop cb psir prestige
 2026-10-01,c:central:villeta,Villeta,asking_price_usd,casa,63552,23,remax uprop cb psir prestige
@@ -1998,11 +1998,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-02,c:central:itaugua,Itauguá,asking_price_usd,casa,59820,65,remax uprop cb psir prestige
 2026-10-02,c:central:itaugua,Itauguá,asking_price_usd,terreno,23928,147,remax uprop cb psir prestige
 2026-10-02,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,581,61,remax uprop cb psir prestige
-2026-10-02,c:central:ypane,c:central:ypane,active_sale,,342,342,remax uprop cb psir prestige
-2026-10-02,c:central:ypane,c:central:ypane,active_rent,,7,7,remax uprop cb psir prestige
-2026-10-02,c:central:ypane,c:central:ypane,asking_price_usd,casa,47856,35,remax uprop cb psir prestige
-2026-10-02,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29055,129,remax uprop cb psir prestige
-2026-10-02,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,531,26,remax uprop cb psir prestige
+2026-10-02,c:central:ypane,Ypané,active_sale,,342,342,remax uprop cb psir prestige
+2026-10-02,c:central:ypane,Ypané,active_rent,,7,7,remax uprop cb psir prestige
+2026-10-02,c:central:ypane,Ypané,asking_price_usd,casa,47856,35,remax uprop cb psir prestige
+2026-10-02,c:central:ypane,Ypané,asking_price_usd,terreno,29055,129,remax uprop cb psir prestige
+2026-10-02,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,531,26,remax uprop cb psir prestige
 2026-10-02,c:central:ypacarai,Ypacaraí,active_sale,,266,266,remax uprop cb psir prestige
 2026-10-02,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax uprop cb psir prestige
 2026-10-02,c:central:ypacarai,Ypacaraí,asking_price_usd,terreno,34183,108,remax uprop cb psir prestige
@@ -2231,11 +2231,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-03,c:central:itaugua,Itauguá,asking_price_usd,casa,68991,134,remax infocasas uprop cb psir prestige
 2026-10-03,c:central:itaugua,Itauguá,asking_price_usd,terreno,28448,220,remax infocasas uprop cb psir prestige
 2026-10-03,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,570,124,remax infocasas uprop cb psir prestige
-2026-10-03,c:central:ypane,c:central:ypane,active_sale,,315,315,remax infocasas uprop cb psir prestige
-2026-10-03,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-03,c:central:ypane,c:central:ypane,asking_price_usd,casa,78360,85,remax infocasas uprop cb psir prestige
-2026-10-03,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29385,212,remax infocasas uprop cb psir prestige
-2026-10-03,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,530,74,remax infocasas uprop cb psir prestige
+2026-10-03,c:central:ypane,Ypané,active_sale,,315,315,remax infocasas uprop cb psir prestige
+2026-10-03,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-03,c:central:ypane,Ypané,asking_price_usd,casa,78360,85,remax infocasas uprop cb psir prestige
+2026-10-03,c:central:ypane,Ypané,asking_price_usd,terreno,29385,212,remax infocasas uprop cb psir prestige
+2026-10-03,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,530,74,remax infocasas uprop cb psir prestige
 2026-10-03,c:central:ypacarai,Ypacaraí,active_sale,,262,262,remax infocasas uprop cb psir prestige
 2026-10-03,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-03,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,98802,68,remax infocasas uprop cb psir prestige
@@ -2477,11 +2477,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-04,c:central:itaugua,Itauguá,asking_price_usd,casa,69843,137,remax infocasas uprop cb psir prestige
 2026-10-04,c:central:itaugua,Itauguá,asking_price_usd,terreno,27256,229,remax infocasas uprop cb psir prestige
 2026-10-04,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,571,125,remax infocasas uprop cb psir prestige
-2026-10-04,c:central:ypane,c:central:ypane,active_sale,,313,313,remax infocasas uprop cb psir prestige
-2026-10-04,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-04,c:central:ypane,c:central:ypane,asking_price_usd,casa,78360,89,remax infocasas uprop cb psir prestige
-2026-10-04,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28959,215,remax infocasas uprop cb psir prestige
-2026-10-04,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,530,78,remax infocasas uprop cb psir prestige
+2026-10-04,c:central:ypane,Ypané,active_sale,,313,313,remax infocasas uprop cb psir prestige
+2026-10-04,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-04,c:central:ypane,Ypané,asking_price_usd,casa,78360,89,remax infocasas uprop cb psir prestige
+2026-10-04,c:central:ypane,Ypané,asking_price_usd,terreno,28959,215,remax infocasas uprop cb psir prestige
+2026-10-04,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,530,78,remax infocasas uprop cb psir prestige
 2026-10-04,c:central:ypacarai,Ypacaraí,active_sale,,272,272,remax infocasas uprop cb psir prestige
 2026-10-04,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-04,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,98802,70,remax infocasas uprop cb psir prestige
@@ -2718,11 +2718,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-05,c:central:itaugua,Itauguá,asking_price_usd,casa,71802,140,remax infocasas uprop cb psir prestige
 2026-10-05,c:central:itaugua,Itauguá,asking_price_usd,terreno,27256,233,remax infocasas uprop cb psir prestige
 2026-10-05,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,575,127,remax infocasas uprop cb psir prestige
-2026-10-05,c:central:ypane,c:central:ypane,active_sale,,313,313,remax infocasas uprop cb psir prestige
-2026-10-05,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-05,c:central:ypane,c:central:ypane,asking_price_usd,casa,78360,91,remax infocasas uprop cb psir prestige
-2026-10-05,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29385,218,remax infocasas uprop cb psir prestige
-2026-10-05,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,530,80,remax infocasas uprop cb psir prestige
+2026-10-05,c:central:ypane,Ypané,active_sale,,313,313,remax infocasas uprop cb psir prestige
+2026-10-05,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-05,c:central:ypane,Ypané,asking_price_usd,casa,78360,91,remax infocasas uprop cb psir prestige
+2026-10-05,c:central:ypane,Ypané,asking_price_usd,terreno,29385,218,remax infocasas uprop cb psir prestige
+2026-10-05,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,530,80,remax infocasas uprop cb psir prestige
 2026-10-05,c:central:ypacarai,Ypacaraí,active_sale,,278,278,remax infocasas uprop cb psir prestige
 2026-10-05,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-05,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,98802,71,remax infocasas uprop cb psir prestige
@@ -2959,11 +2959,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-06,c:central:itaugua,Itauguá,asking_price_usd,casa,71802,132,remax infocasas uprop cb psir prestige
 2026-10-06,c:central:itaugua,Itauguá,asking_price_usd,terreno,27681,232,remax infocasas uprop cb psir prestige
 2026-10-06,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,570,120,remax infocasas uprop cb psir prestige
-2026-10-06,c:central:ypane,c:central:ypane,active_sale,,308,308,remax infocasas uprop cb psir prestige
-2026-10-06,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-06,c:central:ypane,c:central:ypane,asking_price_usd,casa,78360,86,remax infocasas uprop cb psir prestige
-2026-10-06,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29385,218,remax infocasas uprop cb psir prestige
-2026-10-06,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,535,76,remax infocasas uprop cb psir prestige
+2026-10-06,c:central:ypane,Ypané,active_sale,,308,308,remax infocasas uprop cb psir prestige
+2026-10-06,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-06,c:central:ypane,Ypané,asking_price_usd,casa,78360,86,remax infocasas uprop cb psir prestige
+2026-10-06,c:central:ypane,Ypané,asking_price_usd,terreno,29385,218,remax infocasas uprop cb psir prestige
+2026-10-06,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,535,76,remax infocasas uprop cb psir prestige
 2026-10-06,c:central:ypacarai,Ypacaraí,active_sale,,278,278,remax infocasas uprop cb psir prestige
 2026-10-06,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-06,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,98802,70,remax infocasas uprop cb psir prestige
@@ -3196,11 +3196,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-07,c:central:itaugua,Itauguá,asking_price_usd,casa,74553,131,remax infocasas uprop cb psir prestige
 2026-10-07,c:central:itaugua,Itauguá,asking_price_usd,terreno,27422,229,remax infocasas uprop cb psir prestige
 2026-10-07,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,571,118,remax infocasas uprop cb psir prestige
-2026-10-07,c:central:ypane,c:central:ypane,active_sale,,303,303,remax infocasas uprop cb psir prestige
-2026-10-07,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-07,c:central:ypane,c:central:ypane,asking_price_usd,casa,73696,86,remax infocasas uprop cb psir prestige
-2026-10-07,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29136,213,remax infocasas uprop cb psir prestige
-2026-10-07,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,533,75,remax infocasas uprop cb psir prestige
+2026-10-07,c:central:ypane,Ypané,active_sale,,303,303,remax infocasas uprop cb psir prestige
+2026-10-07,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-07,c:central:ypane,Ypané,asking_price_usd,casa,73696,86,remax infocasas uprop cb psir prestige
+2026-10-07,c:central:ypane,Ypané,asking_price_usd,terreno,29136,213,remax infocasas uprop cb psir prestige
+2026-10-07,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,533,75,remax infocasas uprop cb psir prestige
 2026-10-07,c:central:ypacarai,Ypacaraí,active_sale,,274,274,remax infocasas uprop cb psir prestige
 2026-10-07,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-07,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,99405,69,remax infocasas uprop cb psir prestige
@@ -3439,11 +3439,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-08,c:central:itaugua,Itauguá,asking_price_usd,casa,73848,133,remax infocasas uprop cb psir prestige
 2026-10-08,c:central:itaugua,Itauguá,asking_price_usd,terreno,27801,227,remax infocasas uprop cb psir prestige
 2026-10-08,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,579,121,remax infocasas uprop cb psir prestige
-2026-10-08,c:central:ypane,c:central:ypane,active_sale,,307,307,remax infocasas uprop cb psir prestige
-2026-10-08,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-08,c:central:ypane,c:central:ypane,asking_price_usd,casa,79929,87,remax infocasas uprop cb psir prestige
-2026-10-08,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29539,216,remax infocasas uprop cb psir prestige
-2026-10-08,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,541,76,remax infocasas uprop cb psir prestige
+2026-10-08,c:central:ypane,Ypané,active_sale,,307,307,remax infocasas uprop cb psir prestige
+2026-10-08,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-08,c:central:ypane,Ypané,asking_price_usd,casa,79929,87,remax infocasas uprop cb psir prestige
+2026-10-08,c:central:ypane,Ypané,asking_price_usd,terreno,29539,216,remax infocasas uprop cb psir prestige
+2026-10-08,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,541,76,remax infocasas uprop cb psir prestige
 2026-10-08,c:central:ypacarai,Ypacaraí,active_sale,,272,272,remax infocasas uprop cb psir prestige
 2026-10-08,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-08,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100780,70,remax infocasas uprop cb psir prestige
@@ -3682,11 +3682,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-09,c:central:itaugua,Itauguá,asking_price_usd,casa,76476,133,remax infocasas uprop cb psir prestige
 2026-10-09,c:central:itaugua,Itauguá,asking_price_usd,terreno,29711,233,remax infocasas uprop cb psir prestige
 2026-10-09,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,586,120,remax infocasas uprop cb psir prestige
-2026-10-09,c:central:ypane,c:central:ypane,active_sale,,302,302,remax infocasas uprop cb psir prestige
-2026-10-09,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-09,c:central:ypane,c:central:ypane,asking_price_usd,casa,70323,83,remax infocasas uprop cb psir prestige
-2026-10-09,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29887,215,remax infocasas uprop cb psir prestige
-2026-10-09,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,552,72,remax infocasas uprop cb psir prestige
+2026-10-09,c:central:ypane,Ypané,active_sale,,302,302,remax infocasas uprop cb psir prestige
+2026-10-09,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-09,c:central:ypane,Ypané,asking_price_usd,casa,70323,83,remax infocasas uprop cb psir prestige
+2026-10-09,c:central:ypane,Ypané,asking_price_usd,terreno,29887,215,remax infocasas uprop cb psir prestige
+2026-10-09,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,552,72,remax infocasas uprop cb psir prestige
 2026-10-09,c:central:ypacarai,Ypacaraí,active_sale,,274,274,remax infocasas uprop cb psir prestige
 2026-10-09,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-09,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101968,71,remax infocasas uprop cb psir prestige
@@ -3925,11 +3925,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-10,c:central:itaugua,Itauguá,asking_price_usd,casa,80514,134,remax infocasas uprop cb psir prestige
 2026-10-10,c:central:itaugua,Itauguá,asking_price_usd,terreno,29886,233,remax infocasas uprop cb psir prestige
 2026-10-10,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,593,119,remax infocasas uprop cb psir prestige
-2026-10-10,c:central:ypane,c:central:ypane,active_sale,,302,302,remax infocasas uprop cb psir prestige
-2026-10-10,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-10,c:central:ypane,c:central:ypane,asking_price_usd,casa,80869,81,remax infocasas uprop cb psir prestige
-2026-10-10,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29886,217,remax infocasas uprop cb psir prestige
-2026-10-10,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,547,70,remax infocasas uprop cb psir prestige
+2026-10-10,c:central:ypane,Ypané,active_sale,,302,302,remax infocasas uprop cb psir prestige
+2026-10-10,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-10,c:central:ypane,Ypané,asking_price_usd,casa,80869,81,remax infocasas uprop cb psir prestige
+2026-10-10,c:central:ypane,Ypané,asking_price_usd,terreno,29886,217,remax infocasas uprop cb psir prestige
+2026-10-10,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,547,70,remax infocasas uprop cb psir prestige
 2026-10-10,c:central:ypacarai,Ypacaraí,active_sale,,274,274,remax infocasas uprop cb psir prestige
 2026-10-10,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-10,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101965,72,remax infocasas uprop cb psir prestige
@@ -4168,11 +4168,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-11,c:central:aregua,Areguá,asking_price_usd,casa,104602,173,remax infocasas uprop cb psir prestige
 2026-10-11,c:central:aregua,Areguá,asking_price_usd,terreno,31000,201,remax infocasas uprop cb psir prestige
 2026-10-11,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,703,143,remax infocasas uprop cb psir prestige
-2026-10-11,c:central:ypane,c:central:ypane,active_sale,,303,303,remax infocasas uprop cb psir prestige
-2026-10-11,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-11,c:central:ypane,c:central:ypane,asking_price_usd,casa,80869,81,remax infocasas uprop cb psir prestige
-2026-10-11,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29886,218,remax infocasas uprop cb psir prestige
-2026-10-11,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,547,70,remax infocasas uprop cb psir prestige
+2026-10-11,c:central:ypane,Ypané,active_sale,,303,303,remax infocasas uprop cb psir prestige
+2026-10-11,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-11,c:central:ypane,Ypané,asking_price_usd,casa,80869,81,remax infocasas uprop cb psir prestige
+2026-10-11,c:central:ypane,Ypané,asking_price_usd,terreno,29886,218,remax infocasas uprop cb psir prestige
+2026-10-11,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,547,70,remax infocasas uprop cb psir prestige
 2026-10-11,c:central:ypacarai,Ypacaraí,active_sale,,274,274,remax infocasas uprop cb psir prestige
 2026-10-11,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-11,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101965,71,remax infocasas uprop cb psir prestige
@@ -4411,11 +4411,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-12,c:central:aregua,Areguá,asking_price_usd,casa,104602,168,remax infocasas uprop cb psir prestige
 2026-10-12,c:central:aregua,Areguá,asking_price_usd,terreno,31000,197,remax infocasas uprop cb psir prestige
 2026-10-12,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,702,139,remax infocasas uprop cb psir prestige
-2026-10-12,c:central:ypane,c:central:ypane,active_sale,,300,300,remax infocasas uprop cb psir prestige
-2026-10-12,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-12,c:central:ypane,c:central:ypane,asking_price_usd,casa,80869,81,remax infocasas uprop cb psir prestige
-2026-10-12,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30800,215,remax infocasas uprop cb psir prestige
-2026-10-12,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,547,70,remax infocasas uprop cb psir prestige
+2026-10-12,c:central:ypane,Ypané,active_sale,,300,300,remax infocasas uprop cb psir prestige
+2026-10-12,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-12,c:central:ypane,Ypané,asking_price_usd,casa,80869,81,remax infocasas uprop cb psir prestige
+2026-10-12,c:central:ypane,Ypané,asking_price_usd,terreno,30800,215,remax infocasas uprop cb psir prestige
+2026-10-12,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,547,70,remax infocasas uprop cb psir prestige
 2026-10-12,c:central:ypacarai,Ypacaraí,active_sale,,266,266,remax infocasas uprop cb psir prestige
 2026-10-12,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-12,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101965,68,remax infocasas uprop cb psir prestige
@@ -4654,11 +4654,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-13,c:central:aregua,Areguá,asking_price_usd,casa,104942,157,remax infocasas uprop cb psir prestige
 2026-10-13,c:central:aregua,Areguá,asking_price_usd,terreno,30608,192,remax infocasas uprop cb psir prestige
 2026-10-13,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,700,128,remax infocasas uprop cb psir prestige
-2026-10-13,c:central:ypane,c:central:ypane,active_sale,,290,290,remax infocasas uprop cb psir prestige
-2026-10-13,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-13,c:central:ypane,c:central:ypane,asking_price_usd,casa,75208,80,remax infocasas uprop cb psir prestige
-2026-10-13,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30704,206,remax infocasas uprop cb psir prestige
-2026-10-13,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,544,69,remax infocasas uprop cb psir prestige
+2026-10-13,c:central:ypane,Ypané,active_sale,,290,290,remax infocasas uprop cb psir prestige
+2026-10-13,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-13,c:central:ypane,Ypané,asking_price_usd,casa,75208,80,remax infocasas uprop cb psir prestige
+2026-10-13,c:central:ypane,Ypané,asking_price_usd,terreno,30704,206,remax infocasas uprop cb psir prestige
+2026-10-13,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,544,69,remax infocasas uprop cb psir prestige
 2026-10-13,c:central:ypacarai,Ypacaraí,active_sale,,254,254,remax infocasas uprop cb psir prestige
 2026-10-13,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-13,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101444,65,remax infocasas uprop cb psir prestige
@@ -4894,11 +4894,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-14,c:central:aregua,Areguá,asking_price_usd,casa,110412,163,remax infocasas uprop cb psir prestige
 2026-10-14,c:central:aregua,Areguá,asking_price_usd,terreno,30670,193,remax infocasas uprop cb psir prestige
 2026-10-14,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,701,134,remax infocasas uprop cb psir prestige
-2026-10-14,c:central:ypane,c:central:ypane,active_sale,,295,295,remax infocasas uprop cb psir prestige
-2026-10-14,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir prestige
-2026-10-14,c:central:ypane,c:central:ypane,asking_price_usd,casa,75360,80,remax infocasas uprop cb psir prestige
-2026-10-14,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30670,211,remax infocasas uprop cb psir prestige
-2026-10-14,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,545,69,remax infocasas uprop cb psir prestige
+2026-10-14,c:central:ypane,Ypané,active_sale,,295,295,remax infocasas uprop cb psir prestige
+2026-10-14,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir prestige
+2026-10-14,c:central:ypane,Ypané,asking_price_usd,casa,75360,80,remax infocasas uprop cb psir prestige
+2026-10-14,c:central:ypane,Ypané,asking_price_usd,terreno,30670,211,remax infocasas uprop cb psir prestige
+2026-10-14,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,545,69,remax infocasas uprop cb psir prestige
 2026-10-14,c:central:ypacarai,Ypacaraí,active_sale,,259,259,remax infocasas uprop cb psir prestige
 2026-10-14,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir prestige
 2026-10-14,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101649,67,remax infocasas uprop cb psir prestige
@@ -5137,11 +5137,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-15,c:central:aregua,Areguá,asking_price_usd,casa,112295,172,remax infocasas uprop cb psir
 2026-10-15,c:central:aregua,Areguá,asking_price_usd,terreno,31000,195,remax infocasas uprop cb psir
 2026-10-15,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,701,142,remax infocasas uprop cb psir
-2026-10-15,c:central:ypane,c:central:ypane,active_sale,,307,307,remax infocasas uprop cb psir
-2026-10-15,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-15,c:central:ypane,c:central:ypane,asking_price_usd,casa,80712,83,remax infocasas uprop cb psir
-2026-10-15,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29828,220,remax infocasas uprop cb psir
-2026-10-15,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,546,72,remax infocasas uprop cb psir
+2026-10-15,c:central:ypane,Ypané,active_sale,,307,307,remax infocasas uprop cb psir
+2026-10-15,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-15,c:central:ypane,Ypané,asking_price_usd,casa,80712,83,remax infocasas uprop cb psir
+2026-10-15,c:central:ypane,Ypané,asking_price_usd,terreno,29828,220,remax infocasas uprop cb psir
+2026-10-15,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,546,72,remax infocasas uprop cb psir
 2026-10-15,c:central:ypacarai,Ypacaraí,active_sale,,267,267,remax infocasas uprop cb psir
 2026-10-15,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-15,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101767,67,remax infocasas uprop cb psir
@@ -5380,11 +5380,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-16,c:central:aregua,Areguá,asking_price_usd,casa,113800,176,remax infocasas uprop cb psir
 2026-10-16,c:central:aregua,Areguá,asking_price_usd,terreno,30638,193,remax infocasas uprop cb psir
 2026-10-16,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,681,145,remax infocasas uprop cb psir
-2026-10-16,c:central:ypane,c:central:ypane,active_sale,,306,306,remax infocasas uprop cb psir
-2026-10-16,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-16,c:central:ypane,c:central:ypane,asking_price_usd,casa,80535,83,remax infocasas uprop cb psir
-2026-10-16,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29763,219,remax infocasas uprop cb psir
-2026-10-16,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,545,72,remax infocasas uprop cb psir
+2026-10-16,c:central:ypane,Ypané,active_sale,,306,306,remax infocasas uprop cb psir
+2026-10-16,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-16,c:central:ypane,Ypané,asking_price_usd,casa,80535,83,remax infocasas uprop cb psir
+2026-10-16,c:central:ypane,Ypané,asking_price_usd,terreno,29763,219,remax infocasas uprop cb psir
+2026-10-16,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,545,72,remax infocasas uprop cb psir
 2026-10-16,c:central:ypacarai,Ypacaraí,active_sale,,265,265,remax infocasas uprop cb psir
 2026-10-16,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-16,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101544,67,remax infocasas uprop cb psir
@@ -5622,11 +5622,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-17,c:central:aregua,Areguá,asking_price_usd,casa,110954,178,remax infocasas uprop cb psir
 2026-10-17,c:central:aregua,Areguá,asking_price_usd,terreno,30339,190,remax infocasas uprop cb psir
 2026-10-17,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,683,147,remax infocasas uprop cb psir
-2026-10-17,c:central:ypane,c:central:ypane,active_sale,,308,308,remax infocasas uprop cb psir
-2026-10-17,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-17,c:central:ypane,c:central:ypane,asking_price_usd,casa,79748,82,remax infocasas uprop cb psir
-2026-10-17,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29472,222,remax infocasas uprop cb psir
-2026-10-17,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,526,71,remax infocasas uprop cb psir
+2026-10-17,c:central:ypane,Ypané,active_sale,,308,308,remax infocasas uprop cb psir
+2026-10-17,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-17,c:central:ypane,Ypané,asking_price_usd,casa,79748,82,remax infocasas uprop cb psir
+2026-10-17,c:central:ypane,Ypané,asking_price_usd,terreno,29472,222,remax infocasas uprop cb psir
+2026-10-17,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,526,71,remax infocasas uprop cb psir
 2026-10-17,c:central:ypacarai,Ypacaraí,active_sale,,255,255,remax infocasas uprop cb psir
 2026-10-17,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-17,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100552,64,remax infocasas uprop cb psir
@@ -5864,11 +5864,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-18,c:central:aregua,Areguá,asking_price_usd,casa,110954,174,remax infocasas uprop cb psir
 2026-10-18,c:central:aregua,Areguá,asking_price_usd,terreno,29905,186,remax infocasas uprop cb psir
 2026-10-18,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,674,143,remax infocasas uprop cb psir
-2026-10-18,c:central:ypane,c:central:ypane,active_sale,,306,306,remax infocasas uprop cb psir
-2026-10-18,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-18,c:central:ypane,c:central:ypane,asking_price_usd,casa,79748,82,remax infocasas uprop cb psir
-2026-10-18,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29905,220,remax infocasas uprop cb psir
-2026-10-18,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,526,71,remax infocasas uprop cb psir
+2026-10-18,c:central:ypane,Ypané,active_sale,,306,306,remax infocasas uprop cb psir
+2026-10-18,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-18,c:central:ypane,Ypané,asking_price_usd,casa,79748,82,remax infocasas uprop cb psir
+2026-10-18,c:central:ypane,Ypané,asking_price_usd,terreno,29905,220,remax infocasas uprop cb psir
+2026-10-18,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,526,71,remax infocasas uprop cb psir
 2026-10-18,c:central:ypacarai,Ypacaraí,active_sale,,249,249,remax infocasas uprop cb psir
 2026-10-18,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-18,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100552,63,remax infocasas uprop cb psir
@@ -6106,11 +6106,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-19,c:central:aregua,Areguá,asking_price_usd,casa,112687,176,remax infocasas uprop cb psir
 2026-10-19,c:central:aregua,Areguá,asking_price_usd,terreno,30339,184,remax infocasas uprop cb psir
 2026-10-19,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,693,145,remax infocasas uprop cb psir
-2026-10-19,c:central:ypane,c:central:ypane,active_sale,,305,305,remax infocasas uprop cb psir
-2026-10-19,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-19,c:central:ypane,c:central:ypane,asking_price_usd,casa,79748,82,remax infocasas uprop cb psir
-2026-10-19,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30800,219,remax infocasas uprop cb psir
-2026-10-19,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,526,71,remax infocasas uprop cb psir
+2026-10-19,c:central:ypane,Ypané,active_sale,,305,305,remax infocasas uprop cb psir
+2026-10-19,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-19,c:central:ypane,Ypané,asking_price_usd,casa,79748,82,remax infocasas uprop cb psir
+2026-10-19,c:central:ypane,Ypané,asking_price_usd,terreno,30800,219,remax infocasas uprop cb psir
+2026-10-19,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,526,71,remax infocasas uprop cb psir
 2026-10-19,c:central:ypacarai,Ypacaraí,active_sale,,252,252,remax infocasas uprop cb psir
 2026-10-19,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-19,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100552,64,remax infocasas uprop cb psir
@@ -6348,11 +6348,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-20,c:central:aregua,Areguá,asking_price_usd,casa,109871,179,remax infocasas uprop cb psir
 2026-10-20,c:central:aregua,Areguá,asking_price_usd,terreno,30520,184,remax infocasas uprop cb psir
 2026-10-20,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,667,149,remax infocasas uprop cb psir
-2026-10-20,c:central:ypane,c:central:ypane,active_sale,,310,310,remax infocasas uprop cb psir
-2026-10-20,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-20,c:central:ypane,c:central:ypane,asking_price_usd,casa,86327,85,remax infocasas uprop cb psir
-2026-10-20,c:central:ypane,c:central:ypane,asking_price_usd,terreno,29648,221,remax infocasas uprop cb psir
-2026-10-20,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,530,73,remax infocasas uprop cb psir
+2026-10-20,c:central:ypane,Ypané,active_sale,,310,310,remax infocasas uprop cb psir
+2026-10-20,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-20,c:central:ypane,Ypané,asking_price_usd,casa,86327,85,remax infocasas uprop cb psir
+2026-10-20,c:central:ypane,Ypané,asking_price_usd,terreno,29648,221,remax infocasas uprop cb psir
+2026-10-20,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,530,73,remax infocasas uprop cb psir
 2026-10-20,c:central:ypacarai,Ypacaraí,active_sale,,250,250,remax infocasas uprop cb psir
 2026-10-20,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-20,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101151,67,remax infocasas uprop cb psir
@@ -6588,11 +6588,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-21,c:central:aregua,Areguá,asking_price_usd,casa,107568,170,remax infocasas uprop cb psir
 2026-10-21,c:central:aregua,Areguá,asking_price_usd,terreno,30705,182,remax infocasas uprop cb psir
 2026-10-21,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,663,141,remax infocasas uprop cb psir
-2026-10-21,c:central:ypane,c:central:ypane,active_sale,,303,303,remax infocasas uprop cb psir
-2026-10-21,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-21,c:central:ypane,c:central:ypane,asking_price_usd,casa,83847,84,remax infocasas uprop cb psir
-2026-10-21,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30411,215,remax infocasas uprop cb psir
-2026-10-21,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,517,72,remax infocasas uprop cb psir
+2026-10-21,c:central:ypane,Ypané,active_sale,,303,303,remax infocasas uprop cb psir
+2026-10-21,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-21,c:central:ypane,Ypané,asking_price_usd,casa,83847,84,remax infocasas uprop cb psir
+2026-10-21,c:central:ypane,Ypané,asking_price_usd,terreno,30411,215,remax infocasas uprop cb psir
+2026-10-21,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,517,72,remax infocasas uprop cb psir
 2026-10-21,c:central:ypacarai,Ypacaraí,active_sale,,246,246,remax infocasas uprop cb psir
 2026-10-21,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-21,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100790,64,remax infocasas uprop cb psir
@@ -6828,11 +6828,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-22,c:central:aregua,Areguá,asking_price_usd,casa,107957,168,remax infocasas uprop cb psir
 2026-10-22,c:central:aregua,Areguá,asking_price_usd,terreno,31197,184,remax infocasas uprop cb psir
 2026-10-22,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,665,142,remax infocasas uprop cb psir
-2026-10-22,c:central:ypane,c:central:ypane,active_sale,,309,309,remax infocasas uprop cb psir
-2026-10-22,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-22,c:central:ypane,c:central:ypane,asking_price_usd,casa,84151,86,remax infocasas uprop cb psir
-2026-10-22,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30800,219,remax infocasas uprop cb psir
-2026-10-22,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,505,74,remax infocasas uprop cb psir
+2026-10-22,c:central:ypane,Ypané,active_sale,,309,309,remax infocasas uprop cb psir
+2026-10-22,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-22,c:central:ypane,Ypané,asking_price_usd,casa,84151,86,remax infocasas uprop cb psir
+2026-10-22,c:central:ypane,Ypané,asking_price_usd,terreno,30800,219,remax infocasas uprop cb psir
+2026-10-22,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,505,74,remax infocasas uprop cb psir
 2026-10-22,c:central:ypacarai,Ypacaraí,active_sale,,254,254,remax infocasas uprop cb psir
 2026-10-22,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-22,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,101156,67,remax infocasas uprop cb psir
@@ -7067,11 +7067,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-23,c:central:aregua,Areguá,asking_price_usd,casa,112394,168,remax infocasas uprop cb psir
 2026-10-23,c:central:aregua,Areguá,asking_price_usd,terreno,30260,181,remax infocasas uprop cb psir
 2026-10-23,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,659,140,remax infocasas uprop cb psir
-2026-10-23,c:central:ypane,c:central:ypane,active_sale,,315,315,remax infocasas uprop cb psir
-2026-10-23,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-23,c:central:ypane,c:central:ypane,asking_price_usd,casa,81269,88,remax infocasas uprop cb psir
-2026-10-23,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30800,223,remax infocasas uprop cb psir
-2026-10-23,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,515,76,remax infocasas uprop cb psir
+2026-10-23,c:central:ypane,Ypané,active_sale,,315,315,remax infocasas uprop cb psir
+2026-10-23,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-23,c:central:ypane,Ypané,asking_price_usd,casa,81269,88,remax infocasas uprop cb psir
+2026-10-23,c:central:ypane,Ypané,asking_price_usd,terreno,30800,223,remax infocasas uprop cb psir
+2026-10-23,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,515,76,remax infocasas uprop cb psir
 2026-10-23,c:central:ypacarai,Ypacaraí,active_sale,,258,258,remax infocasas uprop cb psir
 2026-10-23,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-23,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100290,67,remax infocasas uprop cb psir
@@ -7306,11 +7306,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-24,c:central:aregua,Areguá,asking_price_usd,casa,112765,159,remax infocasas uprop cb psir
 2026-10-24,c:central:aregua,Areguá,asking_price_usd,terreno,30360,179,remax infocasas uprop cb psir
 2026-10-24,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,652,131,remax infocasas uprop cb psir
-2026-10-24,c:central:ypane,c:central:ypane,active_sale,,309,309,remax infocasas uprop cb psir
-2026-10-24,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-24,c:central:ypane,c:central:ypane,asking_price_usd,casa,81538,85,remax infocasas uprop cb psir
-2026-10-24,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30580,220,remax infocasas uprop cb psir
-2026-10-24,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,506,73,remax infocasas uprop cb psir
+2026-10-24,c:central:ypane,Ypané,active_sale,,309,309,remax infocasas uprop cb psir
+2026-10-24,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-24,c:central:ypane,Ypané,asking_price_usd,casa,81538,85,remax infocasas uprop cb psir
+2026-10-24,c:central:ypane,Ypané,asking_price_usd,terreno,30580,220,remax infocasas uprop cb psir
+2026-10-24,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,506,73,remax infocasas uprop cb psir
 2026-10-24,c:central:ypacarai,Ypacaraí,active_sale,,254,254,remax infocasas uprop cb psir
 2026-10-24,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-24,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100621,67,remax infocasas uprop cb psir
@@ -7545,11 +7545,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-25,c:central:aregua,Areguá,asking_price_usd,casa,112765,157,remax infocasas uprop cb psir
 2026-10-25,c:central:aregua,Areguá,asking_price_usd,terreno,30360,179,remax infocasas uprop cb psir
 2026-10-25,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,659,129,remax infocasas uprop cb psir
-2026-10-25,c:central:ypane,c:central:ypane,active_sale,,312,312,remax infocasas uprop cb psir
-2026-10-25,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-25,c:central:ypane,c:central:ypane,asking_price_usd,casa,81538,85,remax infocasas uprop cb psir
-2026-10-25,c:central:ypane,c:central:ypane,asking_price_usd,terreno,31227,223,remax infocasas uprop cb psir
-2026-10-25,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,506,73,remax infocasas uprop cb psir
+2026-10-25,c:central:ypane,Ypané,active_sale,,312,312,remax infocasas uprop cb psir
+2026-10-25,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-25,c:central:ypane,Ypané,asking_price_usd,casa,81538,85,remax infocasas uprop cb psir
+2026-10-25,c:central:ypane,Ypané,asking_price_usd,terreno,31227,223,remax infocasas uprop cb psir
+2026-10-25,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,506,73,remax infocasas uprop cb psir
 2026-10-25,c:central:ypacarai,Ypacaraí,active_sale,,252,252,remax infocasas uprop cb psir
 2026-10-25,c:central:ypacarai,Ypacaraí,active_rent,,4,4,remax infocasas uprop cb psir
 2026-10-25,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100621,65,remax infocasas uprop cb psir
@@ -7779,11 +7779,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-26,c:central:aregua,Areguá,asking_price_usd,casa,117970,159,remax infocasas uprop cb psir
 2026-10-26,c:central:aregua,Areguá,asking_price_usd,terreno,31000,179,remax infocasas uprop cb psir
 2026-10-26,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,651,131,remax infocasas uprop cb psir
-2026-10-26,c:central:ypane,c:central:ypane,active_sale,,315,315,remax infocasas uprop cb psir
-2026-10-26,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-26,c:central:ypane,c:central:ypane,asking_price_usd,casa,81538,83,remax infocasas uprop cb psir
-2026-10-26,c:central:ypane,c:central:ypane,asking_price_usd,terreno,31014,228,remax infocasas uprop cb psir
-2026-10-26,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,502,72,remax infocasas uprop cb psir
+2026-10-26,c:central:ypane,Ypané,active_sale,,315,315,remax infocasas uprop cb psir
+2026-10-26,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-26,c:central:ypane,Ypané,asking_price_usd,casa,81538,83,remax infocasas uprop cb psir
+2026-10-26,c:central:ypane,Ypané,asking_price_usd,terreno,31014,228,remax infocasas uprop cb psir
+2026-10-26,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,502,72,remax infocasas uprop cb psir
 2026-10-26,c:central:ypacarai,Ypacaraí,active_sale,,258,258,remax infocasas uprop cb psir
 2026-10-26,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-10-26,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,100621,69,remax infocasas uprop cb psir
@@ -8013,11 +8013,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-27,c:central:aregua,Areguá,asking_price_usd,casa,116876,160,remax infocasas uprop cb psir
 2026-10-27,c:central:aregua,Areguá,asking_price_usd,terreno,30938,179,remax infocasas uprop cb psir
 2026-10-27,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,645,131,remax infocasas uprop cb psir
-2026-10-27,c:central:ypane,c:central:ypane,active_sale,,316,316,remax infocasas uprop cb psir
-2026-10-27,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-27,c:central:ypane,c:central:ypane,asking_price_usd,casa,79923,84,remax infocasas uprop cb psir
-2026-10-27,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30869,228,remax infocasas uprop cb psir
-2026-10-27,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,501,73,remax infocasas uprop cb psir
+2026-10-27,c:central:ypane,Ypané,active_sale,,316,316,remax infocasas uprop cb psir
+2026-10-27,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-27,c:central:ypane,Ypané,asking_price_usd,casa,79923,84,remax infocasas uprop cb psir
+2026-10-27,c:central:ypane,Ypané,asking_price_usd,terreno,30869,228,remax infocasas uprop cb psir
+2026-10-27,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,501,73,remax infocasas uprop cb psir
 2026-10-27,c:central:ypacarai,Ypacaraí,active_sale,,256,256,remax infocasas uprop cb psir
 2026-10-27,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-10-27,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,99688,69,remax infocasas uprop cb psir
@@ -8247,11 +8247,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-28,c:central:aregua,Areguá,asking_price_usd,casa,116176,160,remax infocasas uprop cb psir
 2026-10-28,c:central:aregua,Areguá,asking_price_usd,terreno,30752,179,remax infocasas uprop cb psir
 2026-10-28,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,641,131,remax infocasas uprop cb psir
-2026-10-28,c:central:ypane,c:central:ypane,active_sale,,314,314,remax infocasas uprop cb psir
-2026-10-28,c:central:ypane,c:central:ypane,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-28,c:central:ypane,c:central:ypane,asking_price_usd,casa,79444,84,remax infocasas uprop cb psir
-2026-10-28,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30752,226,remax infocasas uprop cb psir
-2026-10-28,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,498,73,remax infocasas uprop cb psir
+2026-10-28,c:central:ypane,Ypané,active_sale,,314,314,remax infocasas uprop cb psir
+2026-10-28,c:central:ypane,Ypané,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-28,c:central:ypane,Ypané,asking_price_usd,casa,79444,84,remax infocasas uprop cb psir
+2026-10-28,c:central:ypane,Ypané,asking_price_usd,terreno,30752,226,remax infocasas uprop cb psir
+2026-10-28,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,498,73,remax infocasas uprop cb psir
 2026-10-28,c:central:ypacarai,Ypacaraí,active_sale,,255,255,remax infocasas uprop cb psir
 2026-10-28,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-10-28,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,99091,69,remax infocasas uprop cb psir
@@ -8483,11 +8483,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-29,c:central:aregua,Areguá,asking_price_usd,casa,115928,154,remax infocasas uprop cb psir
 2026-10-29,c:central:aregua,Areguá,asking_price_usd,terreno,31000,179,remax infocasas uprop cb psir
 2026-10-29,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,639,124,remax infocasas uprop cb psir
-2026-10-29,c:central:ypane,c:central:ypane,active_sale,,318,318,remax infocasas uprop cb psir
-2026-10-29,c:central:ypane,c:central:ypane,active_rent,,8,8,remax infocasas uprop cb psir
-2026-10-29,c:central:ypane,c:central:ypane,asking_price_usd,casa,78422,88,remax infocasas uprop cb psir
-2026-10-29,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30261,226,remax infocasas uprop cb psir
-2026-10-29,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,490,77,remax infocasas uprop cb psir
+2026-10-29,c:central:ypane,Ypané,active_sale,,318,318,remax infocasas uprop cb psir
+2026-10-29,c:central:ypane,Ypané,active_rent,,8,8,remax infocasas uprop cb psir
+2026-10-29,c:central:ypane,Ypané,asking_price_usd,casa,78422,88,remax infocasas uprop cb psir
+2026-10-29,c:central:ypane,Ypané,asking_price_usd,terreno,30261,226,remax infocasas uprop cb psir
+2026-10-29,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,490,77,remax infocasas uprop cb psir
 2026-10-29,c:central:ypacarai,Ypacaraí,active_sale,,261,261,remax infocasas uprop cb psir
 2026-10-29,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-10-29,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,98880,71,remax infocasas uprop cb psir
@@ -8716,11 +8716,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-30,c:central:aregua,Areguá,asking_price_usd,casa,113385,158,remax infocasas uprop cb psir
 2026-10-30,c:central:aregua,Areguá,asking_price_usd,terreno,32515,177,remax infocasas uprop cb psir
 2026-10-30,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,620,128,remax infocasas uprop cb psir
-2026-10-30,c:central:ypane,c:central:ypane,active_sale,,320,320,remax infocasas uprop cb psir
-2026-10-30,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-30,c:central:ypane,c:central:ypane,asking_price_usd,casa,78369,89,remax infocasas uprop cb psir
-2026-10-30,c:central:ypane,c:central:ypane,asking_price_usd,terreno,30014,227,remax infocasas uprop cb psir
-2026-10-30,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,483,78,remax infocasas uprop cb psir
+2026-10-30,c:central:ypane,Ypané,active_sale,,320,320,remax infocasas uprop cb psir
+2026-10-30,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-30,c:central:ypane,Ypané,asking_price_usd,casa,78369,89,remax infocasas uprop cb psir
+2026-10-30,c:central:ypane,Ypané,asking_price_usd,terreno,30014,227,remax infocasas uprop cb psir
+2026-10-30,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,483,78,remax infocasas uprop cb psir
 2026-10-30,c:central:ypacarai,Ypacaraí,active_sale,,266,266,remax infocasas uprop cb psir
 2026-10-30,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-10-30,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,96711,75,remax infocasas uprop cb psir
@@ -8952,11 +8952,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-10-31,c:central:aregua,Areguá,asking_price_usd,casa,114871,153,remax infocasas uprop cb psir
 2026-10-31,c:central:aregua,Areguá,asking_price_usd,terreno,31970,176,remax infocasas uprop cb psir
 2026-10-31,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,625,124,remax infocasas uprop cb psir
-2026-10-31,c:central:ypane,c:central:ypane,active_sale,,311,311,remax infocasas uprop cb psir
-2026-10-31,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-10-31,c:central:ypane,c:central:ypane,asking_price_usd,casa,77707,86,remax infocasas uprop cb psir
-2026-10-31,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28718,221,remax infocasas uprop cb psir
-2026-10-31,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,486,75,remax infocasas uprop cb psir
+2026-10-31,c:central:ypane,Ypané,active_sale,,311,311,remax infocasas uprop cb psir
+2026-10-31,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-10-31,c:central:ypane,Ypané,asking_price_usd,casa,77707,86,remax infocasas uprop cb psir
+2026-10-31,c:central:ypane,Ypané,asking_price_usd,terreno,28718,221,remax infocasas uprop cb psir
+2026-10-31,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,486,75,remax infocasas uprop cb psir
 2026-10-31,c:central:ypacarai,Ypacaraí,active_sale,,264,264,remax infocasas uprop cb psir
 2026-10-31,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-10-31,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,97978,73,remax infocasas uprop cb psir
@@ -9188,11 +9188,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-01,c:central:aregua,Areguá,asking_price_usd,casa,114871,152,remax infocasas uprop cb psir
 2026-11-01,c:central:aregua,Areguá,asking_price_usd,terreno,30407,175,remax infocasas uprop cb psir
 2026-11-01,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,626,121,remax infocasas uprop cb psir
-2026-11-01,c:central:ypane,c:central:ypane,active_sale,,312,312,remax infocasas uprop cb psir
-2026-11-01,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-01,c:central:ypane,c:central:ypane,asking_price_usd,casa,77707,87,remax infocasas uprop cb psir
-2026-11-01,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28718,221,remax infocasas uprop cb psir
-2026-11-01,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,493,75,remax infocasas uprop cb psir
+2026-11-01,c:central:ypane,Ypané,active_sale,,312,312,remax infocasas uprop cb psir
+2026-11-01,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-01,c:central:ypane,Ypané,asking_price_usd,casa,77707,87,remax infocasas uprop cb psir
+2026-11-01,c:central:ypane,Ypané,asking_price_usd,terreno,28718,221,remax infocasas uprop cb psir
+2026-11-01,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,493,75,remax infocasas uprop cb psir
 2026-11-01,c:central:ypacarai,Ypacaraí,active_sale,,259,259,remax infocasas uprop cb psir
 2026-11-01,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-01,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,97978,73,remax infocasas uprop cb psir
@@ -9424,11 +9424,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-02,c:central:aregua,Areguá,asking_price_usd,casa,114871,157,remax infocasas uprop cb psir
 2026-11-02,c:central:aregua,Areguá,asking_price_usd,terreno,31000,177,remax infocasas uprop cb psir
 2026-11-02,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,631,125,remax infocasas uprop cb psir
-2026-11-02,c:central:ypane,c:central:ypane,active_sale,,318,318,remax infocasas uprop cb psir
-2026-11-02,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-02,c:central:ypane,c:central:ypane,asking_price_usd,casa,77707,88,remax infocasas uprop cb psir
-2026-11-02,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28718,226,remax infocasas uprop cb psir
-2026-11-02,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,503,76,remax infocasas uprop cb psir
+2026-11-02,c:central:ypane,Ypané,active_sale,,318,318,remax infocasas uprop cb psir
+2026-11-02,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-02,c:central:ypane,Ypané,asking_price_usd,casa,77707,88,remax infocasas uprop cb psir
+2026-11-02,c:central:ypane,Ypané,asking_price_usd,terreno,28718,226,remax infocasas uprop cb psir
+2026-11-02,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,503,76,remax infocasas uprop cb psir
 2026-11-02,c:central:ypacarai,Ypacaraí,active_sale,,267,267,remax infocasas uprop cb psir
 2026-11-02,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-02,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,110000,76,remax infocasas uprop cb psir
@@ -9660,11 +9660,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-03,c:central:aregua,Areguá,asking_price_usd,casa,113844,153,remax infocasas uprop cb psir
 2026-11-03,c:central:aregua,Areguá,asking_price_usd,terreno,31000,175,remax infocasas uprop cb psir
 2026-11-03,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,620,121,remax infocasas uprop cb psir
-2026-11-03,c:central:ypane,c:central:ypane,active_sale,,314,314,remax infocasas uprop cb psir
-2026-11-03,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-03,c:central:ypane,c:central:ypane,asking_price_usd,casa,77012,90,remax infocasas uprop cb psir
-2026-11-03,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28461,220,remax infocasas uprop cb psir
-2026-11-03,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,498,78,remax infocasas uprop cb psir
+2026-11-03,c:central:ypane,Ypané,active_sale,,314,314,remax infocasas uprop cb psir
+2026-11-03,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-03,c:central:ypane,Ypané,asking_price_usd,casa,77012,90,remax infocasas uprop cb psir
+2026-11-03,c:central:ypane,Ypané,asking_price_usd,terreno,28461,220,remax infocasas uprop cb psir
+2026-11-03,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,498,78,remax infocasas uprop cb psir
 2026-11-03,c:central:ypacarai,Ypacaraí,active_sale,,263,263,remax infocasas uprop cb psir
 2026-11-03,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-03,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,97102,77,remax infocasas uprop cb psir
@@ -9896,11 +9896,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-04,c:central:aregua,Areguá,asking_price_usd,casa,110497,155,remax infocasas uprop cb psir
 2026-11-04,c:central:aregua,Areguá,asking_price_usd,terreno,32160,173,remax infocasas uprop cb psir
 2026-11-04,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,617,122,remax infocasas uprop cb psir
-2026-11-04,c:central:ypane,c:central:ypane,active_sale,,317,317,remax infocasas uprop cb psir
-2026-11-04,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-04,c:central:ypane,c:central:ypane,asking_price_usd,casa,75864,91,remax infocasas uprop cb psir
-2026-11-04,c:central:ypane,c:central:ypane,asking_price_usd,terreno,28037,222,remax infocasas uprop cb psir
-2026-11-04,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,507,78,remax infocasas uprop cb psir
+2026-11-04,c:central:ypane,Ypané,active_sale,,317,317,remax infocasas uprop cb psir
+2026-11-04,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-04,c:central:ypane,Ypané,asking_price_usd,casa,75864,91,remax infocasas uprop cb psir
+2026-11-04,c:central:ypane,Ypané,asking_price_usd,terreno,28037,222,remax infocasas uprop cb psir
+2026-11-04,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,507,78,remax infocasas uprop cb psir
 2026-11-04,c:central:ypacarai,Ypacaraí,active_sale,,263,263,remax infocasas uprop cb psir
 2026-11-04,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-04,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,95654,73,remax infocasas uprop cb psir
@@ -10137,11 +10137,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-05,c:central:aregua,Areguá,asking_price_usd,casa,108742,155,remax infocasas uprop cb psir
 2026-11-05,c:central:aregua,Areguá,asking_price_usd,terreno,31649,173,remax infocasas uprop cb psir
 2026-11-05,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,610,122,remax infocasas uprop cb psir
-2026-11-05,c:central:ypane,c:central:ypane,active_sale,,317,317,remax infocasas uprop cb psir
-2026-11-05,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-05,c:central:ypane,c:central:ypane,asking_price_usd,casa,74658,91,remax infocasas uprop cb psir
-2026-11-05,c:central:ypane,c:central:ypane,asking_price_usd,terreno,27591,222,remax infocasas uprop cb psir
-2026-11-05,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,499,78,remax infocasas uprop cb psir
+2026-11-05,c:central:ypane,Ypané,active_sale,,317,317,remax infocasas uprop cb psir
+2026-11-05,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-05,c:central:ypane,Ypané,asking_price_usd,casa,74658,91,remax infocasas uprop cb psir
+2026-11-05,c:central:ypane,Ypané,asking_price_usd,terreno,27591,222,remax infocasas uprop cb psir
+2026-11-05,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,499,78,remax infocasas uprop cb psir
 2026-11-05,c:central:ypacarai,Ypacaraí,active_sale,,264,264,remax infocasas uprop cb psir
 2026-11-05,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-05,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,94135,73,remax infocasas uprop cb psir
@@ -10376,11 +10376,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-06,c:central:aregua,Areguá,asking_price_usd,casa,103886,153,remax infocasas uprop cb psir
 2026-11-06,c:central:aregua,Areguá,asking_price_usd,terreno,30463,173,remax infocasas uprop cb psir
 2026-11-06,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,596,121,remax infocasas uprop cb psir
-2026-11-06,c:central:ypane,c:central:ypane,active_sale,,304,304,remax infocasas uprop cb psir
-2026-11-06,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-06,c:central:ypane,c:central:ypane,asking_price_usd,casa,71861,91,remax infocasas uprop cb psir
-2026-11-06,c:central:ypane,c:central:ypane,asking_price_usd,terreno,26557,209,remax infocasas uprop cb psir
-2026-11-06,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,480,76,remax infocasas uprop cb psir
+2026-11-06,c:central:ypane,Ypané,active_sale,,304,304,remax infocasas uprop cb psir
+2026-11-06,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-06,c:central:ypane,Ypané,asking_price_usd,casa,71861,91,remax infocasas uprop cb psir
+2026-11-06,c:central:ypane,Ypané,asking_price_usd,terreno,26557,209,remax infocasas uprop cb psir
+2026-11-06,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,480,76,remax infocasas uprop cb psir
 2026-11-06,c:central:ypacarai,Ypacaraí,active_sale,,263,263,remax infocasas uprop cb psir
 2026-11-06,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-06,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,112478,71,remax infocasas uprop cb psir
@@ -10615,11 +10615,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-07,c:central:aregua,Areguá,asking_price_usd,casa,101549,160,remax infocasas uprop cb psir
 2026-11-07,c:central:aregua,Areguá,asking_price_usd,terreno,29445,172,remax infocasas uprop cb psir
 2026-11-07,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,589,128,remax infocasas uprop cb psir
-2026-11-07,c:central:ypane,c:central:ypane,active_sale,,313,313,remax infocasas uprop cb psir
-2026-11-07,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-07,c:central:ypane,c:central:ypane,asking_price_usd,casa,66412,96,remax infocasas uprop cb psir
-2026-11-07,c:central:ypane,c:central:ypane,asking_price_usd,terreno,26256,213,remax infocasas uprop cb psir
-2026-11-07,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,450,81,remax infocasas uprop cb psir
+2026-11-07,c:central:ypane,Ypané,active_sale,,313,313,remax infocasas uprop cb psir
+2026-11-07,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-07,c:central:ypane,Ypané,asking_price_usd,casa,66412,96,remax infocasas uprop cb psir
+2026-11-07,c:central:ypane,Ypané,asking_price_usd,terreno,26256,213,remax infocasas uprop cb psir
+2026-11-07,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,450,81,remax infocasas uprop cb psir
 2026-11-07,c:central:ypacarai,Ypacaraí,active_sale,,271,271,remax infocasas uprop cb psir
 2026-11-07,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-07,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,110601,74,remax infocasas uprop cb psir
@@ -10854,11 +10854,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-08,c:central:aregua,Areguá,asking_price_usd,casa,100390,170,remax infocasas uprop cb psir
 2026-11-08,c:central:aregua,Areguá,asking_price_usd,terreno,30889,173,remax infocasas uprop cb psir
 2026-11-08,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,589,135,remax infocasas uprop cb psir
-2026-11-08,c:central:ypane,c:central:ypane,active_sale,,325,325,remax infocasas uprop cb psir
-2026-11-08,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-08,c:central:ypane,c:central:ypane,asking_price_usd,casa,66412,102,remax infocasas uprop cb psir
-2026-11-08,c:central:ypane,c:central:ypane,asking_price_usd,terreno,26256,219,remax infocasas uprop cb psir
-2026-11-08,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,460,84,remax infocasas uprop cb psir
+2026-11-08,c:central:ypane,Ypané,active_sale,,325,325,remax infocasas uprop cb psir
+2026-11-08,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-08,c:central:ypane,Ypané,asking_price_usd,casa,66412,102,remax infocasas uprop cb psir
+2026-11-08,c:central:ypane,Ypané,asking_price_usd,terreno,26256,219,remax infocasas uprop cb psir
+2026-11-08,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,460,84,remax infocasas uprop cb psir
 2026-11-08,c:central:ypacarai,Ypacaraí,active_sale,,277,277,remax infocasas uprop cb psir
 2026-11-08,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-08,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,110601,78,remax infocasas uprop cb psir
@@ -11101,11 +11101,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-09,c:central:aregua,Areguá,asking_price_usd,casa,92530,168,remax infocasas uprop cb psir
 2026-11-09,c:central:aregua,Areguá,asking_price_usd,terreno,28000,171,remax infocasas uprop cb psir
 2026-11-09,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,589,134,remax infocasas uprop cb psir
-2026-11-09,c:central:ypane,c:central:ypane,active_sale,,319,319,remax infocasas uprop cb psir
-2026-11-09,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-09,c:central:ypane,c:central:ypane,asking_price_usd,casa,61779,99,remax infocasas uprop cb psir
-2026-11-09,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24806,216,remax infocasas uprop cb psir
-2026-11-09,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,469,81,remax infocasas uprop cb psir
+2026-11-09,c:central:ypane,Ypané,active_sale,,319,319,remax infocasas uprop cb psir
+2026-11-09,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-09,c:central:ypane,Ypané,asking_price_usd,casa,61779,99,remax infocasas uprop cb psir
+2026-11-09,c:central:ypane,Ypané,asking_price_usd,terreno,24806,216,remax infocasas uprop cb psir
+2026-11-09,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,469,81,remax infocasas uprop cb psir
 2026-11-09,c:central:ypacarai,Ypacaraí,active_sale,,287,287,remax infocasas uprop cb psir
 2026-11-09,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-09,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,110000,75,remax infocasas uprop cb psir
@@ -11340,11 +11340,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-10,c:central:aregua,Areguá,asking_price_usd,casa,89217,163,remax infocasas uprop cb psir
 2026-11-10,c:central:aregua,Areguá,asking_price_usd,terreno,28387,169,remax infocasas uprop cb psir
 2026-11-10,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,616,131,remax infocasas uprop cb psir
-2026-11-10,c:central:ypane,c:central:ypane,active_sale,,314,314,remax infocasas uprop cb psir
-2026-11-10,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-10,c:central:ypane,c:central:ypane,asking_price_usd,casa,74618,99,remax infocasas uprop cb psir
-2026-11-10,c:central:ypane,c:central:ypane,asking_price_usd,terreno,25143,211,remax infocasas uprop cb psir
-2026-11-10,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,499,84,remax infocasas uprop cb psir
+2026-11-10,c:central:ypane,Ypané,active_sale,,314,314,remax infocasas uprop cb psir
+2026-11-10,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-10,c:central:ypane,Ypané,asking_price_usd,casa,74618,99,remax infocasas uprop cb psir
+2026-11-10,c:central:ypane,Ypané,asking_price_usd,terreno,25143,211,remax infocasas uprop cb psir
+2026-11-10,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,499,84,remax infocasas uprop cb psir
 2026-11-10,c:central:ypacarai,Ypacaraí,active_sale,,281,281,remax infocasas uprop cb psir
 2026-11-10,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-10,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,94084,73,remax infocasas uprop cb psir
@@ -11579,11 +11579,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-11,c:central:aregua,Areguá,asking_price_usd,casa,96114,167,remax infocasas uprop cb psir
 2026-11-11,c:central:aregua,Areguá,asking_price_usd,terreno,28269,167,remax infocasas uprop cb psir
 2026-11-11,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,616,133,remax infocasas uprop cb psir
-2026-11-11,c:central:ypane,c:central:ypane,active_sale,,314,314,remax infocasas uprop cb psir
-2026-11-11,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-11,c:central:ypane,c:central:ypane,asking_price_usd,casa,69461,96,remax infocasas uprop cb psir
-2026-11-11,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24473,214,remax infocasas uprop cb psir
-2026-11-11,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,503,80,remax infocasas uprop cb psir
+2026-11-11,c:central:ypane,Ypané,active_sale,,314,314,remax infocasas uprop cb psir
+2026-11-11,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-11,c:central:ypane,Ypané,asking_price_usd,casa,69461,96,remax infocasas uprop cb psir
+2026-11-11,c:central:ypane,Ypané,asking_price_usd,terreno,24473,214,remax infocasas uprop cb psir
+2026-11-11,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,503,80,remax infocasas uprop cb psir
 2026-11-11,c:central:ypacarai,Ypacaraí,active_sale,,278,278,remax infocasas uprop cb psir
 2026-11-11,c:central:ypacarai,Ypacaraí,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-11,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,86923,74,remax infocasas uprop cb psir
@@ -11823,11 +11823,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-12,c:central:aregua,Areguá,asking_price_usd,casa,96114,173,remax infocasas uprop cb psir
 2026-11-12,c:central:aregua,Areguá,asking_price_usd,terreno,28269,168,remax infocasas uprop cb psir
 2026-11-12,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,616,139,remax infocasas uprop cb psir
-2026-11-12,c:central:ypane,c:central:ypane,active_sale,,319,319,remax infocasas uprop cb psir
-2026-11-12,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-12,c:central:ypane,c:central:ypane,asking_price_usd,casa,64615,97,remax infocasas uprop cb psir
-2026-11-12,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24969,218,remax infocasas uprop cb psir
-2026-11-12,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,503,81,remax infocasas uprop cb psir
+2026-11-12,c:central:ypane,Ypané,active_sale,,319,319,remax infocasas uprop cb psir
+2026-11-12,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-12,c:central:ypane,Ypané,asking_price_usd,casa,64615,97,remax infocasas uprop cb psir
+2026-11-12,c:central:ypane,Ypané,asking_price_usd,terreno,24969,218,remax infocasas uprop cb psir
+2026-11-12,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,503,81,remax infocasas uprop cb psir
 2026-11-12,c:central:ypacarai,Ypacaraí,active_sale,,282,282,remax infocasas uprop cb psir
 2026-11-12,c:central:ypacarai,Ypacaraí,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-12,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,88845,79,remax infocasas uprop cb psir
@@ -12072,11 +12072,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-13,c:central:aregua,Areguá,asking_price_usd,casa,92391,179,remax infocasas uprop cb psir
 2026-11-13,c:central:aregua,Areguá,asking_price_usd,terreno,28196,166,remax infocasas uprop cb psir
 2026-11-13,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,614,144,remax infocasas uprop cb psir
-2026-11-13,c:central:ypane,c:central:ypane,active_sale,,316,316,remax infocasas uprop cb psir
-2026-11-13,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-13,c:central:ypane,c:central:ypane,asking_price_usd,casa,64447,96,remax infocasas uprop cb psir
-2026-11-13,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24937,216,remax infocasas uprop cb psir
-2026-11-13,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,508,80,remax infocasas uprop cb psir
+2026-11-13,c:central:ypane,Ypané,active_sale,,316,316,remax infocasas uprop cb psir
+2026-11-13,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-13,c:central:ypane,Ypané,asking_price_usd,casa,64447,96,remax infocasas uprop cb psir
+2026-11-13,c:central:ypane,Ypané,asking_price_usd,terreno,24937,216,remax infocasas uprop cb psir
+2026-11-13,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,508,80,remax infocasas uprop cb psir
 2026-11-13,c:central:ypacarai,Ypacaraí,active_sale,,282,282,remax infocasas uprop cb psir
 2026-11-13,c:central:ypacarai,Ypacaraí,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-13,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,93448,82,remax infocasas uprop cb psir
@@ -12321,11 +12321,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-14,c:central:aregua,Areguá,asking_price_usd,casa,96687,177,remax infocasas uprop cb psir
 2026-11-14,c:central:aregua,Areguá,asking_price_usd,terreno,28100,164,remax infocasas uprop cb psir
 2026-11-14,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,614,142,remax infocasas uprop cb psir
-2026-11-14,c:central:ypane,c:central:ypane,active_sale,,315,315,remax infocasas uprop cb psir
-2026-11-14,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-14,c:central:ypane,c:central:ypane,asking_price_usd,casa,69293,98,remax infocasas uprop cb psir
-2026-11-14,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24978,213,remax infocasas uprop cb psir
-2026-11-14,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,508,82,remax infocasas uprop cb psir
+2026-11-14,c:central:ypane,Ypané,active_sale,,315,315,remax infocasas uprop cb psir
+2026-11-14,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-14,c:central:ypane,Ypané,asking_price_usd,casa,69293,98,remax infocasas uprop cb psir
+2026-11-14,c:central:ypane,Ypané,asking_price_usd,terreno,24978,213,remax infocasas uprop cb psir
+2026-11-14,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,508,82,remax infocasas uprop cb psir
 2026-11-14,c:central:ypacarai,Ypacaraí,active_sale,,287,287,remax infocasas uprop cb psir
 2026-11-14,c:central:ypacarai,Ypacaraí,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-14,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,91047,84,remax infocasas uprop cb psir
@@ -12571,11 +12571,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-15,c:central:aregua,Areguá,asking_price_usd,casa,104745,179,remax infocasas uprop cb psir
 2026-11-15,c:central:aregua,Areguá,asking_price_usd,terreno,28200,163,remax infocasas uprop cb psir
 2026-11-15,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,614,145,remax infocasas uprop cb psir
-2026-11-15,c:central:ypane,c:central:ypane,active_sale,,321,321,remax infocasas uprop cb psir
-2026-11-15,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-15,c:central:ypane,c:central:ypane,asking_price_usd,casa,74127,103,remax infocasas uprop cb psir
-2026-11-15,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24939,214,remax infocasas uprop cb psir
-2026-11-15,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,511,85,remax infocasas uprop cb psir
+2026-11-15,c:central:ypane,Ypané,active_sale,,321,321,remax infocasas uprop cb psir
+2026-11-15,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-15,c:central:ypane,Ypané,asking_price_usd,casa,74127,103,remax infocasas uprop cb psir
+2026-11-15,c:central:ypane,Ypané,asking_price_usd,terreno,24939,214,remax infocasas uprop cb psir
+2026-11-15,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,511,85,remax infocasas uprop cb psir
 2026-11-15,c:central:ypacarai,Ypacaraí,active_sale,,289,289,remax infocasas uprop cb psir
 2026-11-15,c:central:ypacarai,Ypacaraí,active_rent,,2,2,remax infocasas uprop cb psir
 2026-11-15,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,88630,83,remax infocasas uprop cb psir
@@ -12821,11 +12821,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-16,c:central:aregua,Areguá,asking_price_usd,casa,96284,176,remax infocasas uprop cb psir
 2026-11-16,c:central:aregua,Areguá,asking_price_usd,terreno,28200,160,remax infocasas uprop cb psir
 2026-11-16,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,614,143,remax infocasas uprop cb psir
-2026-11-16,c:central:ypane,c:central:ypane,active_sale,,321,321,remax infocasas uprop cb psir
-2026-11-16,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-16,c:central:ypane,c:central:ypane,asking_price_usd,casa,74127,100,remax infocasas uprop cb psir
-2026-11-16,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24978,218,remax infocasas uprop cb psir
-2026-11-16,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,511,82,remax infocasas uprop cb psir
+2026-11-16,c:central:ypane,Ypané,active_sale,,321,321,remax infocasas uprop cb psir
+2026-11-16,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-16,c:central:ypane,Ypané,asking_price_usd,casa,74127,100,remax infocasas uprop cb psir
+2026-11-16,c:central:ypane,Ypané,asking_price_usd,terreno,24978,218,remax infocasas uprop cb psir
+2026-11-16,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,511,82,remax infocasas uprop cb psir
 2026-11-16,c:central:ypacarai,Ypacaraí,active_sale,,290,290,remax infocasas uprop cb psir
 2026-11-16,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-16,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,88630,81,remax infocasas uprop cb psir
@@ -13071,11 +13071,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-17,c:central:aregua,Areguá,asking_price_usd,casa,93927,176,remax infocasas uprop cb psir
 2026-11-17,c:central:aregua,Areguá,asking_price_usd,terreno,28077,161,remax infocasas uprop cb psir
 2026-11-17,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,612,142,remax infocasas uprop cb psir
-2026-11-17,c:central:ypane,c:central:ypane,active_sale,,316,316,remax infocasas uprop cb psir
-2026-11-17,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-17,c:central:ypane,c:central:ypane,asking_price_usd,casa,73803,98,remax infocasas uprop cb psir
-2026-11-17,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24868,215,remax infocasas uprop cb psir
-2026-11-17,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,509,80,remax infocasas uprop cb psir
+2026-11-17,c:central:ypane,Ypané,active_sale,,316,316,remax infocasas uprop cb psir
+2026-11-17,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-17,c:central:ypane,Ypané,asking_price_usd,casa,73803,98,remax infocasas uprop cb psir
+2026-11-17,c:central:ypane,Ypané,asking_price_usd,terreno,24868,215,remax infocasas uprop cb psir
+2026-11-17,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,509,80,remax infocasas uprop cb psir
 2026-11-17,c:central:ypacarai,Ypacaraí,active_sale,,295,295,remax infocasas uprop cb psir
 2026-11-17,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-17,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,88243,83,remax infocasas uprop cb psir
@@ -13321,11 +13321,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-18,c:central:aregua,Areguá,asking_price_usd,casa,103762,177,remax infocasas uprop cb psir
 2026-11-18,c:central:aregua,Areguá,asking_price_usd,terreno,27968,168,remax infocasas uprop cb psir
 2026-11-18,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,609,143,remax infocasas uprop cb psir
-2026-11-18,c:central:ypane,c:central:ypane,active_sale,,310,310,remax infocasas uprop cb psir
-2026-11-18,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-18,c:central:ypane,c:central:ypane,asking_price_usd,casa,73432,97,remax infocasas uprop cb psir
-2026-11-18,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24822,210,remax infocasas uprop cb psir
-2026-11-18,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,506,79,remax infocasas uprop cb psir
+2026-11-18,c:central:ypane,Ypané,active_sale,,310,310,remax infocasas uprop cb psir
+2026-11-18,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-18,c:central:ypane,Ypané,asking_price_usd,casa,73432,97,remax infocasas uprop cb psir
+2026-11-18,c:central:ypane,Ypané,asking_price_usd,terreno,24822,210,remax infocasas uprop cb psir
+2026-11-18,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,506,79,remax infocasas uprop cb psir
 2026-11-18,c:central:ypacarai,Ypacaraí,active_sale,,293,293,remax infocasas uprop cb psir
 2026-11-18,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-18,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,87799,85,remax infocasas uprop cb psir
@@ -13571,11 +13571,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-19,c:central:aregua,Areguá,asking_price_usd,casa,103668,182,remax infocasas uprop cb psir
 2026-11-19,c:central:aregua,Areguá,asking_price_usd,terreno,28354,176,remax infocasas uprop cb psir
 2026-11-19,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,604,149,remax infocasas uprop cb psir
-2026-11-19,c:central:ypane,c:central:ypane,active_sale,,320,320,remax infocasas uprop cb psir
-2026-11-19,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-19,c:central:ypane,c:central:ypane,asking_price_usd,casa,73365,97,remax infocasas uprop cb psir
-2026-11-19,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24721,220,remax infocasas uprop cb psir
-2026-11-19,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,506,78,remax infocasas uprop cb psir
+2026-11-19,c:central:ypane,Ypané,active_sale,,320,320,remax infocasas uprop cb psir
+2026-11-19,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-19,c:central:ypane,Ypané,asking_price_usd,casa,73365,97,remax infocasas uprop cb psir
+2026-11-19,c:central:ypane,Ypané,asking_price_usd,terreno,24721,220,remax infocasas uprop cb psir
+2026-11-19,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,506,78,remax infocasas uprop cb psir
 2026-11-19,c:central:ypacarai,Ypacaraí,active_sale,,297,297,remax infocasas uprop cb psir
 2026-11-19,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-19,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,87719,85,remax infocasas uprop cb psir
@@ -13821,11 +13821,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-20,c:central:aregua,Areguá,asking_price_usd,casa,103079,182,remax infocasas uprop cb psir
 2026-11-20,c:central:aregua,Areguá,asking_price_usd,terreno,28545,184,remax infocasas uprop cb psir
 2026-11-20,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,601,149,remax infocasas uprop cb psir
-2026-11-20,c:central:ypane,c:central:ypane,active_sale,,325,325,remax infocasas uprop cb psir
-2026-11-20,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-20,c:central:ypane,c:central:ypane,asking_price_usd,casa,72948,99,remax infocasas uprop cb psir
-2026-11-20,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24580,223,remax infocasas uprop cb psir
-2026-11-20,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,503,80,remax infocasas uprop cb psir
+2026-11-20,c:central:ypane,Ypané,active_sale,,325,325,remax infocasas uprop cb psir
+2026-11-20,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-20,c:central:ypane,Ypané,asking_price_usd,casa,72948,99,remax infocasas uprop cb psir
+2026-11-20,c:central:ypane,Ypané,asking_price_usd,terreno,24580,223,remax infocasas uprop cb psir
+2026-11-20,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,503,80,remax infocasas uprop cb psir
 2026-11-20,c:central:ypacarai,Ypacaraí,active_sale,,303,303,remax infocasas uprop cb psir
 2026-11-20,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-20,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,87221,85,remax infocasas uprop cb psir
@@ -14071,11 +14071,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-21,c:central:aregua,Areguá,asking_price_usd,casa,101652,179,remax infocasas uprop cb psir
 2026-11-21,c:central:aregua,Areguá,asking_price_usd,terreno,31277,192,remax infocasas uprop cb psir
 2026-11-21,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,596,145,remax infocasas uprop cb psir
-2026-11-21,c:central:ypane,c:central:ypane,active_sale,,323,323,remax infocasas uprop cb psir
-2026-11-21,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-21,c:central:ypane,c:central:ypane,asking_price_usd,casa,71938,95,remax infocasas uprop cb psir
-2026-11-21,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24240,225,remax infocasas uprop cb psir
-2026-11-21,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,496,75,remax infocasas uprop cb psir
+2026-11-21,c:central:ypane,Ypané,active_sale,,323,323,remax infocasas uprop cb psir
+2026-11-21,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-21,c:central:ypane,Ypané,asking_price_usd,casa,71938,95,remax infocasas uprop cb psir
+2026-11-21,c:central:ypane,Ypané,asking_price_usd,terreno,24240,225,remax infocasas uprop cb psir
+2026-11-21,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,496,75,remax infocasas uprop cb psir
 2026-11-21,c:central:ypacarai,Ypacaraí,active_sale,,304,304,remax infocasas uprop cb psir
 2026-11-21,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-21,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,86013,82,remax infocasas uprop cb psir
@@ -14321,11 +14321,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-22,c:central:aregua,Areguá,asking_price_usd,casa,101652,175,remax infocasas uprop cb psir
 2026-11-22,c:central:aregua,Areguá,asking_price_usd,terreno,31277,198,remax infocasas uprop cb psir
 2026-11-22,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,596,141,remax infocasas uprop cb psir
-2026-11-22,c:central:ypane,c:central:ypane,active_sale,,322,322,remax infocasas uprop cb psir
-2026-11-22,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-22,c:central:ypane,c:central:ypane,asking_price_usd,casa,71938,98,remax infocasas uprop cb psir
-2026-11-22,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24240,221,remax infocasas uprop cb psir
-2026-11-22,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,496,78,remax infocasas uprop cb psir
+2026-11-22,c:central:ypane,Ypané,active_sale,,322,322,remax infocasas uprop cb psir
+2026-11-22,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-22,c:central:ypane,Ypané,asking_price_usd,casa,71938,98,remax infocasas uprop cb psir
+2026-11-22,c:central:ypane,Ypané,asking_price_usd,terreno,24240,221,remax infocasas uprop cb psir
+2026-11-22,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,496,78,remax infocasas uprop cb psir
 2026-11-22,c:central:ypacarai,Ypacaraí,active_sale,,305,305,remax infocasas uprop cb psir
 2026-11-22,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-22,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,85000,81,remax infocasas uprop cb psir
@@ -14571,11 +14571,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-23,c:central:aregua,Areguá,asking_price_usd,casa,101652,170,remax infocasas uprop cb psir
 2026-11-23,c:central:aregua,Areguá,asking_price_usd,terreno,31277,205,remax infocasas uprop cb psir
 2026-11-23,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,594,139,remax infocasas uprop cb psir
-2026-11-23,c:central:ypane,c:central:ypane,active_sale,,326,326,remax infocasas uprop cb psir
-2026-11-23,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-23,c:central:ypane,c:central:ypane,asking_price_usd,casa,71938,97,remax infocasas uprop cb psir
-2026-11-23,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24084,226,remax infocasas uprop cb psir
-2026-11-23,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,496,77,remax infocasas uprop cb psir
+2026-11-23,c:central:ypane,Ypané,active_sale,,326,326,remax infocasas uprop cb psir
+2026-11-23,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-23,c:central:ypane,Ypané,asking_price_usd,casa,71938,97,remax infocasas uprop cb psir
+2026-11-23,c:central:ypane,Ypané,asking_price_usd,terreno,24084,226,remax infocasas uprop cb psir
+2026-11-23,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,496,77,remax infocasas uprop cb psir
 2026-11-23,c:central:ypacarai,Ypacaraí,active_sale,,307,307,remax infocasas uprop cb psir
 2026-11-23,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-23,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,81597,82,remax infocasas uprop cb psir
@@ -14824,11 +14824,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-24,c:central:aregua,Areguá,asking_price_usd,casa,102382,164,remax infocasas uprop cb psir
 2026-11-24,c:central:aregua,Areguá,asking_price_usd,terreno,31143,204,remax infocasas uprop cb psir
 2026-11-24,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,593,134,remax infocasas uprop cb psir
-2026-11-24,c:central:ypane,c:central:ypane,active_sale,,331,331,remax infocasas uprop cb psir
-2026-11-24,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-24,c:central:ypane,c:central:ypane,asking_price_usd,casa,71628,97,remax infocasas uprop cb psir
-2026-11-24,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24136,231,remax infocasas uprop cb psir
-2026-11-24,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,494,77,remax infocasas uprop cb psir
+2026-11-24,c:central:ypane,Ypané,active_sale,,331,331,remax infocasas uprop cb psir
+2026-11-24,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-24,c:central:ypane,Ypané,asking_price_usd,casa,71628,97,remax infocasas uprop cb psir
+2026-11-24,c:central:ypane,Ypané,asking_price_usd,terreno,24136,231,remax infocasas uprop cb psir
+2026-11-24,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,494,77,remax infocasas uprop cb psir
 2026-11-24,c:central:ypacarai,Ypacaraí,active_sale,,304,304,remax infocasas uprop cb psir
 2026-11-24,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-24,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,81428,80,remax infocasas uprop cb psir
@@ -15074,11 +15074,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-25,c:central:aregua,Areguá,asking_price_usd,casa,104387,165,remax infocasas uprop cb psir
 2026-11-25,c:central:aregua,Areguá,asking_price_usd,terreno,31160,210,remax infocasas uprop cb psir
 2026-11-25,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,594,134,remax infocasas uprop cb psir
-2026-11-25,c:central:ypane,c:central:ypane,active_sale,,332,332,remax infocasas uprop cb psir
-2026-11-25,c:central:ypane,c:central:ypane,active_rent,,7,7,remax infocasas uprop cb psir
-2026-11-25,c:central:ypane,c:central:ypane,asking_price_usd,casa,71669,97,remax infocasas uprop cb psir
-2026-11-25,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24525,232,remax infocasas uprop cb psir
-2026-11-25,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,494,77,remax infocasas uprop cb psir
+2026-11-25,c:central:ypane,Ypané,active_sale,,332,332,remax infocasas uprop cb psir
+2026-11-25,c:central:ypane,Ypané,active_rent,,7,7,remax infocasas uprop cb psir
+2026-11-25,c:central:ypane,Ypané,asking_price_usd,casa,71669,97,remax infocasas uprop cb psir
+2026-11-25,c:central:ypane,Ypané,asking_price_usd,terreno,24525,232,remax infocasas uprop cb psir
+2026-11-25,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,494,77,remax infocasas uprop cb psir
 2026-11-25,c:central:ypacarai,Ypacaraí,active_sale,,302,302,remax infocasas uprop cb psir
 2026-11-25,c:central:ypacarai,Ypacaraí,active_rent,,3,3,remax infocasas uprop cb psir
 2026-11-25,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,77901,77,remax infocasas uprop cb psir
@@ -15324,11 +15324,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-26,c:central:aregua,Areguá,asking_price_usd,casa,106227,163,infocasas remax uprop cb psir
 2026-11-26,c:central:aregua,Areguá,asking_price_usd,terreno,28119,217,infocasas remax uprop cb psir
 2026-11-26,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,600,133,infocasas remax uprop cb psir
-2026-11-26,c:central:ypane,c:central:ypane,active_sale,,332,332,infocasas remax uprop cb psir
-2026-11-26,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-26,c:central:ypane,c:central:ypane,asking_price_usd,casa,67173,98,infocasas remax uprop cb psir
-2026-11-26,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24995,231,infocasas remax uprop cb psir
-2026-11-26,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,496,78,infocasas remax uprop cb psir
+2026-11-26,c:central:ypane,Ypané,active_sale,,332,332,infocasas remax uprop cb psir
+2026-11-26,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-26,c:central:ypane,Ypané,asking_price_usd,casa,67173,98,infocasas remax uprop cb psir
+2026-11-26,c:central:ypane,Ypané,asking_price_usd,terreno,24995,231,infocasas remax uprop cb psir
+2026-11-26,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,496,78,infocasas remax uprop cb psir
 2026-11-26,c:central:ypacarai,Ypacaraí,active_sale,,299,299,infocasas remax uprop cb psir
 2026-11-26,c:central:ypacarai,Ypacaraí,active_rent,,3,3,infocasas remax uprop cb psir
 2026-11-26,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,78108,73,infocasas remax uprop cb psir
@@ -15569,11 +15569,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-27,c:central:aregua,Areguá,asking_price_usd,casa,104007,170,infocasas remax uprop cb psir
 2026-11-27,c:central:aregua,Areguá,asking_price_usd,terreno,27971,226,infocasas remax uprop cb psir
 2026-11-27,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,600,137,infocasas remax uprop cb psir
-2026-11-27,c:central:ypane,c:central:ypane,active_sale,,334,334,infocasas remax uprop cb psir
-2026-11-27,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-27,c:central:ypane,c:central:ypane,asking_price_usd,casa,71408,96,infocasas remax uprop cb psir
-2026-11-27,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24061,235,infocasas remax uprop cb psir
-2026-11-27,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,492,77,infocasas remax uprop cb psir
+2026-11-27,c:central:ypane,Ypané,active_sale,,334,334,infocasas remax uprop cb psir
+2026-11-27,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-27,c:central:ypane,Ypané,asking_price_usd,casa,71408,96,infocasas remax uprop cb psir
+2026-11-27,c:central:ypane,Ypané,asking_price_usd,terreno,24061,235,infocasas remax uprop cb psir
+2026-11-27,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,492,77,infocasas remax uprop cb psir
 2026-11-27,c:central:ypacarai,Ypacaraí,active_sale,,308,308,infocasas remax uprop cb psir
 2026-11-27,c:central:ypacarai,Ypacaraí,active_rent,,3,3,infocasas remax uprop cb psir
 2026-11-27,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,77618,75,infocasas remax uprop cb psir
@@ -15814,11 +15814,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-28,c:central:aregua,Areguá,asking_price_usd,casa,104704,169,infocasas remax uprop cb psir
 2026-11-28,c:central:aregua,Areguá,asking_price_usd,terreno,28129,235,infocasas remax uprop cb psir
 2026-11-28,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,596,136,infocasas remax uprop cb psir
-2026-11-28,c:central:ypane,c:central:ypane,active_sale,,332,332,infocasas remax uprop cb psir
-2026-11-28,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-28,c:central:ypane,c:central:ypane,asking_price_usd,casa,71886,94,infocasas remax uprop cb psir
-2026-11-28,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24223,235,infocasas remax uprop cb psir
-2026-11-28,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,496,75,infocasas remax uprop cb psir
+2026-11-28,c:central:ypane,Ypané,active_sale,,332,332,infocasas remax uprop cb psir
+2026-11-28,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-28,c:central:ypane,Ypané,asking_price_usd,casa,71886,94,infocasas remax uprop cb psir
+2026-11-28,c:central:ypane,Ypané,asking_price_usd,terreno,24223,235,infocasas remax uprop cb psir
+2026-11-28,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,496,75,infocasas remax uprop cb psir
 2026-11-28,c:central:ypacarai,Ypacaraí,active_sale,,312,312,infocasas remax uprop cb psir
 2026-11-28,c:central:ypacarai,Ypacaraí,active_rent,,3,3,infocasas remax uprop cb psir
 2026-11-28,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,78137,75,infocasas remax uprop cb psir
@@ -16059,11 +16059,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-29,c:central:itaugua,Itauguá,asking_price_usd,casa,73449,139,infocasas remax uprop cb psir
 2026-11-29,c:central:itaugua,Itauguá,asking_price_usd,terreno,30864,268,infocasas remax uprop cb psir
 2026-11-29,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,531,128,infocasas remax uprop cb psir
-2026-11-29,c:central:ypane,c:central:ypane,active_sale,,332,332,infocasas remax uprop cb psir
-2026-11-29,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-29,c:central:ypane,c:central:ypane,asking_price_usd,casa,71886,97,infocasas remax uprop cb psir
-2026-11-29,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24066,232,infocasas remax uprop cb psir
-2026-11-29,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,496,79,infocasas remax uprop cb psir
+2026-11-29,c:central:ypane,Ypané,active_sale,,332,332,infocasas remax uprop cb psir
+2026-11-29,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-29,c:central:ypane,Ypané,asking_price_usd,casa,71886,97,infocasas remax uprop cb psir
+2026-11-29,c:central:ypane,Ypané,asking_price_usd,terreno,24066,232,infocasas remax uprop cb psir
+2026-11-29,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,496,79,infocasas remax uprop cb psir
 2026-11-29,c:central:ypacarai,Ypacaraí,active_sale,,311,311,infocasas remax uprop cb psir
 2026-11-29,c:central:ypacarai,Ypacaraí,active_rent,,3,3,infocasas remax uprop cb psir
 2026-11-29,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,78137,76,infocasas remax uprop cb psir
@@ -16304,11 +16304,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-11-30,c:central:itaugua,Itauguá,asking_price_usd,casa,73058,142,infocasas remax uprop cb psir
 2026-11-30,c:central:itaugua,Itauguá,asking_price_usd,terreno,31255,272,infocasas remax uprop cb psir
 2026-11-30,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,531,132,infocasas remax uprop cb psir
-2026-11-30,c:central:ypane,c:central:ypane,active_sale,,337,337,infocasas remax uprop cb psir
-2026-11-30,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-11-30,c:central:ypane,c:central:ypane,asking_price_usd,casa,71886,97,infocasas remax uprop cb psir
-2026-11-30,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24223,237,infocasas remax uprop cb psir
-2026-11-30,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,496,80,infocasas remax uprop cb psir
+2026-11-30,c:central:ypane,Ypané,active_sale,,337,337,infocasas remax uprop cb psir
+2026-11-30,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-11-30,c:central:ypane,Ypané,asking_price_usd,casa,71886,97,infocasas remax uprop cb psir
+2026-11-30,c:central:ypane,Ypané,asking_price_usd,terreno,24223,237,infocasas remax uprop cb psir
+2026-11-30,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,496,80,infocasas remax uprop cb psir
 2026-11-30,c:central:ypacarai,Ypacaraí,active_sale,,309,309,infocasas remax uprop cb psir
 2026-11-30,c:central:ypacarai,Ypacaraí,active_rent,,3,3,infocasas remax uprop cb psir
 2026-11-30,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,85475,76,infocasas remax uprop cb psir
@@ -16548,11 +16548,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-02,c:central:itaugua,Itauguá,asking_price_usd,casa,72432,132,infocasas remax uprop cb psir
 2026-12-02,c:central:itaugua,Itauguá,asking_price_usd,terreno,31269,266,infocasas remax uprop cb psir
 2026-12-02,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,538,124,infocasas remax uprop cb psir
-2026-12-02,c:central:ypane,c:central:ypane,active_sale,,322,322,infocasas remax uprop cb psir
-2026-12-02,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-02,c:central:ypane,c:central:ypane,asking_price_usd,casa,63329,93,infocasas remax uprop cb psir
-2026-12-02,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24720,226,infocasas remax uprop cb psir
-2026-12-02,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,502,77,infocasas remax uprop cb psir
+2026-12-02,c:central:ypane,Ypané,active_sale,,322,322,infocasas remax uprop cb psir
+2026-12-02,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-02,c:central:ypane,Ypané,asking_price_usd,casa,63329,93,infocasas remax uprop cb psir
+2026-12-02,c:central:ypane,Ypané,asking_price_usd,terreno,24720,226,infocasas remax uprop cb psir
+2026-12-02,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,502,77,infocasas remax uprop cb psir
 2026-12-02,c:central:ypacarai,Ypacaraí,active_sale,,302,302,infocasas remax uprop cb psir
 2026-12-02,c:central:ypacarai,Ypacaraí,active_rent,,3,3,infocasas remax uprop cb psir
 2026-12-02,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,85000,75,infocasas remax uprop cb psir
@@ -16797,11 +16797,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-03,c:central:itaugua,Itauguá,asking_price_usd,casa,68563,139,infocasas remax uprop cb psir
 2026-12-03,c:central:itaugua,Itauguá,asking_price_usd,terreno,31523,268,infocasas remax uprop cb psir
 2026-12-03,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,529,131,infocasas remax uprop cb psir
-2026-12-03,c:central:ypane,c:central:ypane,active_sale,,334,334,infocasas remax uprop cb psir
-2026-12-03,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-03,c:central:ypane,c:central:ypane,asking_price_usd,casa,62889,97,infocasas remax uprop cb psir
-2026-12-03,c:central:ypane,c:central:ypane,asking_price_usd,terreno,23642,234,infocasas remax uprop cb psir
-2026-12-03,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,498,81,infocasas remax uprop cb psir
+2026-12-03,c:central:ypane,Ypané,active_sale,,334,334,infocasas remax uprop cb psir
+2026-12-03,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-03,c:central:ypane,Ypané,asking_price_usd,casa,62889,97,infocasas remax uprop cb psir
+2026-12-03,c:central:ypane,Ypané,asking_price_usd,terreno,23642,234,infocasas remax uprop cb psir
+2026-12-03,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,498,81,infocasas remax uprop cb psir
 2026-12-03,c:central:ypacarai,Ypacaraí,active_sale,,307,307,infocasas remax uprop cb psir
 2026-12-03,c:central:ypacarai,Ypacaraí,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-03,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,89053,82,infocasas remax uprop cb psir
@@ -17041,11 +17041,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-04,c:central:itaugua,Itauguá,asking_price_usd,casa,68632,138,infocasas remax uprop cb psir
 2026-12-04,c:central:itaugua,Itauguá,asking_price_usd,terreno,31555,266,infocasas remax uprop cb psir
 2026-12-04,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,529,129,infocasas remax uprop cb psir
-2026-12-04,c:central:ypane,c:central:ypane,active_sale,,332,332,infocasas remax uprop cb psir
-2026-12-04,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-04,c:central:ypane,c:central:ypane,asking_price_usd,casa,63110,99,infocasas remax uprop cb psir
-2026-12-04,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24297,230,infocasas remax uprop cb psir
-2026-12-04,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,499,83,infocasas remax uprop cb psir
+2026-12-04,c:central:ypane,Ypané,active_sale,,332,332,infocasas remax uprop cb psir
+2026-12-04,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-04,c:central:ypane,Ypané,asking_price_usd,casa,63110,99,infocasas remax uprop cb psir
+2026-12-04,c:central:ypane,Ypané,asking_price_usd,terreno,24297,230,infocasas remax uprop cb psir
+2026-12-04,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,499,83,infocasas remax uprop cb psir
 2026-12-04,c:central:ypacarai,Ypacaraí,active_sale,,305,305,infocasas remax uprop cb psir
 2026-12-04,c:central:ypacarai,Ypacaraí,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-04,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,89143,82,infocasas remax uprop cb psir
@@ -17285,11 +17285,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-05,c:central:itaugua,Itauguá,asking_price_usd,casa,65072,141,infocasas remax uprop cb psir
 2026-12-05,c:central:itaugua,Itauguá,asking_price_usd,terreno,31346,262,infocasas remax uprop cb psir
 2026-12-05,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,534,132,infocasas remax uprop cb psir
-2026-12-05,c:central:ypane,c:central:ypane,active_sale,,330,330,infocasas remax uprop cb psir
-2026-12-05,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-05,c:central:ypane,c:central:ypane,asking_price_usd,casa,65866,100,infocasas remax uprop cb psir
-2026-12-05,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24283,227,infocasas remax uprop cb psir
-2026-12-05,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,502,84,infocasas remax uprop cb psir
+2026-12-05,c:central:ypane,Ypané,active_sale,,330,330,infocasas remax uprop cb psir
+2026-12-05,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-05,c:central:ypane,Ypané,asking_price_usd,casa,65866,100,infocasas remax uprop cb psir
+2026-12-05,c:central:ypane,Ypané,asking_price_usd,terreno,24283,227,infocasas remax uprop cb psir
+2026-12-05,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,502,84,infocasas remax uprop cb psir
 2026-12-05,c:central:ypacarai,Ypacaraí,active_sale,,306,306,infocasas remax uprop cb psir
 2026-12-05,c:central:ypacarai,Ypacaraí,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-05,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,87292,83,infocasas remax uprop cb psir
@@ -17529,11 +17529,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-06,c:central:itaugua,Itauguá,asking_price_usd,casa,69040,146,infocasas remax uprop cb psir
 2026-12-06,c:central:itaugua,Itauguá,asking_price_usd,terreno,30949,268,infocasas remax uprop cb psir
 2026-12-06,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,540,137,infocasas remax uprop cb psir
-2026-12-06,c:central:ypane,c:central:ypane,active_sale,,326,326,infocasas remax uprop cb psir
-2026-12-06,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-06,c:central:ypane,c:central:ypane,asking_price_usd,casa,63485,98,infocasas remax uprop cb psir
-2026-12-06,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24283,225,infocasas remax uprop cb psir
-2026-12-06,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,503,82,infocasas remax uprop cb psir
+2026-12-06,c:central:ypane,Ypané,active_sale,,326,326,infocasas remax uprop cb psir
+2026-12-06,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-06,c:central:ypane,Ypané,asking_price_usd,casa,63485,98,infocasas remax uprop cb psir
+2026-12-06,c:central:ypane,Ypané,asking_price_usd,terreno,24283,225,infocasas remax uprop cb psir
+2026-12-06,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,503,82,infocasas remax uprop cb psir
 2026-12-06,c:central:ypacarai,Ypacaraí,active_sale,,309,309,infocasas remax uprop cb psir
 2026-12-06,c:central:ypacarai,Ypacaraí,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-06,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,87292,83,infocasas remax uprop cb psir
@@ -17773,11 +17773,11 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-07,c:central:itaugua,Itauguá,asking_price_usd,casa,69040,141,infocasas remax uprop cb psir
 2026-12-07,c:central:itaugua,Itauguá,asking_price_usd,terreno,31742,271,infocasas remax uprop cb psir
 2026-12-07,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,536,131,infocasas remax uprop cb psir
-2026-12-07,c:central:ypane,c:central:ypane,active_sale,,322,322,infocasas remax uprop cb psir
-2026-12-07,c:central:ypane,c:central:ypane,active_rent,,7,7,infocasas remax uprop cb psir
-2026-12-07,c:central:ypane,c:central:ypane,asking_price_usd,casa,63406,98,infocasas remax uprop cb psir
-2026-12-07,c:central:ypane,c:central:ypane,asking_price_usd,terreno,24900,221,infocasas remax uprop cb psir
-2026-12-07,c:central:ypane,c:central:ypane,asking_usd_per_m2_built,casa,504,83,infocasas remax uprop cb psir
+2026-12-07,c:central:ypane,Ypané,active_sale,,322,322,infocasas remax uprop cb psir
+2026-12-07,c:central:ypane,Ypané,active_rent,,7,7,infocasas remax uprop cb psir
+2026-12-07,c:central:ypane,Ypané,asking_price_usd,casa,63406,98,infocasas remax uprop cb psir
+2026-12-07,c:central:ypane,Ypané,asking_price_usd,terreno,24900,221,infocasas remax uprop cb psir
+2026-12-07,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,504,83,infocasas remax uprop cb psir
 2026-12-07,c:central:ypacarai,Ypacaraí,active_sale,,313,313,infocasas remax uprop cb psir
 2026-12-07,c:central:ypacarai,Ypacaraí,active_rent,,2,2,infocasas remax uprop cb psir
 2026-12-07,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,82178,84,infocasas remax uprop cb psir
@@ -20761,3 +20761,248 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-20,d:amambay,Amambay,active_rent,,0,0,infocasas remax uprop psir
 2026-12-20,d:alto-paraguay,Alto Paraguay,active_sale,,10,10,infocasas remax uprop psir
 2026-12-20,d:alto-paraguay,Alto Paraguay,active_rent,,0,0,infocasas remax uprop psir
+2026-12-21,py,Paraguay,active_sale,,23660,23660,infocasas remax uprop psir
+2026-12-21,py,Paraguay,active_rent,,5633,5633,infocasas remax uprop psir
+2026-12-21,py,Paraguay,asking_price_usd,casa,158367,9080,infocasas remax uprop psir
+2026-12-21,py,Paraguay,asking_price_usd,departamento,102291,5360,infocasas remax uprop psir
+2026-12-21,py,Paraguay,asking_price_usd,duplex,116776,273,infocasas remax uprop psir
+2026-12-21,py,Paraguay,asking_price_usd,terreno,61000,7671,infocasas remax uprop psir
+2026-12-21,py,Paraguay,asking_usd_per_m2_built,casa,823,7549,infocasas remax uprop psir
+2026-12-21,py,Paraguay,asking_usd_per_m2_built,departamento,1728,2588,infocasas remax uprop psir
+2026-12-21,py,Paraguay,asking_rent_usd_month,departamento,928,3209,infocasas remax uprop psir
+2026-12-21,py,Paraguay,asking_rent_usd_month,casa,2143,1670,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,active_sale,,9378,9378,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,active_rent,,4635,4635,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,asking_price_usd,casa,295000,3866,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,asking_price_usd,departamento,111000,4245,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,asking_price_usd,duplex,173564,34,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,asking_price_usd,terreno,204758,827,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,asking_usd_per_m2_built,casa,1000,3238,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,asking_usd_per_m2_built,departamento,1775,2265,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,asking_rent_usd_month,departamento,960,2916,infocasas remax uprop psir
+2026-12-21,d:asuncion,Asunción,asking_rent_usd_month,casa,2400,1452,infocasas remax uprop psir
+2026-12-21,d:central,Central,active_sale,,9807,9807,infocasas remax uprop psir
+2026-12-21,d:central,Central,active_rent,,668,668,infocasas remax uprop psir
+2026-12-21,d:central,Central,asking_price_usd,casa,103979,4305,infocasas remax uprop psir
+2026-12-21,d:central,Central,asking_price_usd,departamento,75915,756,infocasas remax uprop psir
+2026-12-21,d:central,Central,asking_price_usd,duplex,111657,197,infocasas remax uprop psir
+2026-12-21,d:central,Central,asking_price_usd,terreno,60788,4194,infocasas remax uprop psir
+2026-12-21,d:central,Central,asking_usd_per_m2_built,casa,707,3547,infocasas remax uprop psir
+2026-12-21,d:central,Central,asking_usd_per_m2_built,departamento,1218,217,infocasas remax uprop psir
+2026-12-21,d:central,Central,asking_rent_usd_month,departamento,536,226,infocasas remax uprop psir
+2026-12-21,d:central,Central,asking_rent_usd_month,casa,720,118,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,active_sale,,2029,2029,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,active_rent,,138,138,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,asking_price_usd,casa,107178,935,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,asking_price_usd,departamento,81272,307,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,asking_price_usd,duplex,123175,78,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,asking_price_usd,terreno,71985,652,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,asking_usd_per_m2_built,casa,850,748,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,asking_usd_per_m2_built,departamento,1278,73,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,asking_rent_usd_month,departamento,624,69,infocasas remax uprop psir
+2026-12-21,c:central:luque,Luque,asking_rent_usd_month,casa,688,32,infocasas remax uprop psir
+2026-12-21,c:central:san-lorenzo,San Lorenzo,active_sale,,862,862,infocasas remax uprop psir
+2026-12-21,c:central:san-lorenzo,San Lorenzo,active_rent,,140,140,infocasas remax uprop psir
+2026-12-21,c:central:san-lorenzo,San Lorenzo,asking_price_usd,casa,119975,462,infocasas remax uprop psir
+2026-12-21,c:central:san-lorenzo,San Lorenzo,asking_price_usd,departamento,58800,57,infocasas remax uprop psir
+2026-12-21,c:central:san-lorenzo,San Lorenzo,asking_price_usd,duplex,110000,31,infocasas remax uprop psir
+2026-12-21,c:central:san-lorenzo,San Lorenzo,asking_price_usd,terreno,79184,264,infocasas remax uprop psir
+2026-12-21,c:central:san-lorenzo,San Lorenzo,asking_usd_per_m2_built,casa,697,364,infocasas remax uprop psir
+2026-12-21,c:central:san-lorenzo,San Lorenzo,asking_rent_usd_month,departamento,320,49,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,active_sale,,846,846,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,active_rent,,74,74,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,asking_price_usd,casa,151969,445,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,asking_price_usd,departamento,87000,81,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,asking_price_usd,duplex,113577,28,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,asking_price_usd,terreno,83183,260,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,asking_usd_per_m2_built,casa,691,357,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,asking_usd_per_m2_built,departamento,1149,37,infocasas remax uprop psir
+2026-12-21,c:central:lambare,Lambaré,asking_rent_usd_month,departamento,584,36,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,active_sale,,778,778,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,active_rent,,133,133,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,casa,158367,373,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,departamento,67186,151,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,terreno,119975,202,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,casa,799,300,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,departamento,1156,51,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,asking_rent_usd_month,departamento,560,40,infocasas remax uprop psir
+2026-12-21,c:central:fernando-de-la-mora,Fernando de la Mora,asking_rent_usd_month,casa,880,21,infocasas remax uprop psir
+2026-12-21,c:central:nemby,Ñemby,active_sale,,587,587,infocasas remax uprop psir
+2026-12-21,c:central:nemby,Ñemby,active_rent,,36,36,infocasas remax uprop psir
+2026-12-21,c:central:nemby,Ñemby,asking_price_usd,casa,71985,277,infocasas remax uprop psir
+2026-12-21,c:central:nemby,Ñemby,asking_price_usd,terreno,52789,275,infocasas remax uprop psir
+2026-12-21,c:central:nemby,Ñemby,asking_usd_per_m2_built,casa,632,246,infocasas remax uprop psir
+2026-12-21,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_sale,,565,565,infocasas remax uprop psir
+2026-12-21,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_rent,,36,36,infocasas remax uprop psir
+2026-12-21,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,casa,127974,186,infocasas remax uprop psir
+2026-12-21,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,departamento,59729,106,infocasas remax uprop psir
+2026-12-21,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,terreno,91390,224,infocasas remax uprop psir
+2026-12-21,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_usd_per_m2_built,casa,734,150,infocasas remax uprop psir
+2026-12-21,c:central:capiata,Capiatá,active_sale,,544,544,infocasas remax uprop psir
+2026-12-21,c:central:capiata,Capiatá,active_rent,,32,32,infocasas remax uprop psir
+2026-12-21,c:central:capiata,Capiatá,asking_price_usd,casa,61587,265,infocasas remax uprop psir
+2026-12-21,c:central:capiata,Capiatá,asking_price_usd,terreno,36792,240,infocasas remax uprop psir
+2026-12-21,c:central:capiata,Capiatá,asking_usd_per_m2_built,casa,600,224,infocasas remax uprop psir
+2026-12-21,c:central:limpio,Limpio,active_sale,,498,498,infocasas remax uprop psir
+2026-12-21,c:central:limpio,Limpio,active_rent,,8,8,infocasas remax uprop psir
+2026-12-21,c:central:limpio,Limpio,asking_price_usd,casa,57108,242,infocasas remax uprop psir
+2026-12-21,c:central:limpio,Limpio,asking_price_usd,departamento,56648,24,infocasas remax uprop psir
+2026-12-21,c:central:limpio,Limpio,asking_price_usd,terreno,34601,201,infocasas remax uprop psir
+2026-12-21,c:central:limpio,Limpio,asking_usd_per_m2_built,casa,667,197,infocasas remax uprop psir
+2026-12-21,c:central:villa-elisa,Villa Elisa,active_sale,,496,496,infocasas remax uprop psir
+2026-12-21,c:central:villa-elisa,Villa Elisa,active_rent,,15,15,infocasas remax uprop psir
+2026-12-21,c:central:villa-elisa,Villa Elisa,asking_price_usd,casa,92781,254,infocasas remax uprop psir
+2026-12-21,c:central:villa-elisa,Villa Elisa,asking_price_usd,terreno,60788,214,infocasas remax uprop psir
+2026-12-21,c:central:villa-elisa,Villa Elisa,asking_usd_per_m2_built,casa,625,204,infocasas remax uprop psir
+2026-12-21,c:central:aregua,Areguá,active_sale,,462,462,infocasas remax uprop psir
+2026-12-21,c:central:aregua,Areguá,active_rent,,3,3,infocasas remax uprop psir
+2026-12-21,c:central:aregua,Areguá,asking_price_usd,casa,95180,176,infocasas remax uprop psir
+2026-12-21,c:central:aregua,Areguá,asking_price_usd,terreno,31993,274,infocasas remax uprop psir
+2026-12-21,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,625,153,infocasas remax uprop psir
+2026-12-21,c:central:itaugua,Itauguá,active_sale,,418,418,infocasas remax uprop psir
+2026-12-21,c:central:itaugua,Itauguá,active_rent,,17,17,infocasas remax uprop psir
+2026-12-21,c:central:itaugua,Itauguá,asking_price_usd,casa,63987,144,infocasas remax uprop psir
+2026-12-21,c:central:itaugua,Itauguá,asking_price_usd,terreno,31594,258,infocasas remax uprop psir
+2026-12-21,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,560,138,infocasas remax uprop psir
+2026-12-21,c:central:ypane,Ypané,active_sale,,302,302,infocasas remax uprop psir
+2026-12-21,c:central:ypane,Ypané,active_rent,,8,8,infocasas remax uprop psir
+2026-12-21,c:central:ypane,Ypané,asking_price_usd,casa,68786,83,infocasas remax uprop psir
+2026-12-21,c:central:ypane,Ypané,asking_price_usd,terreno,23995,215,infocasas remax uprop psir
+2026-12-21,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,506,74,infocasas remax uprop psir
+2026-12-21,c:central:ypacarai,Ypacaraí,active_sale,,295,295,infocasas remax uprop psir
+2026-12-21,c:central:ypacarai,Ypacaraí,active_rent,,2,2,infocasas remax uprop psir
+2026-12-21,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,79984,74,infocasas remax uprop psir
+2026-12-21,c:central:ypacarai,Ypacaraí,asking_price_usd,terreno,35906,215,infocasas remax uprop psir
+2026-12-21,c:central:ypacarai,Ypacaraí,asking_usd_per_m2_built,casa,600,67,infocasas remax uprop psir
+2026-12-21,c:central:villeta,Villeta,active_sale,,235,235,infocasas remax uprop psir
+2026-12-21,c:central:villeta,Villeta,active_rent,,10,10,infocasas remax uprop psir
+2026-12-21,c:central:villeta,Villeta,asking_price_usd,casa,111977,97,infocasas remax uprop psir
+2026-12-21,c:central:villeta,Villeta,asking_price_usd,terreno,203636,128,infocasas remax uprop psir
+2026-12-21,c:central:villeta,Villeta,asking_usd_per_m2_built,casa,689,77,infocasas remax uprop psir
+2026-12-21,c:central:ita,Itá,active_sale,,204,204,infocasas remax uprop psir
+2026-12-21,c:central:ita,Itá,active_rent,,3,3,infocasas remax uprop psir
+2026-12-21,c:central:ita,Itá,asking_price_usd,casa,74392,64,infocasas remax uprop psir
+2026-12-21,c:central:ita,Itá,asking_price_usd,terreno,99979,134,infocasas remax uprop psir
+2026-12-21,c:central:ita,Itá,asking_usd_per_m2_built,casa,646,54,infocasas remax uprop psir
+2026-12-21,c:central:san-antonio,San Antonio,active_sale,,173,173,infocasas remax uprop psir
+2026-12-21,c:central:san-antonio,San Antonio,active_rent,,8,8,infocasas remax uprop psir
+2026-12-21,c:central:san-antonio,San Antonio,asking_price_usd,casa,71985,81,infocasas remax uprop psir
+2026-12-21,c:central:san-antonio,San Antonio,asking_price_usd,terreno,54389,86,infocasas remax uprop psir
+2026-12-21,c:central:san-antonio,San Antonio,asking_usd_per_m2_built,casa,554,75,infocasas remax uprop psir
+2026-12-21,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,active_sale,,165,165,infocasas remax uprop psir
+2026-12-21,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,active_rent,,2,2,infocasas remax uprop psir
+2026-12-21,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,45991,60,infocasas remax uprop psir
+2026-12-21,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,21596,99,infocasas remax uprop psir
+2026-12-21,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,666,52,infocasas remax uprop psir
+2026-12-21,c:central:nueva-asuncion,Nueva Asunción,active_sale,,111,111,infocasas remax uprop psir
+2026-12-21,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop psir
+2026-12-21,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,580000,27,infocasas remax uprop psir
+2026-12-21,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,187500,82,infocasas remax uprop psir
+2026-12-21,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1450,26,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,active_sale,,1588,1588,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,active_rent,,150,150,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,asking_price_usd,casa,124774,312,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,asking_price_usd,departamento,91000,185,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,asking_price_usd,duplex,91181,32,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,asking_price_usd,terreno,31993,892,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,asking_usd_per_m2_built,casa,697,270,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,asking_usd_per_m2_built,departamento,1293,49,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,asking_rent_usd_month,departamento,448,53,infocasas remax uprop psir
+2026-12-21,d:itapua,Itapúa,asking_rent_usd_month,casa,915,28,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,active_sale,,779,779,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,active_rent,,102,102,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,asking_price_usd,casa,139491,159,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,asking_price_usd,departamento,92890,176,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,asking_price_usd,duplex,91181,22,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,asking_price_usd,terreno,47990,337,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,casa,715,140,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,departamento,1227,44,infocasas remax uprop psir
+2026-12-21,c:itapua:encarnacion,Encarnación,asking_rent_usd_month,departamento,400,49,infocasas remax uprop psir
+2026-12-21,c:itapua:san-juan-del-parana,San Juan del Paraná,active_sale,,161,161,infocasas remax uprop psir
+2026-12-21,c:itapua:san-juan-del-parana,San Juan del Paraná,active_rent,,4,4,infocasas remax uprop psir
+2026-12-21,c:itapua:san-juan-del-parana,San Juan del Paraná,asking_price_usd,casa,119233,22,infocasas remax uprop psir
+2026-12-21,c:itapua:san-juan-del-parana,San Juan del Paraná,asking_price_usd,terreno,13597,124,infocasas remax uprop psir
+2026-12-21,c:itapua:san-juan-del-parana,San Juan del Paraná,asking_usd_per_m2_built,casa,1049,20,infocasas remax uprop psir
+2026-12-21,c:itapua:capitan-miranda,Capitán Miranda,active_sale,,114,114,infocasas remax uprop psir
+2026-12-21,c:itapua:capitan-miranda,Capitán Miranda,active_rent,,18,18,infocasas remax uprop psir
+2026-12-21,c:itapua:capitan-miranda,Capitán Miranda,asking_price_usd,terreno,19756,96,infocasas remax uprop psir
+2026-12-21,d:alto-parana,Alto Paraná,active_sale,,1008,1008,infocasas remax uprop psir
+2026-12-21,d:alto-parana,Alto Paraná,active_rent,,61,61,infocasas remax uprop psir
+2026-12-21,d:alto-parana,Alto Paraná,asking_price_usd,casa,130000,237,infocasas remax uprop psir
+2026-12-21,d:alto-parana,Alto Paraná,asking_price_usd,departamento,89500,130,infocasas remax uprop psir
+2026-12-21,d:alto-parana,Alto Paraná,asking_price_usd,terreno,60788,496,infocasas remax uprop psir
+2026-12-21,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,casa,714,214,infocasas remax uprop psir
+2026-12-21,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,departamento,1773,42,infocasas remax uprop psir
+2026-12-21,c:alto-parana:ciudad-del-este,Ciudad del Este,active_sale,,487,487,infocasas remax uprop psir
+2026-12-21,c:alto-parana:ciudad-del-este,Ciudad del Este,active_rent,,33,33,infocasas remax uprop psir
+2026-12-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,casa,138986,108,infocasas remax uprop psir
+2026-12-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,departamento,89000,121,infocasas remax uprop psir
+2026-12-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,197,infocasas remax uprop psir
+2026-12-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,748,100,infocasas remax uprop psir
+2026-12-21,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1794,41,infocasas remax uprop psir
+2026-12-21,c:alto-parana:hernandarias,Hernandarias,active_sale,,144,144,infocasas remax uprop psir
+2026-12-21,c:alto-parana:hernandarias,Hernandarias,active_rent,,6,6,infocasas remax uprop psir
+2026-12-21,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,114188,48,infocasas remax uprop psir
+2026-12-21,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,48595,78,infocasas remax uprop psir
+2026-12-21,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,638,42,infocasas remax uprop psir
+2026-12-21,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,120,120,infocasas remax uprop psir
+2026-12-21,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop psir
+2026-12-21,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,31993,96,infocasas remax uprop psir
+2026-12-21,d:cordillera,Cordillera,active_sale,,947,947,infocasas remax uprop psir
+2026-12-21,d:cordillera,Cordillera,active_rent,,54,54,infocasas remax uprop psir
+2026-12-21,d:cordillera,Cordillera,asking_price_usd,casa,190980,198,infocasas remax uprop psir
+2026-12-21,d:cordillera,Cordillera,asking_price_usd,departamento,244751,26,infocasas remax uprop psir
+2026-12-21,d:cordillera,Cordillera,asking_price_usd,terreno,41591,655,infocasas remax uprop psir
+2026-12-21,d:cordillera,Cordillera,asking_usd_per_m2_built,casa,887,168,infocasas remax uprop psir
+2026-12-21,d:cordillera,Cordillera,asking_rent_usd_month,casa,1280,38,infocasas remax uprop psir
+2026-12-21,c:cordillera:san-bernardino,San Bernardino,active_sale,,398,398,infocasas remax uprop psir
+2026-12-21,c:cordillera:san-bernardino,San Bernardino,active_rent,,30,30,infocasas remax uprop psir
+2026-12-21,c:cordillera:san-bernardino,San Bernardino,asking_price_usd,casa,223954,107,infocasas remax uprop psir
+2026-12-21,c:cordillera:san-bernardino,San Bernardino,asking_price_usd,terreno,58690,267,infocasas remax uprop psir
+2026-12-21,c:cordillera:san-bernardino,San Bernardino,asking_usd_per_m2_built,casa,1016,92,infocasas remax uprop psir
+2026-12-21,c:cordillera:san-bernardino,San Bernardino,asking_rent_usd_month,casa,1544,26,infocasas remax uprop psir
+2026-12-21,c:cordillera:caacupe,Caacupé,active_sale,,181,181,infocasas remax uprop psir
+2026-12-21,c:cordillera:caacupe,Caacupé,active_rent,,6,6,infocasas remax uprop psir
+2026-12-21,c:cordillera:caacupe,Caacupé,asking_price_usd,casa,81583,32,infocasas remax uprop psir
+2026-12-21,c:cordillera:caacupe,Caacupé,asking_price_usd,terreno,13197,134,infocasas remax uprop psir
+2026-12-21,c:cordillera:caacupe,Caacupé,asking_usd_per_m2_built,casa,431,28,infocasas remax uprop psir
+2026-12-21,c:cordillera:altos,Altos,active_sale,,136,136,infocasas remax uprop psir
+2026-12-21,c:cordillera:altos,Altos,active_rent,,11,11,infocasas remax uprop psir
+2026-12-21,c:cordillera:altos,Altos,asking_price_usd,casa,276975,24,infocasas remax uprop psir
+2026-12-21,c:cordillera:altos,Altos,asking_price_usd,terreno,43863,98,infocasas remax uprop psir
+2026-12-21,c:cordillera:altos,Altos,asking_usd_per_m2_built,casa,1094,21,infocasas remax uprop psir
+2026-12-21,d:boqueron,Boquerón,active_sale,,154,154,infocasas remax uprop psir
+2026-12-21,d:boqueron,Boquerón,active_rent,,36,36,infocasas remax uprop psir
+2026-12-21,d:boqueron,Boquerón,asking_price_usd,casa,76144,29,infocasas remax uprop psir
+2026-12-21,d:boqueron,Boquerón,asking_price_usd,terreno,12980,112,infocasas remax uprop psir
+2026-12-21,d:boqueron,Boquerón,asking_usd_per_m2_built,casa,560,25,infocasas remax uprop psir
+2026-12-21,d:presidente-hayes,Presidente Hayes,active_sale,,162,162,infocasas remax uprop psir
+2026-12-21,d:presidente-hayes,Presidente Hayes,active_rent,,1,1,infocasas remax uprop psir
+2026-12-21,d:presidente-hayes,Presidente Hayes,asking_price_usd,terreno,70000,135,infocasas remax uprop psir
+2026-12-21,d:paraguari,Paraguarí,active_sale,,107,107,infocasas remax uprop psir
+2026-12-21,d:paraguari,Paraguarí,active_rent,,2,2,infocasas remax uprop psir
+2026-12-21,d:paraguari,Paraguarí,asking_price_usd,terreno,35593,62,infocasas remax uprop psir
+2026-12-21,d:caaguazu,Caaguazú,active_sale,,69,69,infocasas remax uprop psir
+2026-12-21,d:caaguazu,Caaguazú,active_rent,,2,2,infocasas remax uprop psir
+2026-12-21,d:caaguazu,Caaguazú,asking_price_usd,terreno,74992,42,infocasas remax uprop psir
+2026-12-21,d:misiones,Misiones,active_sale,,64,64,infocasas remax uprop psir
+2026-12-21,d:misiones,Misiones,active_rent,,2,2,infocasas remax uprop psir
+2026-12-21,d:misiones,Misiones,asking_price_usd,terreno,35193,37,infocasas remax uprop psir
+2026-12-21,d:guaira,Guairá,active_sale,,41,41,infocasas remax uprop psir
+2026-12-21,d:guaira,Guairá,active_rent,,1,1,infocasas remax uprop psir
+2026-12-21,d:guaira,Guairá,asking_price_usd,terreno,23995,30,infocasas remax uprop psir
+2026-12-21,d:san-pedro,San Pedro,active_sale,,36,36,infocasas remax uprop psir
+2026-12-21,d:san-pedro,San Pedro,active_rent,,0,0,infocasas remax uprop psir
+2026-12-21,d:san-pedro,San Pedro,asking_price_usd,terreno,111977,27,infocasas remax uprop psir
+2026-12-21,d:caazapa,Caazapá,active_sale,,26,26,infocasas remax uprop psir
+2026-12-21,d:caazapa,Caazapá,active_rent,,4,4,infocasas remax uprop psir
+2026-12-21,d:concepcion,Concepción,active_sale,,21,21,infocasas remax uprop psir
+2026-12-21,d:concepcion,Concepción,active_rent,,0,0,infocasas remax uprop psir
+2026-12-21,d:canindeyu,Canindeyú,active_sale,,19,19,infocasas remax uprop psir
+2026-12-21,d:canindeyu,Canindeyú,active_rent,,1,1,infocasas remax uprop psir
+2026-12-21,d:neembucu,Ñeembucú,active_sale,,17,17,infocasas remax uprop psir
+2026-12-21,d:neembucu,Ñeembucú,active_rent,,1,1,infocasas remax uprop psir
+2026-12-21,d:amambay,Amambay,active_sale,,13,13,infocasas remax uprop psir
+2026-12-21,d:amambay,Amambay,active_rent,,0,0,infocasas remax uprop psir
+2026-12-21,d:alto-paraguay,Alto Paraguay,active_sale,,10,10,infocasas remax uprop psir
+2026-12-21,d:alto-paraguay,Alto Paraguay,active_rent,,0,0,infocasas remax uprop psir
