@@ -1,6 +1,11 @@
 {
- "status": "GREEN",
+ "status": "RED",
  "build_ok": true,
- "at": "2026-12-23T17:12:38.042Z",
- "reasons": []
+ "at": "2026-12-24T17:00:22.566Z",
+ "reasons": [
+  {
+   "code": "source_stale:uprop",
+   "holds": false
+  }
+ ]
 }
