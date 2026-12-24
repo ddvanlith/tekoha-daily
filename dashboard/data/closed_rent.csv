@@ -15,30 +15,30 @@ py,Paraguay,month,casa,PYG,2026-08-01,40,3350000,561
 py,Paraguay,month,casa,PYG,2026-09-01,62,3500000,590
 py,Paraguay,month,casa,PYG,2026-10-01,46,3450000,596
 py,Paraguay,month,casa,PYG,2026-11-01,43,3500000,556
-py,Paraguay,month,casa,PYG,2026-12-01,26,4200000,668
+py,Paraguay,month,casa,PYG,2026-12-01,29,4500000,716
 py,Paraguay,month,departamento,PYG,2025-08-01,15,,
 py,Paraguay,month,departamento,PYG,2025-09-01,87,3500000,489
 py,Paraguay,month,departamento,PYG,2025-10-01,72,3000000,425
 py,Paraguay,month,departamento,PYG,2025-11-01,71,4200000,597
 py,Paraguay,month,departamento,PYG,2025-12-01,102,3500000,522
-py,Paraguay,month,departamento,PYG,2026-01-01,122,3850000,576
-py,Paraguay,month,departamento,PYG,2026-02-01,91,3500000,536
-py,Paraguay,month,departamento,PYG,2026-03-01,102,3525000,542
+py,Paraguay,month,departamento,PYG,2026-01-01,124,3800000,569
+py,Paraguay,month,departamento,PYG,2026-02-01,92,3425000,525
+py,Paraguay,month,departamento,PYG,2026-03-01,103,3500000,539
 py,Paraguay,month,departamento,PYG,2026-04-01,76,3500000,550
 py,Paraguay,month,departamento,PYG,2026-05-01,89,3300000,540
-py,Paraguay,month,departamento,PYG,2026-06-01,108,3400000,556
+py,Paraguay,month,departamento,PYG,2026-06-01,109,3500000,572
 py,Paraguay,month,departamento,PYG,2026-07-01,110,3690000,610
 py,Paraguay,month,departamento,PYG,2026-08-01,80,4150000,695
 py,Paraguay,month,departamento,PYG,2026-09-01,82,3650000,616
 py,Paraguay,month,departamento,PYG,2026-10-01,94,3725000,643
 py,Paraguay,month,departamento,PYG,2026-11-01,76,3749500,596
-py,Paraguay,month,departamento,PYG,2026-12-01,43,3000000,477
+py,Paraguay,month,departamento,PYG,2026-12-01,48,3000000,477
 py,Paraguay,month,duplex,PYG,2025-08-01,6,,
 py,Paraguay,month,duplex,PYG,2025-09-01,17,,
 py,Paraguay,month,duplex,PYG,2025-10-01,5,,
 py,Paraguay,month,duplex,PYG,2025-11-01,17,,
 py,Paraguay,month,duplex,PYG,2025-12-01,24,4000000,596
-py,Paraguay,month,duplex,PYG,2026-01-01,19,,
+py,Paraguay,month,duplex,PYG,2026-01-01,20,4011200,600
 py,Paraguay,month,duplex,PYG,2026-02-01,9,,
 py,Paraguay,month,duplex,PYG,2026-03-01,22,3500000,539
 py,Paraguay,month,duplex,PYG,2026-04-01,23,4200000,659
@@ -72,13 +72,13 @@ py,Paraguay,quarter,casa,PYG,2025-10-01,109,3000000,433
 py,Paraguay,quarter,casa,PYG,2026-01-01,146,3500000,533
 py,Paraguay,quarter,casa,PYG,2026-04-01,135,3500000,565
 py,Paraguay,quarter,casa,PYG,2026-07-01,146,3500000,585
-py,Paraguay,quarter,casa,PYG,2026-10-01,115,3500000,573
+py,Paraguay,quarter,casa,PYG,2026-10-01,118,3500000,573
 py,Paraguay,quarter,departamento,PYG,2025-07-01,102,3500000,487
 py,Paraguay,quarter,departamento,PYG,2025-10-01,245,3500000,505
-py,Paraguay,quarter,departamento,PYG,2026-01-01,315,3550000,540
-py,Paraguay,quarter,departamento,PYG,2026-04-01,273,3500000,565
+py,Paraguay,quarter,departamento,PYG,2026-01-01,319,3500000,533
+py,Paraguay,quarter,departamento,PYG,2026-04-01,274,3500000,565
 py,Paraguay,quarter,departamento,PYG,2026-07-01,272,3750000,627
-py,Paraguay,quarter,departamento,PYG,2026-10-01,213,3500000,573
+py,Paraguay,quarter,departamento,PYG,2026-10-01,218,3500000,573
 py,Paraguay,quarter,departamento,USD,2025-07-01,3,,
 py,Paraguay,quarter,departamento,USD,2025-10-01,4,,
 py,Paraguay,quarter,departamento,USD,2026-01-01,6,,
@@ -87,7 +87,7 @@ py,Paraguay,quarter,departamento,USD,2026-07-01,6,,
 py,Paraguay,quarter,departamento,USD,2026-10-01,6,,
 py,Paraguay,quarter,duplex,PYG,2025-07-01,23,4000000,556
 py,Paraguay,quarter,duplex,PYG,2025-10-01,46,4000000,577
-py,Paraguay,quarter,duplex,PYG,2026-01-01,50,3838000,584
+py,Paraguay,quarter,duplex,PYG,2026-01-01,51,3800000,578
 py,Paraguay,quarter,duplex,PYG,2026-04-01,65,4214000,680
 py,Paraguay,quarter,duplex,PYG,2026-07-01,48,4000000,668
 py,Paraguay,quarter,duplex,PYG,2026-10-01,37,4200000,688
@@ -110,7 +110,7 @@ d:asuncion,Asunción,month,casa,PYG,2026-08-01,9,,
 d:asuncion,Asunción,month,casa,PYG,2026-09-01,16,,
 d:asuncion,Asunción,month,casa,PYG,2026-10-01,10,,
 d:asuncion,Asunción,month,casa,PYG,2026-11-01,8,,
-d:asuncion,Asunción,month,casa,PYG,2026-12-01,4,,
+d:asuncion,Asunción,month,casa,PYG,2026-12-01,5,,
 d:asuncion,Asunción,month,departamento,PYG,2025-08-01,11,,
 d:asuncion,Asunción,month,departamento,PYG,2025-09-01,47,4000000,559
 d:asuncion,Asunción,month,departamento,PYG,2025-10-01,39,4000000,567
@@ -121,13 +121,13 @@ d:asuncion,Asunción,month,departamento,PYG,2026-02-01,50,4200000,643
 d:asuncion,Asunción,month,departamento,PYG,2026-03-01,60,4500000,692
 d:asuncion,Asunción,month,departamento,PYG,2026-04-01,39,4600000,722
 d:asuncion,Asunción,month,departamento,PYG,2026-05-01,43,4500000,737
-d:asuncion,Asunción,month,departamento,PYG,2026-06-01,54,4300000,703
+d:asuncion,Asunción,month,departamento,PYG,2026-06-01,55,4300000,703
 d:asuncion,Asunción,month,departamento,PYG,2026-07-01,60,4245500,701
 d:asuncion,Asunción,month,departamento,PYG,2026-08-01,42,5050000,845
 d:asuncion,Asunción,month,departamento,PYG,2026-09-01,41,4500000,759
 d:asuncion,Asunción,month,departamento,PYG,2026-10-01,56,4500000,777
 d:asuncion,Asunción,month,departamento,PYG,2026-11-01,39,4300000,683
-d:asuncion,Asunción,month,departamento,PYG,2026-12-01,18,,
+d:asuncion,Asunción,month,departamento,PYG,2026-12-01,20,4100000,652
 d:asuncion,Asunción,month,duplex,PYG,2025-08-01,2,,
 d:asuncion,Asunción,month,duplex,PYG,2025-09-01,4,,
 d:asuncion,Asunción,month,duplex,PYG,2025-10-01,2,,
@@ -166,13 +166,13 @@ d:asuncion,Asunción,quarter,casa,PYG,2025-10-01,23,5500000,793
 d:asuncion,Asunción,quarter,casa,PYG,2026-01-01,18,,
 d:asuncion,Asunción,quarter,casa,PYG,2026-04-01,24,4250000,686
 d:asuncion,Asunción,quarter,casa,PYG,2026-07-01,35,5500000,919
-d:asuncion,Asunción,quarter,casa,PYG,2026-10-01,22,5000000,819
+d:asuncion,Asunción,quarter,casa,PYG,2026-10-01,23,5000000,819
 d:asuncion,Asunción,quarter,departamento,PYG,2025-07-01,58,4000000,556
 d:asuncion,Asunción,quarter,departamento,PYG,2025-10-01,146,4500000,649
 d:asuncion,Asunción,quarter,departamento,PYG,2026-01-01,192,4447750,677
-d:asuncion,Asunción,quarter,departamento,PYG,2026-04-01,136,4482500,723
+d:asuncion,Asunción,quarter,departamento,PYG,2026-04-01,137,4500000,726
 d:asuncion,Asunción,quarter,departamento,PYG,2026-07-01,143,4500000,752
-d:asuncion,Asunción,quarter,departamento,PYG,2026-10-01,113,4400000,721
+d:asuncion,Asunción,quarter,departamento,PYG,2026-10-01,115,4400000,721
 d:asuncion,Asunción,quarter,departamento,USD,2025-07-01,3,,
 d:asuncion,Asunción,quarter,departamento,USD,2025-10-01,4,,
 d:asuncion,Asunción,quarter,departamento,USD,2026-01-01,6,,
@@ -210,9 +210,9 @@ d:central,Central,month,departamento,PYG,2025-09-01,29,2800000,391
 d:central,Central,month,departamento,PYG,2025-10-01,24,2600000,368
 d:central,Central,month,departamento,PYG,2025-11-01,21,1600000,227
 d:central,Central,month,departamento,PYG,2025-12-01,31,2150000,320
-d:central,Central,month,departamento,PYG,2026-01-01,27,2500000,374
-d:central,Central,month,departamento,PYG,2026-02-01,30,2275000,348
-d:central,Central,month,departamento,PYG,2026-03-01,26,2500000,385
+d:central,Central,month,departamento,PYG,2026-01-01,29,2200000,329
+d:central,Central,month,departamento,PYG,2026-02-01,31,2250000,345
+d:central,Central,month,departamento,PYG,2026-03-01,27,2500000,385
 d:central,Central,month,departamento,PYG,2026-04-01,22,3000000,471
 d:central,Central,month,departamento,PYG,2026-05-01,30,2450000,401
 d:central,Central,month,departamento,PYG,2026-06-01,36,2900000,474
@@ -221,13 +221,13 @@ d:central,Central,month,departamento,PYG,2026-08-01,28,2600000,435
 d:central,Central,month,departamento,PYG,2026-09-01,22,2775000,468
 d:central,Central,month,departamento,PYG,2026-10-01,29,3000000,518
 d:central,Central,month,departamento,PYG,2026-11-01,22,2975000,473
-d:central,Central,month,departamento,PYG,2026-12-01,15,,
+d:central,Central,month,departamento,PYG,2026-12-01,16,,
 d:central,Central,month,duplex,PYG,2025-08-01,3,,
 d:central,Central,month,duplex,PYG,2025-09-01,11,,
 d:central,Central,month,duplex,PYG,2025-10-01,2,,
 d:central,Central,month,duplex,PYG,2025-11-01,12,,
 d:central,Central,month,duplex,PYG,2025-12-01,17,,
-d:central,Central,month,duplex,PYG,2026-01-01,13,,
+d:central,Central,month,duplex,PYG,2026-01-01,14,,
 d:central,Central,month,duplex,PYG,2026-02-01,5,,
 d:central,Central,month,duplex,PYG,2026-03-01,13,,
 d:central,Central,month,duplex,PYG,2026-04-01,11,,
@@ -247,13 +247,13 @@ d:central,Central,quarter,casa,PYG,2026-07-01,56,3200000,535
 d:central,Central,quarter,casa,PYG,2026-10-01,55,3000000,492
 d:central,Central,quarter,departamento,PYG,2025-07-01,33,2750000,382
 d:central,Central,quarter,departamento,PYG,2025-10-01,76,2200000,317
-d:central,Central,quarter,departamento,PYG,2026-01-01,83,2400000,365
+d:central,Central,quarter,departamento,PYG,2026-01-01,87,2250000,342
 d:central,Central,quarter,departamento,PYG,2026-04-01,88,2750000,444
 d:central,Central,quarter,departamento,PYG,2026-07-01,85,3200000,535
-d:central,Central,quarter,departamento,PYG,2026-10-01,66,2800000,459
+d:central,Central,quarter,departamento,PYG,2026-10-01,67,2800000,459
 d:central,Central,quarter,duplex,PYG,2025-07-01,14,,
 d:central,Central,quarter,duplex,PYG,2025-10-01,31,4000000,577
-d:central,Central,quarter,duplex,PYG,2026-01-01,31,3800000,578
+d:central,Central,quarter,duplex,PYG,2026-01-01,32,3800000,578
 d:central,Central,quarter,duplex,PYG,2026-04-01,46,4000000,646
 d:central,Central,quarter,duplex,PYG,2026-07-01,30,4000000,668
 d:central,Central,quarter,duplex,PYG,2026-10-01,26,4200000,688
@@ -350,7 +350,7 @@ c:central:san-lorenzo,San Lorenzo,month,departamento,PYG,2026-08-01,5,,
 c:central:san-lorenzo,San Lorenzo,month,departamento,PYG,2026-09-01,2,,
 c:central:san-lorenzo,San Lorenzo,month,departamento,PYG,2026-10-01,4,,
 c:central:san-lorenzo,San Lorenzo,month,departamento,PYG,2026-11-01,4,,
-c:central:san-lorenzo,San Lorenzo,month,departamento,PYG,2026-12-01,3,,
+c:central:san-lorenzo,San Lorenzo,month,departamento,PYG,2026-12-01,4,,
 c:central:san-lorenzo,San Lorenzo,month,duplex,PYG,2025-09-01,1,,
 c:central:san-lorenzo,San Lorenzo,month,duplex,PYG,2025-11-01,2,,
 c:central:san-lorenzo,San Lorenzo,month,duplex,PYG,2025-12-01,1,,
@@ -376,7 +376,7 @@ c:central:san-lorenzo,San Lorenzo,quarter,departamento,PYG,2025-10-01,8,,
 c:central:san-lorenzo,San Lorenzo,quarter,departamento,PYG,2026-01-01,12,,
 c:central:san-lorenzo,San Lorenzo,quarter,departamento,PYG,2026-04-01,14,,
 c:central:san-lorenzo,San Lorenzo,quarter,departamento,PYG,2026-07-01,12,,
-c:central:san-lorenzo,San Lorenzo,quarter,departamento,PYG,2026-10-01,11,,
+c:central:san-lorenzo,San Lorenzo,quarter,departamento,PYG,2026-10-01,12,,
 c:central:san-lorenzo,San Lorenzo,quarter,duplex,PYG,2025-07-01,1,,
 c:central:san-lorenzo,San Lorenzo,quarter,duplex,PYG,2025-10-01,3,,
 c:central:san-lorenzo,San Lorenzo,quarter,duplex,PYG,2026-01-01,4,,
@@ -416,7 +416,7 @@ c:central:lambare,Lambaré,month,duplex,PYG,2025-09-01,1,,
 c:central:lambare,Lambaré,month,duplex,PYG,2025-10-01,2,,
 c:central:lambare,Lambaré,month,duplex,PYG,2025-11-01,1,,
 c:central:lambare,Lambaré,month,duplex,PYG,2025-12-01,3,,
-c:central:lambare,Lambaré,month,duplex,PYG,2026-01-01,7,,
+c:central:lambare,Lambaré,month,duplex,PYG,2026-01-01,8,,
 c:central:lambare,Lambaré,month,duplex,PYG,2026-02-01,1,,
 c:central:lambare,Lambaré,month,duplex,PYG,2026-03-01,1,,
 c:central:lambare,Lambaré,month,duplex,PYG,2026-04-01,2,,
@@ -441,7 +441,7 @@ c:central:lambare,Lambaré,quarter,departamento,PYG,2026-07-01,7,,
 c:central:lambare,Lambaré,quarter,departamento,PYG,2026-10-01,10,,
 c:central:lambare,Lambaré,quarter,duplex,PYG,2025-07-01,1,,
 c:central:lambare,Lambaré,quarter,duplex,PYG,2025-10-01,6,,
-c:central:lambare,Lambaré,quarter,duplex,PYG,2026-01-01,9,,
+c:central:lambare,Lambaré,quarter,duplex,PYG,2026-01-01,10,,
 c:central:lambare,Lambaré,quarter,duplex,PYG,2026-04-01,9,,
 c:central:lambare,Lambaré,quarter,duplex,PYG,2026-07-01,12,,
 c:central:lambare,Lambaré,quarter,duplex,PYG,2026-10-01,5,,
@@ -450,9 +450,9 @@ c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2025-09
 c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2025-10-01,8,,
 c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2025-11-01,12,,
 c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2025-12-01,8,,
-c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-01-01,6,,
-c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-02-01,7,,
-c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-03-01,9,,
+c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-01-01,8,,
+c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-02-01,8,,
+c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-03-01,10,,
 c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-04-01,5,,
 c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-05-01,10,,
 c:central:fernando-de-la-mora,Fernando de la Mora,month,departamento,PYG,2026-06-01,8,,
@@ -497,7 +497,7 @@ c:central:fernando-de-la-mora,Fernando de la Mora,quarter,casa,PYG,2026-07-01,5,
 c:central:fernando-de-la-mora,Fernando de la Mora,quarter,casa,PYG,2026-10-01,8,,
 c:central:fernando-de-la-mora,Fernando de la Mora,quarter,departamento,PYG,2025-07-01,4,,
 c:central:fernando-de-la-mora,Fernando de la Mora,quarter,departamento,PYG,2025-10-01,28,1675000,242
-c:central:fernando-de-la-mora,Fernando de la Mora,quarter,departamento,PYG,2026-01-01,22,2040000,310
+c:central:fernando-de-la-mora,Fernando de la Mora,quarter,departamento,PYG,2026-01-01,26,1450000,221
 c:central:fernando-de-la-mora,Fernando de la Mora,quarter,departamento,PYG,2026-04-01,23,2900000,468
 c:central:fernando-de-la-mora,Fernando de la Mora,quarter,departamento,PYG,2026-07-01,14,,
 c:central:fernando-de-la-mora,Fernando de la Mora,quarter,departamento,PYG,2026-10-01,17,,
@@ -774,7 +774,7 @@ d:itapua,Itapúa,month,departamento,PYG,2026-08-01,10,,
 d:itapua,Itapúa,month,departamento,PYG,2026-09-01,14,,
 d:itapua,Itapúa,month,departamento,PYG,2026-10-01,8,,
 d:itapua,Itapúa,month,departamento,PYG,2026-11-01,11,,
-d:itapua,Itapúa,month,departamento,PYG,2026-12-01,7,,
+d:itapua,Itapúa,month,departamento,PYG,2026-12-01,8,,
 d:itapua,Itapúa,quarter,casa,PYG,2025-07-01,9,,
 d:itapua,Itapúa,quarter,casa,PYG,2025-10-01,11,,
 d:itapua,Itapúa,quarter,casa,PYG,2026-01-01,17,,
@@ -786,7 +786,7 @@ d:itapua,Itapúa,quarter,departamento,PYG,2025-10-01,21,2500000,360
 d:itapua,Itapúa,quarter,departamento,PYG,2026-01-01,26,2265150,345
 d:itapua,Itapúa,quarter,departamento,PYG,2026-04-01,34,2500000,403
 d:itapua,Itapúa,quarter,departamento,PYG,2026-07-01,37,2500000,418
-d:itapua,Itapúa,quarter,departamento,PYG,2026-10-01,26,2500000,410
+d:itapua,Itapúa,quarter,departamento,PYG,2026-10-01,27,2400000,393
 d:itapua,Itapúa,quarter,duplex,PYG,2025-07-01,2,,
 d:itapua,Itapúa,quarter,duplex,PYG,2025-10-01,4,,
 d:itapua,Itapúa,quarter,duplex,PYG,2026-01-01,6,,
@@ -824,7 +824,7 @@ c:itapua:encarnacion,Encarnación,month,departamento,PYG,2026-08-01,8,,
 c:itapua:encarnacion,Encarnación,month,departamento,PYG,2026-09-01,12,,
 c:itapua:encarnacion,Encarnación,month,departamento,PYG,2026-10-01,7,,
 c:itapua:encarnacion,Encarnación,month,departamento,PYG,2026-11-01,10,,
-c:itapua:encarnacion,Encarnación,month,departamento,PYG,2026-12-01,5,,
+c:itapua:encarnacion,Encarnación,month,departamento,PYG,2026-12-01,6,,
 c:itapua:encarnacion,Encarnación,month,duplex,PYG,2026-03-01,1,,
 c:itapua:encarnacion,Encarnación,month,duplex,PYG,2026-04-01,3,,
 c:itapua:encarnacion,Encarnación,month,duplex,PYG,2026-05-01,1,,
@@ -845,7 +845,7 @@ c:itapua:encarnacion,Encarnación,quarter,departamento,PYG,2025-10-01,19,,
 c:itapua:encarnacion,Encarnación,quarter,departamento,PYG,2026-01-01,23,3000000,457
 c:itapua:encarnacion,Encarnación,quarter,departamento,PYG,2026-04-01,32,2500000,403
 c:itapua:encarnacion,Encarnación,quarter,departamento,PYG,2026-07-01,33,2700000,451
-c:itapua:encarnacion,Encarnación,quarter,departamento,PYG,2026-10-01,22,2625000,430
+c:itapua:encarnacion,Encarnación,quarter,departamento,PYG,2026-10-01,23,2600000,426
 c:itapua:encarnacion,Encarnación,quarter,duplex,PYG,2026-01-01,1,,
 c:itapua:encarnacion,Encarnación,quarter,duplex,PYG,2026-04-01,4,,
 c:itapua:encarnacion,Encarnación,quarter,duplex,PYG,2026-07-01,6,,
@@ -879,7 +879,7 @@ d:alto-parana,Alto Paraná,month,casa,PYG,2026-08-01,2,,
 d:alto-parana,Alto Paraná,month,casa,PYG,2026-09-01,9,,
 d:alto-parana,Alto Paraná,month,casa,PYG,2026-10-01,3,,
 d:alto-parana,Alto Paraná,month,casa,PYG,2026-11-01,8,,
-d:alto-parana,Alto Paraná,month,casa,PYG,2026-12-01,4,,
+d:alto-parana,Alto Paraná,month,casa,PYG,2026-12-01,5,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2025-09-01,2,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2025-10-01,1,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2025-12-01,1,,
@@ -892,7 +892,7 @@ d:alto-parana,Alto Paraná,month,departamento,PYG,2026-06-01,4,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2026-07-01,2,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2026-09-01,4,,
 d:alto-parana,Alto Paraná,month,departamento,PYG,2026-11-01,4,,
-d:alto-parana,Alto Paraná,month,departamento,PYG,2026-12-01,3,,
+d:alto-parana,Alto Paraná,month,departamento,PYG,2026-12-01,4,,
 d:alto-parana,Alto Paraná,month,duplex,PYG,2025-09-01,1,,
 d:alto-parana,Alto Paraná,month,duplex,PYG,2025-12-01,2,,
 d:alto-parana,Alto Paraná,month,duplex,PYG,2026-01-01,1,,
@@ -905,13 +905,13 @@ d:alto-parana,Alto Paraná,quarter,casa,PYG,2025-10-01,17,,
 d:alto-parana,Alto Paraná,quarter,casa,PYG,2026-01-01,22,3975000,605
 d:alto-parana,Alto Paraná,quarter,casa,PYG,2026-04-01,17,,
 d:alto-parana,Alto Paraná,quarter,casa,PYG,2026-07-01,24,3050000,510
-d:alto-parana,Alto Paraná,quarter,casa,PYG,2026-10-01,15,,
+d:alto-parana,Alto Paraná,quarter,casa,PYG,2026-10-01,16,,
 d:alto-parana,Alto Paraná,quarter,departamento,PYG,2025-07-01,2,,
 d:alto-parana,Alto Paraná,quarter,departamento,PYG,2025-10-01,2,,
 d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-01-01,14,,
 d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-04-01,15,,
 d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-07-01,6,,
-d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-10-01,7,,
+d:alto-parana,Alto Paraná,quarter,departamento,PYG,2026-10-01,8,,
 d:alto-parana,Alto Paraná,quarter,duplex,PYG,2025-07-01,1,,
 d:alto-parana,Alto Paraná,quarter,duplex,PYG,2025-10-01,2,,
 d:alto-parana,Alto Paraná,quarter,duplex,PYG,2026-01-01,4,,
@@ -928,7 +928,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-06-01,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-07-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-09-01,4,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-11-01,4,,
-c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-12-01,3,,
+c:alto-parana:ciudad-del-este,Ciudad del Este,month,departamento,PYG,2026-12-01,4,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,duplex,PYG,2025-09-01,1,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,duplex,PYG,2026-01-01,1,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,duplex,PYG,2026-03-01,1,,
@@ -946,13 +946,13 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,month,casa,PYG,2026-08-01,1,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,casa,PYG,2026-09-01,3,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,casa,PYG,2026-10-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,month,casa,PYG,2026-11-01,2,,
-c:alto-parana:ciudad-del-este,Ciudad del Este,month,casa,PYG,2026-12-01,4,,
+c:alto-parana:ciudad-del-este,Ciudad del Este,month,casa,PYG,2026-12-01,5,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2025-07-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2025-10-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-01-01,9,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-04-01,12,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-07-01,6,,
-c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-10-01,7,,
+c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,departamento,PYG,2026-10-01,8,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,duplex,PYG,2025-07-01,1,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,duplex,PYG,2026-01-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,duplex,PYG,2026-04-01,1,,
@@ -960,7 +960,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,casa,PYG,2025-10-01,2,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,casa,PYG,2026-01-01,12,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,casa,PYG,2026-04-01,6,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,casa,PYG,2026-07-01,9,,
-c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,casa,PYG,2026-10-01,8,,
+c:alto-parana:ciudad-del-este,Ciudad del Este,quarter,casa,PYG,2026-10-01,9,,
 c:alto-parana:hernandarias,Hernandarias,month,casa,PYG,2025-09-01,1,,
 c:alto-parana:hernandarias,Hernandarias,month,casa,PYG,2025-11-01,1,,
 c:alto-parana:hernandarias,Hernandarias,month,casa,PYG,2026-01-01,1,,
@@ -1032,6 +1032,7 @@ d:boqueron,Boquerón,month,casa,PYG,2026-08-01,4,,
 d:boqueron,Boquerón,month,casa,PYG,2026-09-01,2,,
 d:boqueron,Boquerón,month,casa,PYG,2026-10-01,6,,
 d:boqueron,Boquerón,month,casa,PYG,2026-11-01,7,,
+d:boqueron,Boquerón,month,casa,PYG,2026-12-01,1,,
 d:boqueron,Boquerón,month,departamento,PYG,2025-09-01,1,,
 d:boqueron,Boquerón,month,departamento,PYG,2026-09-01,1,,
 d:boqueron,Boquerón,month,duplex,PYG,2026-11-01,1,,
@@ -1040,7 +1041,7 @@ d:boqueron,Boquerón,quarter,casa,PYG,2025-10-01,5,,
 d:boqueron,Boquerón,quarter,casa,PYG,2026-01-01,14,,
 d:boqueron,Boquerón,quarter,casa,PYG,2026-04-01,11,,
 d:boqueron,Boquerón,quarter,casa,PYG,2026-07-01,11,,
-d:boqueron,Boquerón,quarter,casa,PYG,2026-10-01,13,,
+d:boqueron,Boquerón,quarter,casa,PYG,2026-10-01,14,,
 d:boqueron,Boquerón,quarter,departamento,PYG,2025-07-01,1,,
 d:boqueron,Boquerón,quarter,departamento,PYG,2026-07-01,1,,
 d:boqueron,Boquerón,quarter,duplex,PYG,2026-10-01,1,,
