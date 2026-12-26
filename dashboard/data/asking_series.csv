@@ -21986,3 +21986,248 @@ date,market_id,market,metric,property_kind,value,n,median_sources
 2026-12-25,d:amambay,Amambay,active_rent,,0,0,infocasas remax uprop psir
 2026-12-25,d:alto-paraguay,Alto Paraguay,active_sale,,9,9,infocasas remax uprop psir
 2026-12-25,d:alto-paraguay,Alto Paraguay,active_rent,,0,0,infocasas remax uprop psir
+2026-12-26,py,Paraguay,active_sale,,23365,23365,infocasas remax uprop psir
+2026-12-26,py,Paraguay,active_rent,,5583,5583,infocasas remax uprop psir
+2026-12-26,py,Paraguay,asking_price_usd,casa,158170,8942,infocasas remax uprop psir
+2026-12-26,py,Paraguay,asking_price_usd,departamento,103040,5273,infocasas remax uprop psir
+2026-12-26,py,Paraguay,asking_price_usd,duplex,117760,271,infocasas remax uprop psir
+2026-12-26,py,Paraguay,asking_price_usd,terreno,61300,7605,infocasas remax uprop psir
+2026-12-26,py,Paraguay,asking_usd_per_m2_built,casa,826,7423,infocasas remax uprop psir
+2026-12-26,py,Paraguay,asking_usd_per_m2_built,departamento,1723,2510,infocasas remax uprop psir
+2026-12-26,py,Paraguay,asking_rent_usd_month,departamento,936,3151,infocasas remax uprop psir
+2026-12-26,py,Paraguay,asking_rent_usd_month,casa,2097,1685,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,active_sale,,9199,9199,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,active_rent,,4594,4594,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,asking_price_usd,casa,295000,3760,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,asking_price_usd,departamento,110000,4173,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,asking_price_usd,duplex,175027,34,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,asking_price_usd,terreno,204000,825,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,asking_usd_per_m2_built,casa,1000,3143,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,asking_usd_per_m2_built,departamento,1775,2186,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,asking_rent_usd_month,departamento,968,2862,infocasas remax uprop psir
+2026-12-26,d:asuncion,Asunción,asking_rent_usd_month,casa,2420,1467,infocasas remax uprop psir
+2026-12-26,d:central,Central,active_sale,,9691,9691,infocasas remax uprop psir
+2026-12-26,d:central,Central,active_rent,,664,664,infocasas remax uprop psir
+2026-12-26,d:central,Central,asking_price_usd,casa,104855,4270,infocasas remax uprop psir
+2026-12-26,d:central,Central,asking_price_usd,departamento,77000,745,infocasas remax uprop psir
+2026-12-26,d:central,Central,asking_price_usd,duplex,112598,195,infocasas remax uprop psir
+2026-12-26,d:central,Central,asking_price_usd,terreno,60880,4125,infocasas remax uprop psir
+2026-12-26,d:central,Central,asking_usd_per_m2_built,casa,719,3514,infocasas remax uprop psir
+2026-12-26,d:central,Central,asking_usd_per_m2_built,departamento,1229,219,infocasas remax uprop psir
+2026-12-26,d:central,Central,asking_rent_usd_month,departamento,540,225,infocasas remax uprop psir
+2026-12-26,d:central,Central,asking_rent_usd_month,casa,726,121,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,active_sale,,2014,2014,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,active_rent,,139,139,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,asking_price_usd,casa,104855,931,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,asking_price_usd,departamento,81300,305,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,asking_price_usd,duplex,124213,76,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,asking_price_usd,terreno,72592,645,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,asking_usd_per_m2_built,casa,856,744,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,asking_usd_per_m2_built,departamento,1279,73,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,asking_rent_usd_month,departamento,637,68,infocasas remax uprop psir
+2026-12-26,c:central:luque,Luque,asking_rent_usd_month,casa,694,32,infocasas remax uprop psir
+2026-12-26,c:central:san-lorenzo,San Lorenzo,active_sale,,863,863,infocasas remax uprop psir
+2026-12-26,c:central:san-lorenzo,San Lorenzo,active_rent,,135,135,infocasas remax uprop psir
+2026-12-26,c:central:san-lorenzo,San Lorenzo,asking_price_usd,casa,120987,465,infocasas remax uprop psir
+2026-12-26,c:central:san-lorenzo,San Lorenzo,asking_price_usd,departamento,61104,60,infocasas remax uprop psir
+2026-12-26,c:central:san-lorenzo,San Lorenzo,asking_price_usd,duplex,110000,31,infocasas remax uprop psir
+2026-12-26,c:central:san-lorenzo,San Lorenzo,asking_price_usd,terreno,77835,260,infocasas remax uprop psir
+2026-12-26,c:central:san-lorenzo,San Lorenzo,asking_usd_per_m2_built,casa,712,365,infocasas remax uprop psir
+2026-12-26,c:central:san-lorenzo,San Lorenzo,asking_rent_usd_month,departamento,323,46,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,active_sale,,833,833,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,active_rent,,76,76,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,asking_price_usd,casa,153250,438,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,asking_price_usd,departamento,87000,81,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,asking_price_usd,duplex,114534,28,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,asking_price_usd,terreno,82674,254,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,asking_usd_per_m2_built,casa,711,350,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,asking_usd_per_m2_built,departamento,1149,38,infocasas remax uprop psir
+2026-12-26,c:central:lambare,Lambaré,asking_rent_usd_month,departamento,613,37,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,active_sale,,749,749,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,active_rent,,132,132,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,casa,159702,365,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,departamento,70405,138,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,asking_price_usd,terreno,120987,194,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,casa,804,290,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,asking_usd_per_m2_built,departamento,1156,51,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,asking_rent_usd_month,departamento,565,41,infocasas remax uprop psir
+2026-12-26,c:central:fernando-de-la-mora,Fernando de la Mora,asking_rent_usd_month,casa,928,22,infocasas remax uprop psir
+2026-12-26,c:central:nemby,Ñemby,active_sale,,584,584,infocasas remax uprop psir
+2026-12-26,c:central:nemby,Ñemby,active_rent,,35,35,infocasas remax uprop psir
+2026-12-26,c:central:nemby,Ñemby,asking_price_usd,casa,72592,274,infocasas remax uprop psir
+2026-12-26,c:central:nemby,Ñemby,asking_price_usd,terreno,51621,275,infocasas remax uprop psir
+2026-12-26,c:central:nemby,Ñemby,asking_usd_per_m2_built,casa,629,245,infocasas remax uprop psir
+2026-12-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_sale,,562,562,infocasas remax uprop psir
+2026-12-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,active_rent,,38,38,infocasas remax uprop psir
+2026-12-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,casa,129052,191,infocasas remax uprop psir
+2026-12-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,departamento,59863,106,infocasas remax uprop psir
+2026-12-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_price_usd,terreno,88724,216,infocasas remax uprop psir
+2026-12-26,c:central:mariano-roque-alonso,Mariano Roque Alonso,asking_usd_per_m2_built,casa,751,154,infocasas remax uprop psir
+2026-12-26,c:central:capiata,Capiatá,active_sale,,550,550,infocasas remax uprop psir
+2026-12-26,c:central:capiata,Capiatá,active_rent,,30,30,infocasas remax uprop psir
+2026-12-26,c:central:capiata,Capiatá,asking_price_usd,casa,64526,270,infocasas remax uprop psir
+2026-12-26,c:central:capiata,Capiatá,asking_price_usd,terreno,37103,241,infocasas remax uprop psir
+2026-12-26,c:central:capiata,Capiatá,asking_usd_per_m2_built,casa,611,228,infocasas remax uprop psir
+2026-12-26,c:central:limpio,Limpio,active_sale,,488,488,infocasas remax uprop psir
+2026-12-26,c:central:limpio,Limpio,active_rent,,8,8,infocasas remax uprop psir
+2026-12-26,c:central:limpio,Limpio,asking_price_usd,casa,61300,233,infocasas remax uprop psir
+2026-12-26,c:central:limpio,Limpio,asking_price_usd,departamento,57125,24,infocasas remax uprop psir
+2026-12-26,c:central:limpio,Limpio,asking_price_usd,terreno,34384,200,infocasas remax uprop psir
+2026-12-26,c:central:limpio,Limpio,asking_usd_per_m2_built,casa,674,188,infocasas remax uprop psir
+2026-12-26,c:central:villa-elisa,Villa Elisa,active_sale,,469,469,infocasas remax uprop psir
+2026-12-26,c:central:villa-elisa,Villa Elisa,active_rent,,15,15,infocasas remax uprop psir
+2026-12-26,c:central:villa-elisa,Villa Elisa,asking_price_usd,casa,96789,243,infocasas remax uprop psir
+2026-12-26,c:central:villa-elisa,Villa Elisa,asking_price_usd,terreno,61703,198,infocasas remax uprop psir
+2026-12-26,c:central:villa-elisa,Villa Elisa,asking_usd_per_m2_built,casa,655,193,infocasas remax uprop psir
+2026-12-26,c:central:aregua,Areguá,active_sale,,434,434,infocasas remax uprop psir
+2026-12-26,c:central:aregua,Areguá,active_rent,,2,2,infocasas remax uprop psir
+2026-12-26,c:central:aregua,Areguá,asking_price_usd,casa,104855,161,infocasas remax uprop psir
+2026-12-26,c:central:aregua,Areguá,asking_price_usd,terreno,29359,260,infocasas remax uprop psir
+2026-12-26,c:central:aregua,Areguá,asking_usd_per_m2_built,casa,615,137,infocasas remax uprop psir
+2026-12-26,c:central:itaugua,Itauguá,active_sale,,394,394,infocasas remax uprop psir
+2026-12-26,c:central:itaugua,Itauguá,active_rent,,16,16,infocasas remax uprop psir
+2026-12-26,c:central:itaugua,Itauguá,asking_price_usd,casa,66139,143,infocasas remax uprop psir
+2026-12-26,c:central:itaugua,Itauguá,asking_price_usd,terreno,31457,235,infocasas remax uprop psir
+2026-12-26,c:central:itaugua,Itauguá,asking_usd_per_m2_built,casa,585,136,infocasas remax uprop psir
+2026-12-26,c:central:ypane,Ypané,active_sale,,317,317,infocasas remax uprop psir
+2026-12-26,c:central:ypane,Ypané,active_rent,,8,8,infocasas remax uprop psir
+2026-12-26,c:central:ypane,Ypané,asking_price_usd,casa,75818,93,infocasas remax uprop psir
+2026-12-26,c:central:ypane,Ypané,asking_price_usd,terreno,24197,220,infocasas remax uprop psir
+2026-12-26,c:central:ypane,Ypané,asking_usd_per_m2_built,casa,512,84,infocasas remax uprop psir
+2026-12-26,c:central:ypacarai,Ypacaraí,active_sale,,292,292,infocasas remax uprop psir
+2026-12-26,c:central:ypacarai,Ypacaraí,active_rent,,2,2,infocasas remax uprop psir
+2026-12-26,c:central:ypacarai,Ypacaraí,asking_price_usd,casa,80658,75,infocasas remax uprop psir
+2026-12-26,c:central:ypacarai,Ypacaraí,asking_price_usd,terreno,35906,211,infocasas remax uprop psir
+2026-12-26,c:central:ypacarai,Ypacaraí,asking_usd_per_m2_built,casa,611,69,infocasas remax uprop psir
+2026-12-26,c:central:villeta,Villeta,active_sale,,231,231,infocasas remax uprop psir
+2026-12-26,c:central:villeta,Villeta,active_rent,,12,12,infocasas remax uprop psir
+2026-12-26,c:central:villeta,Villeta,asking_price_usd,casa,104694,88,infocasas remax uprop psir
+2026-12-26,c:central:villeta,Villeta,asking_price_usd,terreno,120000,131,infocasas remax uprop psir
+2026-12-26,c:central:villeta,Villeta,asking_usd_per_m2_built,casa,706,73,infocasas remax uprop psir
+2026-12-26,c:central:ita,Itá,active_sale,,203,203,infocasas remax uprop psir
+2026-12-26,c:central:ita,Itá,active_rent,,3,3,infocasas remax uprop psir
+2026-12-26,c:central:ita,Itá,asking_price_usd,casa,81216,66,infocasas remax uprop psir
+2026-12-26,c:central:ita,Itá,asking_price_usd,terreno,104855,131,infocasas remax uprop psir
+2026-12-26,c:central:ita,Itá,asking_usd_per_m2_built,casa,651,58,infocasas remax uprop psir
+2026-12-26,c:central:san-antonio,San Antonio,active_sale,,188,188,infocasas remax uprop psir
+2026-12-26,c:central:san-antonio,San Antonio,active_rent,,8,8,infocasas remax uprop psir
+2026-12-26,c:central:san-antonio,San Antonio,asking_price_usd,casa,72592,87,infocasas remax uprop psir
+2026-12-26,c:central:san-antonio,San Antonio,asking_price_usd,terreno,48395,95,infocasas remax uprop psir
+2026-12-26,c:central:san-antonio,San Antonio,asking_usd_per_m2_built,casa,566,81,infocasas remax uprop psir
+2026-12-26,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,active_sale,,172,172,infocasas remax uprop psir
+2026-12-26,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,active_rent,,2,2,infocasas remax uprop psir
+2026-12-26,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,casa,44765,60,infocasas remax uprop psir
+2026-12-26,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_price_usd,terreno,22181,106,infocasas remax uprop psir
+2026-12-26,c:central:julian-augusto-saldivar,Julián Augusto Saldívar,asking_usd_per_m2_built,casa,638,52,infocasas remax uprop psir
+2026-12-26,c:central:nueva-asuncion,Nueva Asunción,active_sale,,116,116,infocasas remax uprop psir
+2026-12-26,c:central:nueva-asuncion,Nueva Asunción,active_rent,,0,0,infocasas remax uprop psir
+2026-12-26,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,casa,580000,27,infocasas remax uprop psir
+2026-12-26,c:central:nueva-asuncion,Nueva Asunción,asking_price_usd,terreno,175000,87,infocasas remax uprop psir
+2026-12-26,c:central:nueva-asuncion,Nueva Asunción,asking_usd_per_m2_built,casa,1450,26,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,active_sale,,1587,1587,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,active_rent,,148,148,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,asking_price_usd,casa,122600,312,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,asking_price_usd,departamento,91500,186,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,asking_price_usd,duplex,91950,32,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,asking_price_usd,terreno,32263,890,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,asking_usd_per_m2_built,casa,706,269,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,asking_usd_per_m2_built,departamento,1300,49,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,asking_rent_usd_month,departamento,452,53,infocasas remax uprop psir
+2026-12-26,d:itapua,Itapúa,asking_rent_usd_month,casa,847,26,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,active_sale,,776,776,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,active_rent,,101,101,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,asking_price_usd,casa,137500,158,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,asking_price_usd,departamento,93000,175,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,asking_price_usd,duplex,91950,22,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,asking_price_usd,terreno,48395,336,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,casa,717,139,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,asking_usd_per_m2_built,departamento,1295,44,infocasas remax uprop psir
+2026-12-26,c:itapua:encarnacion,Encarnación,asking_rent_usd_month,departamento,403,49,infocasas remax uprop psir
+2026-12-26,c:itapua:san-juan-del-parana,San Juan del Paraná,active_sale,,161,161,infocasas remax uprop psir
+2026-12-26,c:itapua:san-juan-del-parana,San Juan del Paraná,active_rent,,4,4,infocasas remax uprop psir
+2026-12-26,c:itapua:san-juan-del-parana,San Juan del Paraná,asking_price_usd,casa,120238,22,infocasas remax uprop psir
+2026-12-26,c:itapua:san-juan-del-parana,San Juan del Paraná,asking_price_usd,terreno,13712,124,infocasas remax uprop psir
+2026-12-26,c:itapua:san-juan-del-parana,San Juan del Paraná,asking_usd_per_m2_built,casa,1049,20,infocasas remax uprop psir
+2026-12-26,c:itapua:capitan-miranda,Capitán Miranda,active_sale,,114,114,infocasas remax uprop psir
+2026-12-26,c:itapua:capitan-miranda,Capitán Miranda,active_rent,,18,18,infocasas remax uprop psir
+2026-12-26,c:itapua:capitan-miranda,Capitán Miranda,asking_price_usd,terreno,19922,96,infocasas remax uprop psir
+2026-12-26,d:alto-parana,Alto Paraná,active_sale,,1005,1005,infocasas remax uprop psir
+2026-12-26,d:alto-parana,Alto Paraná,active_rent,,56,56,infocasas remax uprop psir
+2026-12-26,d:alto-parana,Alto Paraná,asking_price_usd,casa,129740,238,infocasas remax uprop psir
+2026-12-26,d:alto-parana,Alto Paraná,asking_price_usd,departamento,90184,126,infocasas remax uprop psir
+2026-12-26,d:alto-parana,Alto Paraná,asking_price_usd,terreno,61300,498,infocasas remax uprop psir
+2026-12-26,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,casa,719,216,infocasas remax uprop psir
+2026-12-26,d:alto-parana,Alto Paraná,asking_usd_per_m2_built,departamento,1747,42,infocasas remax uprop psir
+2026-12-26,c:alto-parana:ciudad-del-este,Ciudad del Este,active_sale,,487,487,infocasas remax uprop psir
+2026-12-26,c:alto-parana:ciudad-del-este,Ciudad del Este,active_rent,,30,30,infocasas remax uprop psir
+2026-12-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,casa,142000,109,infocasas remax uprop psir
+2026-12-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,departamento,89000,118,infocasas remax uprop psir
+2026-12-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_price_usd,terreno,75000,199,infocasas remax uprop psir
+2026-12-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,casa,760,102,infocasas remax uprop psir
+2026-12-26,c:alto-parana:ciudad-del-este,Ciudad del Este,asking_usd_per_m2_built,departamento,1766,41,infocasas remax uprop psir
+2026-12-26,c:alto-parana:hernandarias,Hernandarias,active_sale,,143,143,infocasas remax uprop psir
+2026-12-26,c:alto-parana:hernandarias,Hernandarias,active_rent,,6,6,infocasas remax uprop psir
+2026-12-26,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,casa,107428,48,infocasas remax uprop psir
+2026-12-26,c:alto-parana:hernandarias,Hernandarias,asking_price_usd,terreno,47588,77,infocasas remax uprop psir
+2026-12-26,c:alto-parana:hernandarias,Hernandarias,asking_usd_per_m2_built,casa,643,42,infocasas remax uprop psir
+2026-12-26,c:alto-parana:minga-guazu,Minga Guazú,active_sale,,121,121,infocasas remax uprop psir
+2026-12-26,c:alto-parana:minga-guazu,Minga Guazú,active_rent,,2,2,infocasas remax uprop psir
+2026-12-26,c:alto-parana:minga-guazu,Minga Guazú,asking_price_usd,terreno,32263,96,infocasas remax uprop psir
+2026-12-26,d:cordillera,Cordillera,active_sale,,956,956,infocasas remax uprop psir
+2026-12-26,d:cordillera,Cordillera,active_rent,,55,55,infocasas remax uprop psir
+2026-12-26,d:cordillera,Cordillera,asking_price_usd,casa,190000,202,infocasas remax uprop psir
+2026-12-26,d:cordillera,Cordillera,asking_price_usd,departamento,239501,25,infocasas remax uprop psir
+2026-12-26,d:cordillera,Cordillera,asking_price_usd,terreno,43555,661,infocasas remax uprop psir
+2026-12-26,d:cordillera,Cordillera,asking_usd_per_m2_built,casa,885,171,infocasas remax uprop psir
+2026-12-26,d:cordillera,Cordillera,asking_rent_usd_month,casa,1291,39,infocasas remax uprop psir
+2026-12-26,c:cordillera:san-bernardino,San Bernardino,active_sale,,402,402,infocasas remax uprop psir
+2026-12-26,c:cordillera:san-bernardino,San Bernardino,active_rent,,31,31,infocasas remax uprop psir
+2026-12-26,c:cordillera:san-bernardino,San Bernardino,asking_price_usd,casa,222921,110,infocasas remax uprop psir
+2026-12-26,c:cordillera:san-bernardino,San Bernardino,asking_price_usd,terreno,58747,268,infocasas remax uprop psir
+2026-12-26,c:cordillera:san-bernardino,San Bernardino,asking_usd_per_m2_built,casa,1000,95,infocasas remax uprop psir
+2026-12-26,c:cordillera:san-bernardino,San Bernardino,asking_rent_usd_month,casa,1581,27,infocasas remax uprop psir
+2026-12-26,c:cordillera:caacupe,Caacupé,active_sale,,183,183,infocasas remax uprop psir
+2026-12-26,c:cordillera:caacupe,Caacupé,active_rent,,6,6,infocasas remax uprop psir
+2026-12-26,c:cordillera:caacupe,Caacupé,asking_price_usd,casa,79045,33,infocasas remax uprop psir
+2026-12-26,c:cordillera:caacupe,Caacupé,asking_price_usd,terreno,13712,135,infocasas remax uprop psir
+2026-12-26,c:cordillera:caacupe,Caacupé,asking_usd_per_m2_built,casa,435,28,infocasas remax uprop psir
+2026-12-26,c:cordillera:altos,Altos,active_sale,,138,138,infocasas remax uprop psir
+2026-12-26,c:cordillera:altos,Altos,active_rent,,11,11,infocasas remax uprop psir
+2026-12-26,c:cordillera:altos,Altos,asking_price_usd,casa,276975,24,infocasas remax uprop psir
+2026-12-26,c:cordillera:altos,Altos,asking_price_usd,terreno,39640,101,infocasas remax uprop psir
+2026-12-26,c:cordillera:altos,Altos,asking_usd_per_m2_built,casa,1094,21,infocasas remax uprop psir
+2026-12-26,d:boqueron,Boquerón,active_sale,,153,153,infocasas remax uprop psir
+2026-12-26,d:boqueron,Boquerón,active_rent,,37,37,infocasas remax uprop psir
+2026-12-26,d:boqueron,Boquerón,asking_price_usd,casa,76786,29,infocasas remax uprop psir
+2026-12-26,d:boqueron,Boquerón,asking_price_usd,terreno,12905,111,infocasas remax uprop psir
+2026-12-26,d:boqueron,Boquerón,asking_usd_per_m2_built,casa,540,25,infocasas remax uprop psir
+2026-12-26,d:presidente-hayes,Presidente Hayes,active_sale,,162,162,infocasas remax uprop psir
+2026-12-26,d:presidente-hayes,Presidente Hayes,active_rent,,1,1,infocasas remax uprop psir
+2026-12-26,d:presidente-hayes,Presidente Hayes,asking_price_usd,terreno,70000,135,infocasas remax uprop psir
+2026-12-26,d:paraguari,Paraguarí,active_sale,,107,107,infocasas remax uprop psir
+2026-12-26,d:paraguari,Paraguarí,active_rent,,2,2,infocasas remax uprop psir
+2026-12-26,d:paraguari,Paraguarí,asking_price_usd,terreno,35893,62,infocasas remax uprop psir
+2026-12-26,d:caaguazu,Caaguazú,active_sale,,71,71,infocasas remax uprop psir
+2026-12-26,d:caaguazu,Caaguazú,active_rent,,2,2,infocasas remax uprop psir
+2026-12-26,d:caaguazu,Caaguazú,asking_price_usd,terreno,75329,44,infocasas remax uprop psir
+2026-12-26,d:misiones,Misiones,active_sale,,64,64,infocasas remax uprop psir
+2026-12-26,d:misiones,Misiones,active_rent,,2,2,infocasas remax uprop psir
+2026-12-26,d:misiones,Misiones,asking_price_usd,terreno,35489,37,infocasas remax uprop psir
+2026-12-26,d:guaira,Guairá,active_sale,,41,41,infocasas remax uprop psir
+2026-12-26,d:guaira,Guairá,active_rent,,1,1,infocasas remax uprop psir
+2026-12-26,d:guaira,Guairá,asking_price_usd,terreno,24197,30,infocasas remax uprop psir
+2026-12-26,d:san-pedro,San Pedro,active_sale,,35,35,infocasas remax uprop psir
+2026-12-26,d:san-pedro,San Pedro,active_rent,,0,0,infocasas remax uprop psir
+2026-12-26,d:san-pedro,San Pedro,asking_price_usd,terreno,112921,26,infocasas remax uprop psir
+2026-12-26,d:caazapa,Caazapá,active_sale,,25,25,infocasas remax uprop psir
+2026-12-26,d:caazapa,Caazapá,active_rent,,4,4,infocasas remax uprop psir
+2026-12-26,d:concepcion,Concepción,active_sale,,21,21,infocasas remax uprop psir
+2026-12-26,d:concepcion,Concepción,active_rent,,0,0,infocasas remax uprop psir
+2026-12-26,d:canindeyu,Canindeyú,active_sale,,19,19,infocasas remax uprop psir
+2026-12-26,d:canindeyu,Canindeyú,active_rent,,1,1,infocasas remax uprop psir
+2026-12-26,d:neembucu,Ñeembucú,active_sale,,17,17,infocasas remax uprop psir
+2026-12-26,d:neembucu,Ñeembucú,active_rent,,1,1,infocasas remax uprop psir
+2026-12-26,d:amambay,Amambay,active_sale,,13,13,infocasas remax uprop psir
+2026-12-26,d:amambay,Amambay,active_rent,,0,0,infocasas remax uprop psir
+2026-12-26,d:alto-paraguay,Alto Paraguay,active_sale,,9,9,infocasas remax uprop psir
+2026-12-26,d:alto-paraguay,Alto Paraguay,active_rent,,0,0,infocasas remax uprop psir
