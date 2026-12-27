@@ -6510,6 +6510,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1302403,2026-12-22,rent,otro,"Santa Rita, Alto Paraná",,Alto Paraná,,,,1,1400000,PYG,225.84,1400000,PYG,225.84,6199.03,,0,1,0,1,1,1,,remax,143065021-228
 1304669,2026-12-22,sale,casa,"Santa Rita, Alto Paraná",,Alto Paraná,,140,built,4,90000,USD,90000,558000000,PYG,90014.08,6199.03,643,0.016,0,0,1,1,0,cross-currency,remax,143065021-208
 1305175,2026-12-22,rent,otro,"Santa Rita, Alto Paraná",,Alto Paraná,,,,1,1300000,PYG,209.71,1300000,PYG,209.71,6199.03,,0,1,0,1,1,1,,remax,143065021-227
+1334489,2026-12-22,rent,duplex,"Encarnación, Itapúa",,Itapúa,Encarnación,360,land,2,4800000,PYG,774.31,4500000,PYG,725.92,6199.03,2,-6.249,0,1,1,1,1,,remax,143032066-72
 1294131,2026-12-23,sale,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,85,land,3,115000,PYG,18.55,638600000,PYG,103016.12,6199.03,1209,555242.965,0,0,1,1,0,outside 0.4 to 1.6 of the ask,remax,143050225-2
 1294527,2026-12-23,sale,departamento,Asunción,Recoleta,Asunción,,63,land,,93400,USD,93400,93400,USD,93400,6199.03,1483,0,1,0,1,1,1,,remax,143056006-157
 1298416,2026-12-23,sale,departamento,Asunción,Recoleta,Asunción,,39,land,1,79400,USD,79400,79400,USD,79400,6199.03,2036,0,1,0,1,1,1,,remax,143056006-153
