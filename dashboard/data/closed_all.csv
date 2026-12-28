@@ -1887,6 +1887,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 3245,2025-12-27,rent,departamento,"San Lorenzo, Central",,Central,San Lorenzo,72,built,1,3000000,PYG,453.43,3000000,PYG,453.43,6616.255,6,0,1,0,1,1,1,,remax,143072073-105
 3474,2025-12-27,sale,departamento,Asunción,Recoleta,Asunción,,39,land,1,68700,USD,68700,480900000,PYG,72684.62,6616.255,1864,5.8,0,0,1,1,0,cross-currency,remax,143056054-53
 113,2025-12-28,sale,terreno,"Fernando de la Mora, Central",,Central,Fernando de la Mora,,,,575000000,PYG,86907.17,570000000,PYG,86151.46,6616.255,,-0.87,0,1,1,1,1,,remax,143036040-190
+139,2025-12-29,sale,departamento,Asunción,Ycuá Satí,Asunción,,95,built,3,137500,USD,137500,962500000,PYG,146613.16,6564.895,1543,6.628,0,0,1,1,0,cross-currency,remax,143063102-337
 947,2025-12-29,sale,departamento,Asunción,San Vicente,Asunción,,78,built,2,75000,USD,75000,67500,USD,67500,6564.895,865,-10,0,1,2,1,1,,remax,143063094-242
 960,2025-12-29,rent,casa,"San Bernardino, Cordillera",,Cordillera,San Bernardino,200,built,4,30000000,PYG,4569.76,30000000,PYG,4569.76,6564.895,23,0,1,0,1,1,1,,remax,143061061-124
 1024,2025-12-29,rent,departamento,Asunción,Ytay,Asunción,,60,built,2,3800000,PYG,578.84,3600000,PYG,548.37,6564.895,9,-5.264,0,1,1,1,1,,remax,143098038-36
@@ -1959,6 +1960,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 4240,2026-01-02,rent,oficina,Asunción,Villa Morra,Asunción,,485,built,,6887,USD,6887,5934,USD,5934,6729.17,12,-13.838,0,1,1,1,1,,remax,143094012-32
 312094,2026-01-02,sale,casa,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,154,built,3,720000000,PYG,106996.85,720000000,PYG,106996.85,6729.17,695,0,1,0,1,1,1,,remax,143099012-37
 312477,2026-01-02,rent,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,42,land,1,730,USD,730,4781000,PYG,710.49,6729.17,17,-2.673,0,0,1,1,0,cross-currency,remax,143056047-89
+312534,2026-01-02,rent,departamento,Asunción,Recoleta,Asunción,,75,land,2,6000000,PYG,891.64,6000000,PYG,891.64,6729.17,12,0,1,0,1,1,1,,remax,143056047-76
 758180,2026-01-02,sale,terreno,"Villa Elisa, Central",,Central,Villa Elisa,,,,290000000,PYG,43095.95,280000000,PYG,41609.89,6729.17,,-3.448,0,1,1,1,1,,remax,143063321-33
 174,2026-01-03,rent,departamento,Asunción,Barrio Jara,Asunción,,65,built,1,2200000,PYG,326.93,2200000,PYG,326.93,6729.17,5,0,1,0,1,1,1,,remax,143019024-156
 552,2026-01-03,rent,casa,Asunción,Barrio Jara,Asunción,,100,built,3,4000000,PYG,594.43,4000000,PYG,594.43,6729.17,6,0,1,0,1,1,1,,remax,143072101-8
@@ -2645,6 +2647,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 310809,2026-02-25,rent,departamento,Asunción,Vista Alegre,Asunción,,120,land,2,4200000,PYG,650.52,4200000,PYG,650.52,6456.335,5,0,1,0,1,1,1,,remax,143063192-137
 757545,2026-02-25,rent,departamento,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,360,land,3,7000000,PYG,1084.21,7000000,PYG,1084.21,6456.335,3,0,1,0,1,1,1,,remax,143063292-246
 759004,2026-02-25,rent,casa,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,356,built,4,6000000,PYG,929.32,6000000,PYG,929.32,6456.335,3,0,1,0,1,1,1,,remax,143063296-19
+1345240,2026-02-25,sale,terreno,"Altos, Cordillera",,Cordillera,Altos,629,land,,123000,USD,123000,210000,USD,210000,6456.335,334,70.732,0,0,1,1,0,outside 0.4 to 1.6 of the ask,remax,143063102-356
 151,2026-02-26,sale,casa,"San Lorenzo, Central",,Central,San Lorenzo,320,built,3,275000000,PYG,42622.24,255000000,PYG,39522.44,6452.03,124,-7.273,0,1,1,1,1,,remax,143061046-87
 682,2026-02-26,sale,casa,"San Bernardino, Cordillera",,Cordillera,San Bernardino,160,built,3,185000,USD,185000,1162260000,PYG,180138.65,6452.03,1126,-2.628,0,0,1,1,0,cross-currency,remax,143038002-309
 1296,2026-02-26,sale,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,54,built,1,95200,USD,95200,614611200,PYG,95258.58,6452.03,1764,0.062,0,0,1,1,0,cross-currency,remax,143028080-87
@@ -2778,7 +2781,6 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 4470,2026-03-05,rent,oficina,Asunción,Las Lomas (Carmelitas),Asunción,,20,built,,960,USD,960,6163200,PYG,942.05,6542.345,47,-1.87,0,0,1,1,0,cross-currency,remax,143046007-168
 312784,2026-03-05,rent,departamento,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,53,land,1,2900000,PYG,443.27,2900000,PYG,443.27,6542.345,8,0,1,0,1,1,1,,remax,143063199-55
 760806,2026-03-05,sale,casa,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,180,built,3,350000000,PYG,53497.64,330000000,PYG,50440.63,6542.345,280,-5.714,0,1,1,1,1,,remax,143063278-1
-1219990,2026-03-05,sale,departamento,Asunción,Ycuá Satí,Asunción,,95,built,3,175000,USD,175000,133500,USD,133500,6542.345,1405,-23.714,0,1,1,1,1,,remax,143063102-340
 1307706,2026-03-05,sale,casa,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,180,built,3,350000000,PYG,53497.64,330000000,PYG,50440.63,6542.345,280,-5.714,0,1,1,1,1,,remax,143025296-12
 411,2026-03-06,rent,departamento,"Fernando de la Mora, Central",,Central,Fernando de la Mora,80,land,1,1800000,PYG,279.72,1800000,PYG,279.72,6434.92,3,0,1,0,1,1,1,,remax,143080071-48
 472,2026-03-06,rent,casa,"Areguá, Central",,Central,Areguá,100,built,1,2500000,PYG,388.51,2500000,PYG,388.51,6434.92,4,0,1,0,1,1,1,,remax,143080203-41
@@ -3243,6 +3245,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 759729,2026-04-08,sale,departamento,Asunción,Villa Morra,Asunción,,40,land,,49621,USD,49621,321047870,PYG,49695.47,6460.305,1242,0.15,0,0,1,1,0,cross-currency,remax,143063289-63
 825640,2026-04-08,sale,terreno,"Limpio, Central",,Central,Limpio,360,built,,150000000,PYG,23218.72,135000000,PYG,20896.85,6460.305,58,-10,0,1,1,1,1,,remax,143092058-37
 826587,2026-04-08,sale,terreno,"Capiatá, Central",,Central,Capiatá,378,land,,135000000,PYG,20896.85,135000000,PYG,20896.85,6460.305,55,0,1,0,1,1,1,,remax,143092058-90
+1340229,2026-04-08,sale,duplex,"Villa Elisa, Central",,Central,Villa Elisa,148,built,3,550000000,PYG,85135.3,500000000,PYG,77395.73,6460.305,523,-9.091,0,1,1,1,1,,remax,143098047-35
 68,2026-04-09,rent,duplex,"Encarnación, Itapúa",,Itapúa,Encarnación,109,built,3,1200,USD,1200,7000000,PYG,1082.42,6467.01,10,-9.798,0,0,1,1,0,cross-currency,remax,143085018-138
 180,2026-04-09,rent,departamento,"Ñemby, Central",,Central,Ñemby,54,land,1,1500000,PYG,231.95,1500000,PYG,231.95,6467.01,4,0,1,0,1,1,1,,remax,143092081-13
 296,2026-04-09,sale,terreno,Asunción,Tembetary,Asunción,,157,land,,52000,USD,52000,338000000,PYG,52265.27,6467.01,333,0.51,0,0,1,1,0,cross-currency,remax,143026204-23
@@ -3305,6 +3308,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 758886,2026-04-13,sale,departamento,"Fernando de la Mora, Central",,Central,Fernando de la Mora,37,land,1,56000,USD,56000,360080000,PYG,56276.09,6398.455,1521,0.493,0,0,1,1,0,cross-currency,remax,143063310-406
 761711,2026-04-13,sale,departamento,"Fernando de la Mora, Central",,Central,Fernando de la Mora,30,land,1,37000,USD,37000,237910000,PYG,37182.41,6398.455,1239,0.493,0,0,2,1,0,cross-currency,remax,143063310-405
 761778,2026-04-13,sale,departamento,"Fernando de la Mora, Central",,Central,Fernando de la Mora,30,land,1,37000,USD,37000,237910000,PYG,37182.41,6398.455,1239,0.493,0,0,2,0,0,cross-currency,remax,143063310-404
+1345434,2026-04-13,sale,departamento,Asunción,Mariscal López,Asunción,,133,land,3,75000,USD,75000,448189000,PYG,70046.44,6398.455,527,-6.605,0,0,1,1,0,cross-currency,remax,143098047-31
 22,2026-04-14,rent,duplex,"Presidente Franco, Alto Paraná",,Alto Paraná,,431,land,2,3500000,PYG,547.6,3500000,PYG,547.6,6391.555,1,0,1,0,1,1,1,,remax,143050135-41
 364,2026-04-14,rent,oficina,Asunción,Las Lomas (Carmelitas),Asunción,,,,,1350,USD,1350,1350,USD,1350,6391.555,,0,1,0,1,1,1,,remax,143098128-314
 379,2026-04-14,rent,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,1000,land,1,2000000,PYG,312.91,2000000,PYG,312.91,6391.555,0,0,1,0,1,1,1,,remax,143107019-25
@@ -3340,6 +3344,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 4452,2026-04-15,rent,departamento,"San Lorenzo, Central",,Central,San Lorenzo,50,land,1,2200000,PYG,344.77,2000000,PYG,313.42,6381.155,6,-9.093,0,1,1,1,1,,remax,143098061-59
 311033,2026-04-15,sale,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,31,land,1,80000,USD,80000,508000000,PYG,79609.41,6381.155,2568,-0.488,0,0,1,1,0,cross-currency,remax,143056050-66
 759849,2026-04-15,rent,local,Asunción,San Pablo,Asunción,,60,built,,2200000,PYG,344.77,2200000,PYG,344.77,6381.155,6,0,1,0,1,1,1,,remax,143063314-91
+1344448,2026-04-15,sale,terreno,"Luque, Central",,Central,Luque,,,,165000,USD,165000,957682500,PYG,150079.81,6381.155,,-9.043,0,0,1,1,0,cross-currency,remax,143098047-42
 486,2026-04-16,rent,terreno,"Encarnación, Itapúa",,Itapúa,Encarnación,600,land,,2300000,PYG,361.03,2000000,PYG,313.94,6370.58,1,-13.043,0,1,1,1,1,,remax,143085019-542
 957,2026-04-16,sale,departamento,Asunción,Recoleta,Asunción,,2500,land,,59200,USD,59200,367040000,PYG,57614.85,6370.58,23,-2.678,0,0,1,1,0,cross-currency,remax,143056033-229
 1238,2026-04-16,sale,duplex,"Fernando de la Mora, Central",,Central,Fernando de la Mora,130,built,3,170000,USD,170000,1122000000,PYG,176122.11,6370.58,1355,3.601,0,0,1,1,0,cross-currency,remax,143098020-87
@@ -3971,6 +3976,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 734162,2026-06-01,sale,casa,"Lambaré, Central",,Central,Lambaré,600,built,5,350000,USD,350000,1823400000,PYG,300468.9,6068.515,501,-14.152,0,0,1,1,0,cross-currency,remax,143038003-194
 784038,2026-06-01,rent,duplex,"Lambaré, Central",,Central,Lambaré,184,built,4,6500000,PYG,1071.1,6500000,PYG,1071.1,6068.515,6,0,1,0,1,1,1,,remax,143056031-814
 1028182,2026-06-01,rent,duplex,"Fernando de la Mora, Central",,Central,Fernando de la Mora,196,built,4,5500000,PYG,906.32,5500000,PYG,906.32,6068.515,5,0,1,0,1,1,1,,remax,143037155-11
+1346184,2026-06-01,rent,departamento,"Luque, Central",,Central,Luque,52,land,2,3500000,PYG,576.75,3500000,PYG,576.75,6068.515,11,0,1,0,1,1,1,,remax,143098047-58
 677,2026-06-02,rent,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,73,land,2,5600000,PYG,915.31,5600000,PYG,915.31,6118.17,13,0,1,0,1,1,1,,remax,143056032-284
 874,2026-06-02,rent,departamento,"San Lorenzo, Central",,Central,San Lorenzo,72,built,1,2500000,PYG,408.62,2300000,PYG,375.93,6118.17,5,-8,0,1,1,1,1,,remax,143061056-147
 1585,2026-06-02,sale,terreno,"Villa Elisa, Central",,Central,Villa Elisa,,,,420000000,PYG,68647.98,200000000,PYG,32689.51,6118.17,,-52.381,0,1,1,1,1,,remax,143028006-136
@@ -4375,6 +4381,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 4523,2026-07-01,rent,casa,Asunción,Manorá,Asunción,,330,built,2,10500000,PYG,1727.96,9500000,PYG,1563.4,6076.515,5,-9.523,0,1,1,1,1,,remax,143063101-177
 32354,2026-07-01,rent,local,"Lambaré, Central",,Central,Lambaré,60,built,,3000000,PYG,493.7,3000000,PYG,493.7,6076.515,8,0,1,0,1,1,1,,remax,143098130-252
 444032,2026-07-01,rent,local,"San Lorenzo, Central",,Central,San Lorenzo,96,built,,2000000,PYG,329.14,2000000,PYG,329.14,6076.515,3,0,1,0,1,1,1,,remax,143092078-8
+1339469,2026-07-01,sale,departamento,Asunción,Los Laureles,Asunción,,73,land,2,84000,USD,84000,486666400,PYG,80089.72,6076.515,1097,-4.655,0,0,1,1,0,cross-currency,remax,143098047-54
 120,2026-07-02,rent,oficina,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,45,built,,3000000,PYG,493.38,3000000,PYG,493.38,6080.445,11,0,1,0,1,1,1,,remax,143050033-226
 633,2026-07-02,rent,casa,Asunción,Ciudad Nueva,Asunción,,420,built,5,7000000,PYG,1151.23,7000000,PYG,1151.23,6080.445,3,0,1,0,1,1,1,,remax,143048015-43
 866,2026-07-02,rent,casa,"Encarnación, Itapúa",,Itapúa,Encarnación,1,built,2,3500000,PYG,575.62,3500000,PYG,575.62,6080.445,576,0,1,0,1,1,1,,remax,143011007-2225
@@ -4408,6 +4415,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 756859,2026-07-03,sale,departamento,"Fernando de la Mora, Central",,Central,Fernando de la Mora,30,land,1,37300,USD,37300,227530000,PYG,37507.83,6066.2,1250,0.557,0,0,1,1,0,cross-currency,remax,143063310-439
 1352,2026-07-04,rent,departamento,Asunción,Mburucuyá,Asunción,,32,land,1,4000000,PYG,659.39,4000000,PYG,659.39,6066.2,21,0,1,0,1,1,1,,remax,143063187-83
 2777,2026-07-04,rent,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,94,land,2,7000000,PYG,1153.93,7000000,PYG,1153.93,6066.2,12,0,1,0,1,1,1,,remax,143108006-23
+1342696,2026-07-05,sale,departamento,Asunción,Manorá,Asunción,,45,land,1,77000,USD,77000,437047920,PYG,72046.41,6066.2,1601,-6.433,0,0,1,1,0,cross-currency,remax,143098047-41
 24,2026-07-06,sale,otro,Asunción,Pinoza,Asunción,,403,built,,650000000,PYG,106763.2,630000000,PYG,103478.18,6088.24,257,-3.077,0,1,2,1,1,,remax,143098090-4
 210,2026-07-06,sale,casa,Asunción,Pinoza,Asunción,,403,built,,650000000,PYG,106763.2,630000000,PYG,103478.18,6088.24,257,-3.077,0,1,2,0,0,second record of one deal,remax,143098090-7
 832,2026-07-06,sale,departamento,Asunción,Dr. Francia,Asunción,,32,land,1,44000,USD,44000,274500000,PYG,45086.92,6088.24,1409,2.47,0,0,1,1,0,cross-currency,remax,143098009-737
@@ -4734,6 +4742,8 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 4302,2026-07-29,rent,casa,"Santa Rita, Alto Paraná",,Alto Paraná,,,,,2500000,PYG,418.29,2500000,PYG,418.29,5976.765,,0,1,0,1,1,1,,remax,143065021-189
 4310,2026-07-29,sale,casa,"San Lorenzo, Central",,Central,San Lorenzo,280,built,3,500000000,PYG,83657.3,500000000,PYG,83657.3,5976.765,299,0,1,0,1,1,1,,remax,143080161-16
 4498,2026-07-29,sale,departamento,Asunción,Mariscal Estigarribia,Asunción,,59,land,1,105000,USD,105000,105000,USD,105000,5976.765,1795,0,1,0,1,1,1,,remax,143098133-542
+1339243,2026-07-29,sale,departamento,Asunción,San Roque,Asunción,,77,land,2,75000,USD,75000,460000000,PYG,76964.71,5976.765,1000,2.62,0,0,1,1,0,cross-currency,remax,143098047-48
+1340424,2026-07-29,sale,departamento,Asunción,San Roque,Asunción,,67,land,1,50300,USD,50300,300000000,PYG,50194.38,5976.765,749,-0.21,0,0,1,1,0,cross-currency,remax,143098047-53
 373,2026-07-30,rent,deposito,Asunción,Terminal,Asunción,,,,,3500000,PYG,587.01,3500000,PYG,587.01,5962.465,,0,1,0,1,1,1,,remax,143025116-70
 490,2026-07-30,sale,departamento,Asunción,Recoleta,Asunción,,2300,land,2,122400,USD,122400,734400000,PYG,123170.53,5962.465,54,0.63,0,0,1,1,0,cross-currency,remax,143056033-235
 512,2026-07-30,rent,casa,"Luque, Central",,Central,Luque,72,built,2,3000000,PYG,503.15,2600000,PYG,436.06,5962.465,6,-13.334,0,1,1,1,1,,remax,143092070-76
@@ -5209,6 +5219,8 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 97777,2026-09-02,rent,duplex,"Encarnación, Itapúa",,Itapúa,Encarnación,90,land,2,3000000,PYG,503.91,2800000,PYG,470.32,5953.435,5,-6.666,0,1,1,1,1,,remax,143032066-62
 120146,2026-09-02,sale,terreno,"Luque, Central",,Central,Luque,,,,165000,USD,165000,160000,USD,160000,5953.435,,-3.03,0,1,1,1,1,,remax,143063204-36
 762013,2026-09-02,rent,deposito,Asunción,San Pablo,Asunción,,220,built,,4000000,PYG,671.88,4000000,PYG,671.88,5953.435,3,0,1,0,1,1,1,,remax,143063314-94
+1339600,2026-09-02,sale,departamento,Asunción,San Roque,Asunción,,77,land,2,73000,USD,73000,440000000,PYG,73906.91,5953.435,960,1.242,0,0,1,1,0,cross-currency,remax,143098047-47
+1340224,2026-09-02,sale,departamento,Asunción,Mariscal López,Asunción,,72,land,2,112500,USD,112500,640360908,PYG,107561.59,5953.435,1494,-4.39,0,0,1,1,0,cross-currency,remax,143098047-66
 97449,2026-09-03,rent,departamento,Asunción,Mburucuyá,Asunción,,83,built,3,6250000,PYG,1044.63,6250000,PYG,1044.63,5982.995,13,0,1,0,1,1,1,,remax,143063059-121
 97608,2026-09-03,sale,terreno,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,100,built,,600000000,PYG,100284.22,600000000,PYG,100284.22,5982.995,1003,0,1,0,1,1,1,,remax,143099002-45
 107625,2026-09-03,sale,terreno,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,,,,300000000,PYG,50142.11,290000000,PYG,48470.71,5982.995,,-3.333,0,1,1,1,1,,remax,143050217-1
@@ -5558,6 +5570,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 607889,2026-09-29,sale,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,32,built,1,53546,USD,53546,304566866,PYG,52060.13,5850.29,1653,-2.775,0,0,1,1,0,cross-currency,remax,143099027-64
 669266,2026-09-29,sale,departamento,Asunción,Sajonia,Asunción,,47,land,1,64000,USD,64000,366720000,PYG,62684.07,5850.29,1334,-2.056,0,0,1,1,0,cross-currency,remax,143098115-121
 677710,2026-09-29,rent,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,30,land,1,750,USD,750,4500000,PYG,769.19,5850.29,26,2.559,0,0,1,1,0,cross-currency,remax,143056032-523
+1339362,2026-09-29,rent,departamento,"Luque, Central",,Central,Luque,52,built,1,1250000,PYG,213.66,1250000,PYG,213.66,5850.29,4,0,1,0,1,1,1,,remax,143038063-4
 531049,2026-09-30,rent,casa,"Cambyretá, Itapúa",,Itapúa,,200,built,4,3000000,PYG,515.29,3000000,PYG,515.29,5822.015,3,0,1,0,1,1,1,,remax,143011087-36
 531085,2026-09-30,sale,terreno,"Lambaré, Central",,Central,Lambaré,482,land,,195000,USD,195000,1139470800,PYG,195717.6,5822.015,406,0.368,0,0,1,1,0,cross-currency,remax,143098023-39
 531844,2026-09-30,sale,terreno,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,,,,220000000,PYG,37787.6,185000000,PYG,31775.94,5822.015,,-15.909,0,1,1,1,1,,remax,143050066-70
@@ -5704,6 +5717,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 713062,2026-10-07,sale,duplex,"Fernando de la Mora, Central",,Central,Fernando de la Mora,95,built,3,699000000,PYG,121457.6,675000000,PYG,117287.38,5755.095,1235,-3.433,0,1,1,1,1,,remax,143063130-102
 733139,2026-10-07,rent,casa,"San Lorenzo, Central",,Central,San Lorenzo,80,built,2,2700000,PYG,469.15,2500000,PYG,434.4,5755.095,5,-7.407,0,1,1,1,1,,remax,143098114-7
 993511,2026-10-07,rent,deposito,"Fernando de la Mora, Central",,Central,Fernando de la Mora,,,,8000000,PYG,1390.07,5000000,PYG,868.8,5755.095,,-37.5,0,1,1,1,1,,remax,143063136-389
+1342892,2026-10-07,rent,departamento,Asunción,San Roque,Asunción,,44,land,1,3000000,PYG,521.28,3000000,PYG,521.28,5755.095,12,0,1,0,1,1,1,,remax,143098047-69
 623060,2026-10-08,rent,departamento,"Encarnación, Itapúa",,Itapúa,Encarnación,250,built,2,2800000,PYG,492.26,2800000,PYG,492.26,5688.055,2,0,1,0,1,1,1,,remax,143085019-601
 623241,2026-10-08,sale,duplex,"Luque, Central",,Central,Luque,151,built,3,165000,USD,165000,949080000,PYG,166854.93,5688.055,1107,1.124,0,0,1,1,0,cross-currency,remax,143063147-198
 627753,2026-10-08,sale,terreno,"San Juan del Paraná, Itapúa",,Itapúa,San Juan del Paraná,389,land,,75000000,PYG,13185.53,67500000,PYG,11866.97,5688.055,31,-10,0,1,1,1,1,,remax,143085019-589
@@ -5731,6 +5745,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 668144,2026-10-09,rent,local,"Fernando de la Mora, Central",,Central,Fernando de la Mora,,,,2950000,PYG,518.62,2950000,PYG,518.62,5688.225,,0,1,0,1,1,1,,remax,143072126-63
 670260,2026-10-09,rent,otro,"Santa Rita, Alto Paraná",,Alto Paraná,,,,,1600000,PYG,281.28,1300000,PYG,228.54,5688.225,,-18.75,0,1,1,1,1,,remax,143065021-196
 670712,2026-10-09,sale,departamento,Asunción,Recoleta,Asunción,,48,land,1,114400,USD,114400,686400000,PYG,120670.33,5688.225,2514,5.481,0,0,1,1,0,cross-currency,remax,143063147-104
+671633,2026-10-09,rent,departamento,Asunción,Recoleta,Asunción,,50,land,2,800,USD,800,4400000,PYG,773.53,5688.225,15,-3.309,0,0,1,1,0,cross-currency,remax,143063084-120
 671714,2026-10-09,sale,casa,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,110,built,2,598000000,PYG,105129.46,500000000,PYG,87900.88,5688.225,799,-16.388,0,1,1,1,1,,remax,143054072-63
 673411,2026-10-09,rent,departamento,"Luque, Central",,Central,Luque,65,built,2,3200000,PYG,562.57,3000000,PYG,527.41,5688.225,8,-6.25,0,1,1,1,1,,remax,114006036-23
 678932,2026-10-09,sale,otro,"San Lorenzo, Central",,Central,San Lorenzo,60,built,,530000000,PYG,93174.94,510000000,PYG,89658.9,5688.225,1494,-3.774,0,1,1,1,1,,remax,143009135-30
@@ -5899,6 +5914,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 868407,2026-10-23,sale,casa,Asunción,San Roque,Asunción,,200,built,3,599000000,PYG,103917.64,600000000,PYG,104091.13,5764.18,520,0.167,0,0,1,1,1,,remax,143063130-81
 870600,2026-10-23,sale,casa,"Lambaré, Central",,Central,Lambaré,171,built,3,690000000,PYG,119704.8,670000000,PYG,116235.09,5764.18,680,-2.899,0,1,1,1,1,,remax,143063271-47
 1024430,2026-10-23,sale,casa,Asunción,Bella Vista,Asunción,,306,built,3,1600000000,PYG,277576.34,1300000000,PYG,225530.78,5764.18,737,-18.75,0,1,1,1,1,,remax,143063199-69
+1344765,2026-10-23,sale,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,31,land,1,98000,USD,98000,607600000,PYG,105409.62,5764.18,3400,7.561,0,0,1,1,0,cross-currency,remax,143056032-535
 809717,2026-10-24,sale,casa,Asunción,Mburucuyá,Asunción,,290,built,3,390000,USD,390000,2101791600,PYG,364629.77,5764.18,1257,-6.505,0,0,1,1,0,cross-currency,remax,143098070-28
 849796,2026-10-24,sale,casa,Asunción,Santísima Trinidad,Asunción,,430,built,4,230000,USD,230000,230000,USD,230000,5764.18,535,0,1,0,1,1,1,,remax,143063293-62
 791179,2026-10-26,rent,casa,"Fernando de la Mora, Central",,Central,Fernando de la Mora,180,built,3,4800000,PYG,825.01,4800000,PYG,825.01,5818.135,5,0,1,0,1,1,1,,remax,143072093-33
@@ -5943,6 +5959,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 841536,2026-10-28,sale,terreno,Asunción,Sajonia,Asunción,,280,built,,260000000,PYG,44325.56,240000000,PYG,40915.9,5865.69,146,-7.692,0,1,1,1,1,,remax,114001124-198
 842744,2026-10-28,rent,departamento,Asunción,Recoleta,Asunción,,360,land,1,3800000,PYG,647.84,3800000,PYG,647.84,5865.69,2,0,1,0,1,1,1,,remax,143063292-283
 862211,2026-10-28,rent,casa,"Limpio, Central",,Central,Limpio,360,built,2,3000000,PYG,511.45,3000000,PYG,511.45,5865.69,1,0,1,0,1,1,1,,remax,143001133-34
+1345898,2026-10-28,sale,terreno,"Fernando de la Mora, Central",,Central,Fernando de la Mora,414,land,,150000,USD,150000,135000,USD,135000,5865.69,326,-10,0,1,1,1,1,,remax,143036107-25
 815564,2026-10-29,rent,departamento,Asunción,Recoleta,Asunción,,1,land,1,4500000,PYG,750.34,4500000,PYG,750.34,5997.25,750,0,1,0,1,1,1,,remax,143028085-6
 815607,2026-10-29,sale,departamento,Asunción,San Cristóbal,Asunción,,101,land,2,153900,PYG,25.66,146205,PYG,24.38,5997.25,0,-4.988,0,1,1,1,1,,remax,143056006-145
 816935,2026-10-29,sale,departamento,Asunción,Recoleta,Asunción,,40,land,1,79800,USD,79800,79800,USD,79800,5997.25,1995,0,1,0,1,1,1,,remax,143056069-6
@@ -5988,6 +6005,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 954281,2026-11-01,rent,casa,"Loma Plata, Boquerón",,Boquerón,,46,built,2,3300000,PYG,557.46,3300000,PYG,557.46,5919.69,12,0,1,0,1,1,1,,remax,143078030-5
 1069648,2026-11-01,rent,departamento,"Luque, Central",,Central,Luque,914,built,1,2500000,PYG,422.32,2800000,PYG,473,5919.69,1,12,0,0,1,1,1,,remax,143080232-26
 1213795,2026-11-01,rent,departamento,Asunción,Mariscal López,Asunción,,75,land,2,1100,USD,1100,11000,USD,11000,5919.69,147,900,0,0,1,1,0,outside 0.4 to 1.6 of the ask,remax,143063293-299
+1346016,2026-11-01,rent,departamento,Asunción,Sajonia,Asunción,,47,land,1,3000000,PYG,506.78,3000000,PYG,506.78,5919.69,11,0,1,0,1,1,1,,remax,143098123-96
 547260,2026-11-02,rent,duplex,"Ñemby, Central",,Central,Ñemby,140,built,3,4500000,PYG,753.38,4000000,PYG,669.67,5973.075,5,-11.111,0,1,1,1,1,,remax,143092070-82
 842274,2026-11-02,rent,otro,"Santa Rita, Alto Paraná",,Alto Paraná,,540,built,,7200000,PYG,1205.41,7200000,PYG,1205.41,5973.075,2,0,1,0,1,1,1,,remax,143065026-278
 843652,2026-11-02,rent,casa,"Encarnación, Itapúa",,Itapúa,Encarnación,150,built,3,3500000,PYG,585.96,3500000,PYG,585.96,5973.075,4,0,1,0,1,1,1,,remax,143032072-117
@@ -6050,6 +6068,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 957899,2026-11-05,sale,terreno,Asunción,Villa Aurelia,Asunción,,,,,980000000,PYG,153095.58,980000000,PYG,153095.58,6401.23,,0,1,0,2,0,0,second record of one deal,remax,143068092-56
 998397,2026-11-05,sale,deposito,Asunción,San Pablo,Asunción,,460,built,,790000000,PYG,123413.78,670000000,PYG,104667.38,6401.23,228,-15.19,0,1,1,1,1,,remax,143061096-2
 1275016,2026-11-05,sale,departamento,Asunción,Villa Morra,Asunción,,98,land,2,202000,USD,202000,1212000000,PYG,189338.61,6401.23,1932,-6.268,0,0,1,1,0,cross-currency,remax,143056031-829
+1343166,2026-11-05,rent,departamento,Asunción,San Roque,Asunción,,108,land,1,4500000,PYG,702.99,4600000,PYG,718.61,6401.23,7,2.222,0,0,1,1,1,,remax,143098047-70
 876456,2026-11-06,sale,terreno,"Luque, Central",,Central,Luque,,,,360000000,PYG,55600.86,360000000,PYG,55600.86,6474.72,,0,1,0,1,1,1,,remax,143048005-334
 877660,2026-11-06,rent,deposito,"Lambaré, Central",,Central,Lambaré,274,built,,24000000,PYG,3706.72,20000000,PYG,3088.94,6474.72,11,-16.666,0,1,1,1,1,,remax,143028064-40
 879531,2026-11-06,rent,otro,"Santa Rita, Alto Paraná",,Alto Paraná,,,,1,1300000,PYG,200.78,1300000,PYG,200.78,6474.72,,0,1,0,1,1,1,,remax,143065021-198
@@ -6329,7 +6348,6 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1213194,2026-11-30,sale,casa,"Luque, Central",,Central,Luque,77,built,2,399000000,PYG,62697.45,398000000,PYG,62540.32,6363.895,812,-0.251,0,1,1,1,1,,remax,143037122-99
 1293758,2026-11-30,sale,terreno,"Luque, Central",,Central,Luque,451,land,,198000000,PYG,31113.02,160000000,PYG,25141.84,6363.895,56,-19.192,0,1,1,1,1,,remax,143061107-1
 1094025,2026-12-01,sale,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,32,land,,372780000,PYG,59019.2,372780000,PYG,59019.2,6316.25,1844,0,1,0,1,1,1,,remax,143050113-36
-1095482,2026-12-01,rent,departamento,"Lambaré, Central",,Central,Lambaré,43,built,1,3500000,PYG,554.13,3000000,PYG,474.97,6316.25,11,-14.285,0,1,1,1,1,,remax,143026188-124
 1095885,2026-12-01,sale,casa,"Villa Elisa, Central",,Central,Villa Elisa,197,built,2,850000000,PYG,134573.52,850000000,PYG,134573.52,6316.25,683,0,1,0,1,1,1,,remax,143096064-2
 1096154,2026-12-01,rent,departamento,Asunción,Bella Vista,Asunción,,284,land,4,3500,USD,3500,22305500,PYG,3531.45,6316.25,12,0.899,0,0,1,1,0,cross-currency,remax,143063200-11
 1096473,2026-12-01,sale,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,32,land,,362109600,PYG,57329.84,362109600,PYG,57329.84,6316.25,1792,0,1,0,1,1,1,,remax,143050113-35
@@ -6386,6 +6404,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1223553,2026-12-07,rent,departamento,"Luque, Central",,Central,Luque,914,built,1,2500000,PYG,396.78,2600000,PYG,412.65,6300.705,0,4,0,0,1,1,1,,remax,143080232-29
 1229656,2026-12-07,rent,departamento,"Villa Elisa, Central",,Central,Villa Elisa,47,land,2,2200000,PYG,349.17,2200000,PYG,349.17,6300.705,7,0,1,0,1,1,1,,remax,143098091-6
 1305837,2026-12-07,rent,local,"San Lorenzo, Central",,Central,San Lorenzo,58,built,,2500000,PYG,396.78,2500000,PYG,396.78,6300.705,7,0,1,0,1,1,1,,remax,143009127-106
+1341492,2026-12-07,rent,departamento,Asunción,Herrera,Asunción,,56,land,1,3900000,PYG,618.98,3720000,PYG,590.41,6300.705,11,-4.616,0,1,1,1,1,,remax,143056032-530
 1176620,2026-12-09,sale,casa,"Santa Elena, Cordillera",,Cordillera,,580,built,4,850000000,PYG,136071.3,800000000,PYG,128067.11,6246.725,221,-5.882,0,1,1,1,1,,remax,143100057-16
 1179127,2026-12-09,sale,terreno,"Luque, Central",,Central,Luque,80,built,,385000000,PYG,61632.3,370000000,PYG,59231.04,6246.725,740,-3.896,0,1,1,1,1,,remax,143063059-139
 1186803,2026-12-09,sale,terreno,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,,,,300000000,PYG,48025.17,300000000,PYG,48025.17,6246.725,,0,1,0,1,1,1,,remax,143050002-249
@@ -6396,6 +6415,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1187390,2026-12-10,rent,casa,"Capiatá, Central",,Central,Capiatá,60,built,1,800000,PYG,127.83,800000,PYG,127.83,6258.095,2,0,1,0,1,1,1,,remax,114006098-38
 1219975,2026-12-10,rent,local,Asunción,La Encarnación,Asunción,,48,built,,2500000,PYG,399.48,2500000,PYG,399.48,6258.095,8,0,1,0,1,1,1,,remax,143061002-223
 1233728,2026-12-10,rent,departamento,Asunción,Las Mercedes,Asunción,,29,land,,2700000,PYG,431.44,2700000,PYG,431.44,6258.095,15,0,1,0,1,1,1,,remax,143098128-365
+1345929,2026-12-10,rent,departamento,"Encarnación, Itapúa",,Itapúa,Encarnación,35,built,1,1600000,PYG,255.67,1600000,PYG,255.67,6258.095,7,0,1,0,1,1,1,,remax,143085019-622
 928870,2026-12-11,rent,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,56,built,1,950,USD,950,5842500,PYG,927.41,6299.805,17,-2.378,0,0,1,1,0,cross-currency,remax,143026176-97
 1179172,2026-12-11,sale,departamento,Asunción,Las Mercedes,Asunción,,42,land,1,80000,USD,80000,488000000,PYG,77462.72,6299.805,1844,-3.172,0,0,1,1,0,cross-currency,remax,143098126-529
 1183981,2026-12-11,sale,casa,"Santa Rita, Alto Paraná",,Alto Paraná,,230,built,5,150000,USD,150000,150000,USD,150000,6299.805,652,0,1,0,1,1,1,,remax,143065021-167
@@ -6417,6 +6437,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1252373,2026-12-14,rent,departamento,Asunción,Pettirossi,Asunción,,65,land,2,3400000,PYG,535.06,3200000,PYG,503.58,6354.445,8,-5.883,0,1,1,1,1,,remax,143028037-133
 1277774,2026-12-14,sale,terreno,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,1757,built,,600000,USD,600000,3818598000,PYG,600933.36,6354.445,342,0.156,0,0,1,1,0,cross-currency,remax,143050132-45
 1278998,2026-12-14,sale,deposito,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,,,,500000,USD,500000,3182000000,PYG,500751.84,6354.445,,0.15,0,0,1,1,0,cross-currency,remax,143050175-28
+1345713,2026-12-14,rent,departamento,"Filadelfia, Boquerón",,Boquerón,,80,built,2,2500000,PYG,393.43,2500000,PYG,393.43,6354.445,5,0,1,0,1,1,1,,remax,143016041-7
 1219895,2026-12-15,rent,oficina,"Encarnación, Itapúa",,Itapúa,Encarnación,,,,2500000,PYG,395.64,2500000,PYG,395.64,6318.94,,0,1,0,1,1,1,,remax,143032078-9
 1222040,2026-12-15,sale,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,43,land,1,93127,USD,93127,577387400,PYG,91374.09,6318.94,2125,-1.882,0,0,1,1,0,cross-currency,remax,143056054-104
 1222893,2026-12-15,rent,casa,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,53,built,2,2200000,PYG,348.16,2200000,PYG,348.16,6318.94,7,0,1,0,1,1,1,,remax,143063305-35
@@ -6438,6 +6459,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1276272,2026-12-15,sale,departamento,Asunción,Villa Morra,Asunción,,40,land,1,84900,USD,84900,509400000,PYG,80614.79,6318.94,2015,-5.047,0,0,1,1,0,cross-currency,remax,143056031-801
 1278764,2026-12-15,sale,terreno,"Luque, Central",,Central,Luque,,,,140000000,PYG,22155.61,140000000,PYG,22155.61,6318.94,,0,1,0,1,1,1,,remax,143063199-63
 1299306,2026-12-15,rent,casa,"Areguá, Central",,Central,Areguá,80,built,3,2500000,PYG,395.64,2500000,PYG,395.64,6318.94,5,0,1,0,1,1,1,,remax,143019044-131
+1344208,2026-12-15,rent,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,91,land,2,1500,USD,1500,9150000,PYG,1448.03,6318.94,16,-3.465,0,0,1,1,0,cross-currency,remax,143056047-126
 1232322,2026-12-16,sale,casa,Asunción,Las Lomas (Carmelitas),Asunción,,510,built,3,950000,USD,950000,5689800000,PYG,906755.49,6274.9,1778,-4.552,0,0,1,1,0,cross-currency,remax,143063241-9
 1234086,2026-12-16,rent,departamento,"Fernando de la Mora, Central",,Central,Fernando de la Mora,133,land,3,5500000,PYG,876.51,5500000,PYG,876.51,6274.9,7,0,1,0,1,1,1,,remax,143046046-153
 1234657,2026-12-16,rent,casa,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,140,built,4,7500000,PYG,1195.24,7500000,PYG,1195.24,6274.9,9,0,1,0,1,1,1,,remax,143113008-1
@@ -6462,6 +6484,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1276761,2026-12-17,rent,departamento,"San Lorenzo, Central",,Central,San Lorenzo,360,land,2,0,PYG,0,2200000,PYG,350.43,6278.03,1,,0,0,1,1,0,no ask,remax,143114011-1
 1276966,2026-12-17,rent,departamento,"Luque, Central",,Central,Luque,28,land,1,3000000,PYG,477.86,3000000,PYG,477.86,6278.03,17,0,1,0,1,1,1,,remax,143096050-22
 1279727,2026-12-17,sale,departamento,Asunción,Mariscal López,Asunción,,40,land,1,70500,USD,70500,423000000,PYG,67377.82,6278.03,1684,-4.429,0,0,1,1,0,cross-currency,remax,143056031-833
+1341207,2026-12-17,rent,departamento,"Capiatá, Central",,Central,Capiatá,40,land,1,900000,PYG,143.36,900000,PYG,143.36,6278.03,4,0,1,0,1,1,1,,remax,143019106-10
 1257121,2026-12-18,rent,oficina,Asunción,Herrera,Asunción,,32,built,,2800000,PYG,447.91,2800000,PYG,447.91,6251.285,14,0,1,0,1,1,1,,remax,143037122-105
 1260659,2026-12-18,sale,terreno,"Hernandarias, Alto Paraná",,Alto Paraná,Hernandarias,10000,land,,550000000,PYG,87981.91,530000000,PYG,84782.57,6251.285,8,-3.636,0,1,1,1,1,,remax,143050087-87
 1262359,2026-12-18,rent,duplex,"San Lorenzo, Central",,Central,San Lorenzo,210,built,3,5000000,PYG,799.84,5000000,PYG,799.84,6251.285,4,0,1,0,1,1,1,,remax,143096011-96
@@ -6482,6 +6505,7 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1297600,2026-12-18,sale,departamento,Asunción,Pinoza,Asunción,,108,built,1,340000000,PYG,54388.82,320000000,PYG,51189.48,6251.285,474,-5.882,0,1,1,1,1,,remax,143028006-124
 1272061,2026-12-19,rent,casa,"Fernando de la Mora, Central",,Central,Fernando de la Mora,200,built,2,4500000,PYG,719.85,4500000,PYG,719.85,6251.285,4,0,1,0,1,1,1,,remax,143072093-35
 1304891,2026-12-19,rent,departamento,"Encarnación, Itapúa",,Itapúa,Encarnación,38,built,1,1100000,PYG,175.96,1100000,PYG,175.96,6251.285,5,0,1,0,1,1,1,,remax,143032061-168
+1344403,2026-12-20,rent,departamento,"Limpio, Central",,Central,Limpio,80,built,2,2000000,PYG,319.93,2000000,PYG,319.93,6251.285,4,0,1,0,1,1,1,,remax,143063287-56
 1276480,2026-12-21,rent,local,Asunción,General Díaz,Asunción,,25,built,,1400000,PYG,225.85,1400000,PYG,225.85,6198.905,9,0,1,0,1,1,1,,remax,143061091-10
 1276980,2026-12-21,rent,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,60,built,2,3000000,PYG,483.96,3000000,PYG,483.96,6198.905,8,0,1,0,1,1,1,,remax,143050002-266
 1278664,2026-12-21,rent,casa,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,170,built,3,6416000,PYG,1035.02,6416000,PYG,1035.02,6198.905,6,0,1,0,1,1,1,,remax,143050060-329
@@ -6498,6 +6522,9 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1297846,2026-12-21,sale,casa,Asunción,Ricardo Brugada (Chacarita),Asunción,,200,built,9,200000000,PYG,32263.76,200000000,PYG,32263.76,6198.905,161,0,1,0,1,1,1,,remax,143063148-160
 1303278,2026-12-21,rent,departamento,Asunción,Mariscal Estigarribia,Asunción,,90,land,2,5800000,PYG,935.65,5800000,PYG,935.65,6198.905,10,0,1,0,1,1,1,,remax,143108006-36
 1316279,2026-12-21,sale,terreno,"Ñemby, Central",,Central,Ñemby,360,land,,400000000,PYG,64527.53,400000000,PYG,64527.53,6198.905,179,0,1,0,1,1,1,,remax,143094056-16
+1340341,2026-12-21,rent,duplex,"Lambaré, Central",,Central,Lambaré,180,built,3,5200000,PYG,838.86,5200000,PYG,838.86,6198.905,5,0,1,0,1,1,1,,remax,143098122-241
+1344253,2026-12-21,rent,casa,Asunción,Herrera,Asunción,,189,built,3,7500000,PYG,1209.89,7000000,PYG,1129.23,6198.905,6,-6.667,0,1,1,1,1,,remax,143019106-7
+1344318,2026-12-21,rent,departamento,Asunción,Villa Morra,Asunción,,49,land,1,3700000,PYG,596.88,3700000,PYG,596.88,6198.905,12,0,1,0,1,1,1,,remax,143056047-130
 1293668,2026-12-22,rent,duplex,"Fernando de la Mora, Central",,Central,Fernando de la Mora,96,built,3,6000000,PYG,967.89,6000000,PYG,967.89,6199.03,10,0,1,0,1,1,1,,remax,143072119-154
 1294795,2026-12-22,rent,local,Asunción,Las Mercedes,Asunción,,85,built,,3000000,PYG,483.95,3000000,PYG,483.95,6199.03,6,0,1,0,1,1,1,,remax,143061002-211
 1295021,2026-12-22,rent,casa,Asunción,Sajonia,Asunción,,260,built,4,3600000,PYG,580.74,3600000,PYG,580.74,6199.03,2,0,1,0,1,1,1,,remax,143028083-13
@@ -6511,19 +6538,30 @@ transaction_id,close_date,operation,kind,place,barrio,department_market,city_mar
 1304669,2026-12-22,sale,casa,"Santa Rita, Alto Paraná",,Alto Paraná,,140,built,4,90000,USD,90000,558000000,PYG,90014.08,6199.03,643,0.016,0,0,1,1,0,cross-currency,remax,143065021-208
 1305175,2026-12-22,rent,otro,"Santa Rita, Alto Paraná",,Alto Paraná,,,,1,1300000,PYG,209.71,1300000,PYG,209.71,6199.03,,0,1,0,1,1,1,,remax,143065021-227
 1334489,2026-12-22,rent,duplex,"Encarnación, Itapúa",,Itapúa,Encarnación,360,land,2,4800000,PYG,774.31,4500000,PYG,725.92,6199.03,2,-6.249,0,1,1,1,1,,remax,143032066-72
-1294131,2026-12-23,sale,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,85,land,3,115000,PYG,18.55,638600000,PYG,103016.12,6199.03,1209,555242.965,0,0,1,1,0,outside 0.4 to 1.6 of the ask,remax,143050225-2
-1294527,2026-12-23,sale,departamento,Asunción,Recoleta,Asunción,,63,land,,93400,USD,93400,93400,USD,93400,6199.03,1483,0,1,0,1,1,1,,remax,143056006-157
-1298416,2026-12-23,sale,departamento,Asunción,Recoleta,Asunción,,39,land,1,79400,USD,79400,79400,USD,79400,6199.03,2036,0,1,0,1,1,1,,remax,143056006-153
-1299302,2026-12-23,sale,casa,Asunción,Obrero,Asunción,,340,built,5,900000000,PYG,145184,800000000,PYG,129052.45,6199.03,380,-11.111,0,1,1,1,1,,remax,143061091-12
-1302053,2026-12-23,rent,local,"Ñemby, Central",,Central,Ñemby,136,land,,6000000,PYG,967.89,5500000,PYG,887.24,6199.03,7,-8.333,0,1,1,1,1,,remax,143096011-94
-1302939,2026-12-23,rent,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,53,land,1,4200000,PYG,677.53,4100000,PYG,661.39,6199.03,12,-2.382,0,1,1,1,1,,remax,143046007-188
-1303591,2026-12-23,sale,terreno,"Trinidad, Itapúa",,Itapúa,,290,land,,300000000,PYG,48394.67,290000000,PYG,46781.51,6199.03,161,-3.333,0,1,1,1,1,,remax,143011097-4
-1303627,2026-12-23,rent,casa,"Loma Plata, Boquerón",,Boquerón,,350,built,3,2800000,PYG,451.68,2800000,PYG,451.68,6199.03,1,0,1,0,1,1,1,,remax,143078013-99
-1304623,2026-12-23,rent,casa,Asunción,Vista Alegre,Asunción,,385,built,7,9500000,PYG,1532.5,10000000,PYG,1613.16,6199.03,4,5.263,0,0,1,1,1,,remax,143096015-103
-1304717,2026-12-23,sale,terreno,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,,,,800000000,PYG,129052.45,800000000,PYG,129052.45,6199.03,,0,1,0,1,1,1,,remax,143050014-117
-1306545,2026-12-23,rent,local,"Encarnación, Itapúa",,Itapúa,Encarnación,,,,5000000,PYG,806.58,5000000,PYG,806.58,6199.03,,0,1,0,1,1,1,,remax,143011036-127
-1306847,2026-12-23,sale,casa,"Capiatá, Central",,Central,Capiatá,85,built,3,370000000,PYG,59686.76,370000000,PYG,59686.76,6199.03,702,0,1,0,1,1,1,,remax,143061066-47
-1308992,2026-12-23,rent,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,110,land,2,3900000,PYG,629.13,3900000,PYG,629.13,6199.03,6,0,1,0,1,1,1,,remax,143050103-43
-1320594,2026-12-23,rent,departamento,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,50,built,2,1800000,PYG,290.37,1700000,PYG,274.24,6199.03,5,-5.555,0,1,1,1,1,,remax,143036128-17
-1326773,2026-12-24,rent,departamento,"Luque, Central",,Central,Luque,360,land,3,3750000,PYG,604.93,3650000,PYG,588.8,6199.03,2,-2.666,0,1,1,1,1,,remax,143097036-20
-1174871,2027-01-04,rent,departamento,Asunción,Las Mercedes,Asunción,,40,land,1,3200000,PYG,,3200000,PYG,505.19,,13,,1,0,1,1,0,dated after the build,remax,143098126-522
+1344453,2026-12-22,sale,casa,"Fernando de la Mora, Central",,Central,Fernando de la Mora,200,built,3,1100000000,PYG,177447.12,1050000000,PYG,169381.34,6199.03,847,-4.545,0,1,1,1,1,,remax,143036021-161
+1294131,2026-12-23,sale,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,85,land,3,115000,PYG,18.56,638600000,PYG,103080.3,6195.17,1210,555289.547,0,0,1,1,0,outside 0.4 to 1.6 of the ask,remax,143050225-2
+1294527,2026-12-23,sale,departamento,Asunción,Recoleta,Asunción,,63,land,,93400,USD,93400,93400,USD,93400,6195.17,1483,0,1,0,1,1,1,,remax,143056006-157
+1298416,2026-12-23,sale,departamento,Asunción,Recoleta,Asunción,,39,land,1,79400,USD,79400,79400,USD,79400,6195.17,2036,0,1,0,1,1,1,,remax,143056006-153
+1299302,2026-12-23,sale,casa,Asunción,Obrero,Asunción,,340,built,5,900000000,PYG,145274.46,800000000,PYG,129132.86,6195.17,380,-11.111,0,1,1,1,1,,remax,143061091-12
+1302053,2026-12-23,rent,local,"Ñemby, Central",,Central,Ñemby,136,land,,6000000,PYG,968.5,5500000,PYG,887.79,6195.17,7,-8.334,0,1,1,1,1,,remax,143096011-94
+1302939,2026-12-23,rent,departamento,Asunción,Las Lomas (Carmelitas),Asunción,,53,land,1,4200000,PYG,677.95,4100000,PYG,661.81,6195.17,12,-2.381,0,1,1,1,1,,remax,143046007-188
+1303591,2026-12-23,sale,terreno,"Trinidad, Itapúa",,Itapúa,,290,land,,300000000,PYG,48424.82,290000000,PYG,46810.66,6195.17,161,-3.333,0,1,1,1,1,,remax,143011097-4
+1303627,2026-12-23,rent,casa,"Loma Plata, Boquerón",,Boquerón,,350,built,3,2800000,PYG,451.96,2800000,PYG,451.96,6195.17,1,0,1,0,1,1,1,,remax,143078013-99
+1304623,2026-12-23,rent,casa,Asunción,Vista Alegre,Asunción,,385,built,7,9500000,PYG,1533.45,10000000,PYG,1614.16,6195.17,4,5.263,0,0,1,1,1,,remax,143096015-103
+1304717,2026-12-23,sale,terreno,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,,,,800000000,PYG,129132.86,800000000,PYG,129132.86,6195.17,,0,1,0,1,1,1,,remax,143050014-117
+1306545,2026-12-23,rent,local,"Encarnación, Itapúa",,Itapúa,Encarnación,,,,5000000,PYG,807.08,5000000,PYG,807.08,6195.17,,0,1,0,1,1,1,,remax,143011036-127
+1306847,2026-12-23,sale,casa,"Capiatá, Central",,Central,Capiatá,85,built,3,370000000,PYG,59723.95,370000000,PYG,59723.95,6195.17,703,0,1,0,1,1,1,,remax,143061066-47
+1308992,2026-12-23,rent,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,110,land,2,3900000,PYG,629.52,3900000,PYG,629.52,6195.17,6,0,1,0,1,1,1,,remax,143050103-43
+1320594,2026-12-23,rent,departamento,"Mariano Roque Alonso, Central",,Central,Mariano Roque Alonso,50,built,2,1800000,PYG,290.55,1700000,PYG,274.41,6195.17,5,-5.555,0,1,1,1,1,,remax,143036128-17
+1343703,2026-12-23,rent,departamento,"Ciudad del Este, Alto Paraná",,Alto Paraná,Ciudad del Este,150,built,3,1500,USD,1500,5535000,PYG,893.44,6195.17,6,-40.437,0,0,1,1,0,cross-currency,remax,143099012-55
+1326773,2026-12-24,rent,departamento,"Luque, Central",,Central,Luque,360,land,3,3750000,PYG,606.77,3650000,PYG,590.59,6180.275,2,-2.667,0,1,1,1,1,,remax,143097036-20
+1346003,2026-12-24,rent,casa,"Luque, Central",,Central,Luque,200,built,2,3500000,PYG,566.32,3500000,PYG,566.32,6180.275,3,0,1,0,1,1,1,,remax,143038063-2
+1339656,2026-12-25,rent,casa,"Luque, Central",,Central,Luque,150,built,2,3000000,PYG,485.42,3000000,PYG,485.42,6180.275,3,0,1,0,1,1,1,,remax,143038063-3
+1340183,2026-12-28,rent,departamento,"Encarnación, Itapúa",,Itapúa,Encarnación,60,built,2,1500000,PYG,242.71,1500000,PYG,242.71,6180.275,4,0,1,0,1,1,1,,remax,143085019-624
+1340882,2026-12-28,rent,departamento,Asunción,San Roque,Asunción,,65,built,2,3000000,PYG,485.42,3000000,PYG,485.42,6180.275,7,0,1,0,1,1,1,,remax,143061056-171
+1343165,2026-12-28,rent,casa,"Santa Rita, Alto Paraná",,Alto Paraná,,69,built,2,2500000,PYG,404.51,2500000,PYG,404.51,6180.275,6,0,1,0,1,1,1,,remax,143065028-58
+1343654,2026-12-28,sale,departamento,Asunción,Vista Alegre,Asunción,,70,land,2,350000000,PYG,56631.78,320000000,PYG,51777.63,6180.275,740,-8.571,0,1,1,1,1,,remax,143063196-120
+1344229,2026-12-28,sale,departamento,Asunción,Recoleta,Asunción,,29,land,1,67500,USD,67500,418500000,PYG,67715.43,6180.275,2335,0.319,0,0,1,1,0,cross-currency,remax,143056054-101
+1344522,2026-12-28,sale,edificio,Asunción,La Encarnación,Asunción,,542,built,1,120000,USD,120000,698500000,PYG,113020.86,6180.275,209,-5.816,0,0,1,1,0,cross-currency,remax,143063196-118
+1174871,2027-01-04,rent,departamento,Asunción,Las Mercedes,Asunción,,40,land,1,3200000,PYG,517.78,3200000,PYG,517.78,6180.275,13,0,1,0,1,1,0,dated after the build,remax,143098126-522
+1342018,2027-01-05,rent,departamento,Asunción,Recoleta,Asunción,,48,land,1,750,USD,750,4635000,PYG,749.97,6180.275,16,-0.004,0,0,1,1,0,dated after the build,remax,143019099-29
