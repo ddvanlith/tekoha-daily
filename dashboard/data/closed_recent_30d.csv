@@ -1,14 +1,22 @@
 close_date,operation,place,barrio,kind,deal_records,deal_kinds,area_m2,area_basis,bedrooms,terminal_ask,ask_currency,ask_usd_sale_date_fx,close_price,close_currency,close_usd_sale_date_fx,close_per_m2,close_usd_per_m2,spread_pct,spread_basis,entry_check,days_to_close,new_since_previous_build,source,mls_id,department_market,city_market
-2026-12-28,rent,Asunción,Tablada Nueva,deposito,1,,1770,built,,53000000,PYG,8576,32400000,PYG,5242,18305,3,-38.9,same currency,0,36,1,remax,143108006-34,Asunción,
-2026-12-28,sale,Asunción,La Encarnación,edificio,1,,542,built,1,120000,USD,120000,698500000,PYG,113021,1288745,209,-5.8,"cross-currency, at sale-date rate",0,210,0,remax,143063196-118,Asunción,
-2026-12-28,sale,Asunción,Recoleta,departamento,1,,29,land,1,67500,USD,67500,418500000,PYG,67715,14431034,2335,0.3,"cross-currency, at sale-date rate",0,40,0,remax,143056054-101,Asunción,
-2026-12-28,sale,Asunción,Vista Alegre,departamento,1,,70,land,2,350000000,PYG,56632,320000000,PYG,51778,4571429,740,-8.6,same currency,0,61,0,remax,143063196-120,Asunción,
+2026-12-29,rent,"Loma Plata, Boquerón",,casa,1,,200,built,3,2500000,PYG,405,2500000,PYG,405,12500,2,0,same currency,0,28,1,remax,143078013-98,Boquerón,
+2026-12-28,rent,"Ciudad del Este, Alto Paraná",,departamento,1,,80,land,3,1100,USD,1100,6792500,PYG,1099,84906,14,-0.1,"cross-currency, at sale-date rate",0,,1,remax,143099004-81,Alto Paraná,Ciudad del Este
+2026-12-28,rent,Asunción,Hipódromo,local,1,,265,built,,21000000,PYG,3398,21000000,PYG,3398,79335,13,0,same currency,0,28,1,remax,143101005-27,Asunción,
+2026-12-28,rent,"Lambaré, Central",,local,1,,66,built,,4000000,PYG,647,4000000,PYG,647,60606,10,0,same currency,0,52,1,remax,143061056-176,Central,Lambaré
+2026-12-28,rent,"Lambaré, Central",,local,1,,50,built,,3500000,PYG,566,3500000,PYG,566,70000,11,0,same currency,0,45,1,remax,143061056-178,Central,Lambaré
+2026-12-28,rent,Asunción,La Encarnación,departamento,1,,40,land,2,2500000,PYG,405,2500000,PYG,405,62500,10,0,same currency,0,178,1,remax,143061015-151,Asunción,
+2026-12-28,rent,Asunción,Tablada Nueva,deposito,1,,1770,built,,53000000,PYG,8577,32400000,PYG,5243,18305,3,-38.9,same currency,0,36,1,remax,143108006-34,Asunción,
+2026-12-28,sale,Asunción,La Encarnación,edificio,1,,542,built,1,120000,USD,120000,698500000,PYG,113033,1288745,209,-5.8,"cross-currency, at sale-date rate",0,210,0,remax,143063196-118,Asunción,
+2026-12-28,sale,Asunción,Recoleta,departamento,1,,29,land,1,67500,USD,67500,418500000,PYG,67723,14431034,2335,0.3,"cross-currency, at sale-date rate",0,40,0,remax,143056054-101,Asunción,
+2026-12-28,sale,Asunción,Vista Alegre,departamento,1,,70,land,2,350000000,PYG,56638,320000000,PYG,51783,4571429,740,-8.6,same currency,0,61,0,remax,143063196-120,Asunción,
 2026-12-28,rent,"Santa Rita, Alto Paraná",,casa,1,,69,built,2,2500000,PYG,405,2500000,PYG,405,36232,6,0,same currency,0,,0,remax,143065028-58,Alto Paraná,
 2026-12-28,rent,Asunción,San Roque,departamento,1,,65,built,2,3000000,PYG,485,3000000,PYG,485,46154,7,0,same currency,0,61,0,remax,143061056-171,Asunción,
 2026-12-28,rent,"Encarnación, Itapúa",,departamento,1,,60,built,2,1500000,PYG,243,1500000,PYG,243,25000,4,0,same currency,0,,0,remax,143085019-624,Itapúa,Encarnación
+2026-12-27,sale,"San Antonio, Central",,terreno,1,,360,land,,230000000,PYG,37215,210000000,PYG,33979,583333,94,-8.7,same currency,0,75,1,remax,143108019-23,Central,San Antonio
 2026-12-25,rent,"Luque, Central",,casa,1,,150,built,2,3000000,PYG,485,3000000,PYG,485,20000,3,0,same currency,0,130,0,remax,143038063-3,Central,Luque
 2026-12-24,rent,"Luque, Central",,casa,1,,200,built,2,3500000,PYG,566,3500000,PYG,566,17500,3,0,same currency,0,156,0,remax,143038063-2,Central,Luque
 2026-12-24,rent,"Luque, Central",,departamento,1,,360,land,3,3750000,PYG,607,3650000,PYG,591,10139,2,-2.7,same currency,0,101,0,remax,143097036-20,Central,Luque
+2026-12-23,sale,"Encarnación, Itapúa",,terreno,1,,667,land,,280000000,PYG,45197,240000000,PYG,38740,359820,58,-14.3,same currency,0,239,1,remax,143032061-150,Itapúa,Encarnación
 2026-12-23,rent,"Ciudad del Este, Alto Paraná",,departamento,1,,150,built,3,1500,USD,1500,5535000,PYG,893,36900,6,-40.4,"cross-currency, at sale-date rate",0,66,0,remax,143099012-55,Alto Paraná,Ciudad del Este
 2026-12-23,rent,"Mariano Roque Alonso, Central",,departamento,1,,50,built,2,1800000,PYG,291,1700000,PYG,274,34000,5,-5.6,same currency,0,50,0,remax,143036128-17,Central,Mariano Roque Alonso
 2026-12-23,rent,"Ciudad del Este, Alto Paraná",,departamento,1,,110,land,2,3900000,PYG,630,3900000,PYG,630,35455,6,0,same currency,0,,0,remax,143050103-43,Alto Paraná,Ciudad del Este
@@ -38,6 +46,7 @@ close_date,operation,place,barrio,kind,deal_records,deal_kinds,area_m2,area_basi
 2026-12-22,rent,Asunción,Sajonia,casa,1,,260,built,4,3600000,PYG,581,3600000,PYG,581,13846,2,0,same currency,0,,0,remax,143028083-13,Asunción,
 2026-12-22,rent,Asunción,Las Mercedes,local,1,,85,built,,3000000,PYG,484,3000000,PYG,484,35294,6,0,same currency,0,138,0,remax,143061002-211,Asunción,
 2026-12-22,rent,"Fernando de la Mora, Central",,duplex,1,,96,built,3,6000000,PYG,968,6000000,PYG,968,62500,10,0,same currency,0,19,0,remax,143072119-154,Central,Fernando de la Mora
+2026-12-21,rent,Asunción,San Vicente,casa,1,,310,built,4,4500000,PYG,726,4500000,PYG,726,14516,2,0,same currency,0,6,1,remax,143098056-26,Asunción,
 2026-12-21,rent,Asunción,Villa Morra,departamento,1,,49,land,1,3700000,PYG,597,3700000,PYG,597,75510,12,0,same currency,0,39,0,remax,143056047-130,Asunción,
 2026-12-21,rent,Asunción,Herrera,casa,1,,189,built,3,7500000,PYG,1210,7000000,PYG,1129,37037,6,-6.7,same currency,0,37,0,remax,143019106-7,Asunción,
 2026-12-21,rent,"Lambaré, Central",,duplex,1,,180,built,3,5200000,PYG,839,5200000,PYG,839,28889,5,0,same currency,0,,0,remax,143098122-241,Central,Lambaré
@@ -157,6 +166,7 @@ close_date,operation,place,barrio,kind,deal_records,deal_kinds,area_m2,area_basi
 2026-12-09,sale,"Ciudad del Este, Alto Paraná",,terreno,1,,383,land,,300000000,PYG,48025,300000000,PYG,48025,784314,126,0,same currency,0,168,0,remax,143050002-249,Alto Paraná,Ciudad del Este
 2026-12-09,sale,"Luque, Central",,terreno,1,,80,built,,385000000,PYG,61632,370000000,PYG,59231,4625000,740,-3.9,same currency,0,15,0,remax,143063059-139,Central,Luque
 2026-12-09,sale,"Santa Elena, Cordillera",,casa,1,,580,built,4,850000000,PYG,136071,800000000,PYG,128067,1379310,221,-5.9,same currency,0,54,0,remax,143100057-16,Cordillera,
+2026-12-07,rent,Asunción,Sajonia,departamento,1,,39,land,1,2100000,PYG,333,2100000,PYG,333,53232,8,0,same currency,0,7,1,remax,143063321-75,Asunción,
 2026-12-07,rent,Asunción,Herrera,departamento,1,,56,land,1,3900000,PYG,619,3720000,PYG,590,66429,11,-4.6,same currency,0,75,0,remax,143056032-530,Asunción,
 2026-12-07,rent,"San Lorenzo, Central",,local,1,,58,built,,2500000,PYG,397,2500000,PYG,397,43103,7,0,same currency,0,97,0,remax,143009127-106,Central,San Lorenzo
 2026-12-07,rent,"Villa Elisa, Central",,departamento,1,,47,land,2,2200000,PYG,349,2200000,PYG,349,46809,7,0,same currency,0,7,0,remax,143098091-6,Central,Villa Elisa
