@@ -70,5 +70,33 @@
 <p style="font-size:11.5px;color:#56627F;border-top:1px solid #DCE3F7;padding-top:8px;margin:0;font-family:'Bricolage Grotesque',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">Tekoha Semanal &middot; Tekoha, Asunción. Tekoha Semanal es gratis y sale cada martes; suscribite arriba de esta página. <a href="https://ddvanlith.github.io/tekoha-pages/privacidad/" style="color:#2D5BFF;text-decoration:underline">Política de privacidad</a>.</p>
 </div>
 <!--[if mso]></td></tr></table><![endif]-->
+<script>(function () {
+  var KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhsY2h2cWxvZHF1Y3FudnFjd3Z0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc0NjY0ODAsImV4cCI6MjEwMzA0MjQ4MH0.TtMboA9Q1ACtGGJK0JvXlJfWAMsqW3e_e51evFajxDs", API = "https://hlchvqlodqucqnvqcwvt.supabase.co/rest/v1/rpc/count_visit";
+  if (!KEY || !window.fetch || navigator.webdriver || /bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(navigator.userAgent || "")) return;
+  var seg = location.pathname.split("/").filter(Boolean);
+  var site = /^tekoha-(pages|daily)$/.test(seg[0] || "") ? seg.shift() : "";
+  var a = seg[0] || "", home = !a || a === "index.html";
+  var p = site === "tekoha-pages"
+    ? (home ? "inicio" : a === "p" || a === "l" ? "aviso" : a === "r" ? "banco" : a === "m" ? "mercado"
+      : /^(app|casa|compartir|datos|metodo|privacidad)$/.test(a) ? a : "otra")
+    : site === "tekoha-daily"
+      ? (home || a === "archive" ? "diario" : a === "dashboard" ? "tablero" : a === "newsletter" ? "semanal"
+        : a === "para-corredores" ? "corredores" : a === "voices" ? "voces" : "otra")
+      : home ? "portada" : "otra";
+  var own = document.querySelector('meta[name="tk-s"]');
+  if (own && own.content) p = own.content;
+  var e = true;
+  try { e = !document.referrer || new URL(document.referrer).host !== location.host; } catch (x) {}
+  var sent = false;
+  function send() {
+    if (sent || document.visibilityState === "hidden") return;
+    sent = true;
+    document.removeEventListener("visibilitychange", send);
+    fetch(API, { method: "POST", keepalive: true, headers: { apikey: KEY, Authorization: "Bearer " + KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ p: p, e: e }) }).catch(function () {});
+  }
+  setTimeout(function () { document.addEventListener("visibilitychange", send); send(); }, 5000);
+})();
+</script>
 </body>
 </html>
