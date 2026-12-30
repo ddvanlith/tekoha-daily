@@ -274,5 +274,33 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.1/chart.umd.min.js" integrity="sha512-WoViKhKD4qI2WruSZqv9+kvM4WfFhUMQCLN4QlDTt5aU56fLQy2gYoxWIqlEnXqJy/+Ac5q/hk1oWfqnMDhwMA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script type="module" src="app.js"></script>
+<script>(function () {
+  var KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImhsY2h2cWxvZHF1Y3FudnFjd3Z0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODc0NjY0ODAsImV4cCI6MjEwMzA0MjQ4MH0.TtMboA9Q1ACtGGJK0JvXlJfWAMsqW3e_e51evFajxDs", API = "https://hlchvqlodqucqnvqcwvt.supabase.co/rest/v1/rpc/count_visit";
+  if (!KEY || !window.fetch || navigator.webdriver || /bot|crawl|spider|slurp|preview|lighthouse|headless/i.test(navigator.userAgent || "")) return;
+  var seg = location.pathname.split("/").filter(Boolean);
+  var site = /^tekoha-(pages|daily)$/.test(seg[0] || "") ? seg.shift() : "";
+  var a = seg[0] || "", home = !a || a === "index.html";
+  var p = site === "tekoha-pages"
+    ? (home ? "inicio" : a === "p" || a === "l" ? "aviso" : a === "r" ? "banco" : a === "m" ? "mercado"
+      : /^(app|casa|compartir|datos|metodo|privacidad)$/.test(a) ? a : "otra")
+    : site === "tekoha-daily"
+      ? (home || a === "archive" ? "diario" : a === "dashboard" ? "tablero" : a === "newsletter" ? "semanal"
+        : a === "para-corredores" ? "corredores" : a === "voices" ? "voces" : "otra")
+      : home ? "portada" : "otra";
+  var own = document.querySelector('meta[name="tk-s"]');
+  if (own && own.content) p = own.content;
+  var e = true;
+  try { e = !document.referrer || new URL(document.referrer).host !== location.host; } catch (x) {}
+  var sent = false;
+  function send() {
+    if (sent || document.visibilityState === "hidden") return;
+    sent = true;
+    document.removeEventListener("visibilitychange", send);
+    fetch(API, { method: "POST", keepalive: true, headers: { apikey: KEY, Authorization: "Bearer " + KEY, "Content-Type": "application/json" },
+      body: JSON.stringify({ p: p, e: e }) }).catch(function () {});
+  }
+  setTimeout(function () { document.addEventListener("visibilitychange", send); send(); }, 5000);
+})();
+</script>
 </body>
 </html>
