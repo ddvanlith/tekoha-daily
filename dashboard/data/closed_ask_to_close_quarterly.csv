@@ -1,13 +1,13 @@
 market_id,market,operation,property_kind,quarter_start,closes,median_spread_pct,at_ask_share_pct,below_ask_median_pct,closes_below_ask
 py,Paraguay,sale,casa,2025-07-01,32,-1.5,37.5,,19
 py,Paraguay,sale,casa,2025-10-01,98,-4.2,36.7,-7.8,60
-py,Paraguay,sale,casa,2026-01-01,75,-2.3,40,-6.5,44
-py,Paraguay,sale,casa,2026-04-01,87,-3.6,37.9,-6.3,51
+py,Paraguay,sale,casa,2026-01-01,76,-2.3,40.8,-6.5,44
+py,Paraguay,sale,casa,2026-04-01,88,-3.7,37.5,-6,52
 py,Paraguay,sale,casa,2026-07-01,87,-4.3,34.5,-7.8,55
-py,Paraguay,sale,casa,2026-10-01,64,-2.9,37.5,-5.5,38
+py,Paraguay,sale,casa,2026-10-01,66,-2.9,37.9,-5.7,39
 py,Paraguay,sale,departamento,2025-07-01,7,,,,3
 py,Paraguay,sale,departamento,2025-10-01,30,-0.1,46.7,,15
-py,Paraguay,sale,departamento,2026-01-01,35,-5.6,22.9,,26
+py,Paraguay,sale,departamento,2026-01-01,34,-5.3,23.5,,25
 py,Paraguay,sale,departamento,2026-04-01,43,0,62.8,,16
 py,Paraguay,sale,departamento,2026-07-01,49,0,57.1,,18
 py,Paraguay,sale,departamento,2026-10-01,34,0,64.7,,10
@@ -16,37 +16,37 @@ py,Paraguay,sale,duplex,2025-10-01,16,,,,13
 py,Paraguay,sale,duplex,2026-01-01,13,,,,10
 py,Paraguay,sale,duplex,2026-04-01,22,,,,13
 py,Paraguay,sale,duplex,2026-07-01,19,,,,8
-py,Paraguay,sale,duplex,2026-10-01,15,,,,10
+py,Paraguay,sale,duplex,2026-10-01,16,,,,11
 py,Paraguay,sale,terreno,2025-07-01,52,-7.7,30.8,-9.7,34
 py,Paraguay,sale,terreno,2025-10-01,136,-3.1,39,-9.4,80
 py,Paraguay,sale,terreno,2026-01-01,141,-3.4,41.8,-7.7,81
 py,Paraguay,sale,terreno,2026-04-01,120,-4.4,37.5,-7.2,75
-py,Paraguay,sale,terreno,2026-07-01,147,-3.9,38.8,-9.1,90
-py,Paraguay,sale,terreno,2026-10-01,102,-3.6,38.2,-8.3,59
+py,Paraguay,sale,terreno,2026-07-01,148,-4,38.5,-9.1,91
+py,Paraguay,sale,terreno,2026-10-01,104,-3.5,39.4,-8.3,59
 py,Paraguay,sale,all,2025-07-01,102,-5.1,33.3,-9.5,65
 py,Paraguay,sale,all,2025-10-01,301,-3.1,37.5,-7.9,181
-py,Paraguay,sale,all,2026-01-01,280,-3.5,38.2,-6.9,170
-py,Paraguay,sale,all,2026-04-01,286,-2.8,40.2,-6.7,164
-py,Paraguay,sale,all,2026-07-01,315,-2.9,41.3,-7.1,179
-py,Paraguay,sale,all,2026-10-01,226,-2.8,40.7,-5.9,125
+py,Paraguay,sale,all,2026-01-01,280,-3.4,38.6,-6.9,169
+py,Paraguay,sale,all,2026-04-01,287,-2.8,40.1,-6.7,165
+py,Paraguay,sale,all,2026-07-01,316,-2.9,41.1,-7.3,180
+py,Paraguay,sale,all,2026-10-01,231,-2.8,41.1,-5.9,127
 py,Paraguay,rent,casa,2025-07-01,46,0,69.6,,11
 py,Paraguay,rent,casa,2025-10-01,101,0,79.2,,17
-py,Paraguay,rent,casa,2026-01-01,124,0,79,,25
-py,Paraguay,rent,casa,2026-04-01,124,0,80.6,,22
+py,Paraguay,rent,casa,2026-01-01,125,0,79.2,,25
+py,Paraguay,rent,casa,2026-04-01,125,0,80.8,,22
 py,Paraguay,rent,casa,2026-07-01,134,0,76.9,,28
-py,Paraguay,rent,casa,2026-10-01,118,0,69.5,-9.1,33
+py,Paraguay,rent,casa,2026-10-01,120,0,70,-9.1,33
 py,Paraguay,rent,departamento,2025-07-01,91,0,78,,19
 py,Paraguay,rent,departamento,2025-10-01,197,0,76.6,-6.7,40
-py,Paraguay,rent,departamento,2026-01-01,252,0,79,-7.7,48
-py,Paraguay,rent,departamento,2026-04-01,225,0,80.9,-7.7,39
-py,Paraguay,rent,departamento,2026-07-01,222,0,77.9,-6.7,46
-py,Paraguay,rent,departamento,2026-10-01,194,0,73.7,-5.9,41
+py,Paraguay,rent,departamento,2026-01-01,250,0,79.6,-7.7,46
+py,Paraguay,rent,departamento,2026-04-01,225,0,80.9,-7.7,40
+py,Paraguay,rent,departamento,2026-07-01,221,0,77.8,-6.7,46
+py,Paraguay,rent,departamento,2026-10-01,199,0,74.4,-5.8,40
 py,Paraguay,rent,all,2025-07-01,217,0,67.3,-9.1,61
 py,Paraguay,rent,all,2025-10-01,485,0,74,-9.1,114
-py,Paraguay,rent,all,2026-01-01,544,0,76.1,-8.8,121
-py,Paraguay,rent,all,2026-04-01,523,0,79,-8,100
-py,Paraguay,rent,all,2026-07-01,533,0,75.4,-9.1,119
-py,Paraguay,rent,all,2026-10-01,484,0,68.6,-9.1,137
+py,Paraguay,rent,all,2026-01-01,543,0,76.4,-9.1,119
+py,Paraguay,rent,all,2026-04-01,525,0,79,-8,101
+py,Paraguay,rent,all,2026-07-01,532,0,75.4,-9.1,119
+py,Paraguay,rent,all,2026-10-01,492,0,68.9,-9.1,137
 d:asuncion,Asunción,sale,casa,2025-07-01,7,,,,5
 d:asuncion,Asunción,sale,casa,2025-10-01,10,,,,8
 d:asuncion,Asunción,sale,casa,2026-01-01,22,,,,14
@@ -55,7 +55,7 @@ d:asuncion,Asunción,sale,casa,2026-07-01,10,,,,9
 d:asuncion,Asunción,sale,casa,2026-10-01,10,,,,5
 d:asuncion,Asunción,sale,departamento,2025-07-01,6,,,,2
 d:asuncion,Asunción,sale,departamento,2025-10-01,18,,,,9
-d:asuncion,Asunción,sale,departamento,2026-01-01,31,-6.6,19.4,,24
+d:asuncion,Asunción,sale,departamento,2026-01-01,30,-6.6,20,,23
 d:asuncion,Asunción,sale,departamento,2026-04-01,28,,,,10
 d:asuncion,Asunción,sale,departamento,2026-07-01,42,0,59.5,,15
 d:asuncion,Asunción,sale,departamento,2026-10-01,23,,,,9
@@ -71,7 +71,7 @@ d:asuncion,Asunción,sale,terreno,2026-07-01,7,,,,3
 d:asuncion,Asunción,sale,terreno,2026-10-01,9,,,,9
 d:asuncion,Asunción,sale,all,2025-07-01,17,,,,10
 d:asuncion,Asunción,sale,all,2025-10-01,49,-3.2,38.8,,29
-d:asuncion,Asunción,sale,all,2026-01-01,64,-6.6,28.1,-7.7,45
+d:asuncion,Asunción,sale,all,2026-01-01,63,-6.6,28.6,-7.8,44
 d:asuncion,Asunción,sale,all,2026-04-01,57,-0.4,45.6,-6.8,30
 d:asuncion,Asunción,sale,all,2026-07-01,62,0,48.4,,29
 d:asuncion,Asunción,sale,all,2026-10-01,47,-3.1,34,,27
@@ -80,43 +80,43 @@ d:asuncion,Asunción,rent,casa,2025-10-01,20,,,,6
 d:asuncion,Asunción,rent,casa,2026-01-01,15,,,,6
 d:asuncion,Asunción,rent,casa,2026-04-01,21,,,,6
 d:asuncion,Asunción,rent,casa,2026-07-01,33,0,75.8,,8
-d:asuncion,Asunción,rent,casa,2026-10-01,24,,,,8
+d:asuncion,Asunción,rent,casa,2026-10-01,25,,,,8
 d:asuncion,Asunción,rent,departamento,2025-07-01,52,0,76.9,,12
 d:asuncion,Asunción,rent,departamento,2025-10-01,104,0,78.8,,20
 d:asuncion,Asunción,rent,departamento,2026-01-01,131,0,73.3,-7.7,34
 d:asuncion,Asunción,rent,departamento,2026-04-01,95,0,74.7,,23
 d:asuncion,Asunción,rent,departamento,2026-07-01,102,0,70.6,,29
-d:asuncion,Asunción,rent,departamento,2026-10-01,90,0,70,,22
+d:asuncion,Asunción,rent,departamento,2026-10-01,91,0,70.3,,22
 d:asuncion,Asunción,rent,all,2025-07-01,89,0,70.8,,20
 d:asuncion,Asunción,rent,all,2025-10-01,183,0,73.2,-6.8,44
 d:asuncion,Asunción,rent,all,2026-01-01,191,0,67,-7.8,60
 d:asuncion,Asunción,rent,all,2026-04-01,155,0,71.6,-7.7,42
 d:asuncion,Asunción,rent,all,2026-07-01,179,0,68.2,-8.3,53
-d:asuncion,Asunción,rent,all,2026-10-01,159,0,63.5,-9.1,50
+d:asuncion,Asunción,rent,all,2026-10-01,162,0,63.6,-9.1,51
 d:central,Central,sale,casa,2025-07-01,20,,,,10
 d:central,Central,sale,casa,2025-10-01,66,-3.8,34.8,-7,41
-d:central,Central,sale,casa,2026-01-01,36,-2.2,41.7,,21
-d:central,Central,sale,casa,2026-04-01,46,-3,39.1,,26
+d:central,Central,sale,casa,2026-01-01,37,-2.1,43.2,,21
+d:central,Central,sale,casa,2026-04-01,47,-3.5,38.3,,27
 d:central,Central,sale,casa,2026-07-01,54,-4.9,29.6,-7.8,38
-d:central,Central,sale,casa,2026-10-01,35,-2.9,34.3,,22
+d:central,Central,sale,casa,2026-10-01,37,-2.9,35.1,,23
 d:central,Central,sale,duplex,2025-07-01,4,,,,3
 d:central,Central,sale,duplex,2025-10-01,15,,,,13
 d:central,Central,sale,duplex,2026-01-01,11,,,,8
 d:central,Central,sale,duplex,2026-04-01,20,,,,12
 d:central,Central,sale,duplex,2026-07-01,16,,,,7
-d:central,Central,sale,duplex,2026-10-01,13,,,,9
+d:central,Central,sale,duplex,2026-10-01,14,,,,10
 d:central,Central,sale,terreno,2025-07-01,27,,,,23
 d:central,Central,sale,terreno,2025-10-01,72,-3.6,38.9,-11.1,43
 d:central,Central,sale,terreno,2026-01-01,80,-4.1,36.3,-8,51
 d:central,Central,sale,terreno,2026-04-01,75,-4.5,36,-7.1,48
-d:central,Central,sale,terreno,2026-07-01,76,-5,31.6,-9.4,52
+d:central,Central,sale,terreno,2026-07-01,77,-5,31.2,-9.6,53
 d:central,Central,sale,terreno,2026-10-01,52,0,51.9,,24
 d:central,Central,sale,all,2025-07-01,54,-6.6,24.1,-9.1,39
 d:central,Central,sale,all,2025-10-01,167,-3.1,34.1,-8,106
-d:central,Central,sale,all,2026-01-01,137,-3.4,37.2,-6.8,86
-d:central,Central,sale,all,2026-04-01,159,-3,37.1,-6.3,95
-d:central,Central,sale,all,2026-07-01,159,-4.4,34.6,-7.9,103
-d:central,Central,sale,all,2026-10-01,107,-1.9,43,-5.1,59
+d:central,Central,sale,all,2026-01-01,138,-3.4,37.7,-6.8,86
+d:central,Central,sale,all,2026-04-01,160,-3,36.9,-6.2,96
+d:central,Central,sale,all,2026-07-01,160,-4.4,34.4,-8,104
+d:central,Central,sale,all,2026-10-01,110,-2.1,42.7,-5.1,61
 d:central,Central,sale,departamento,2025-10-01,8,,,,5
 d:central,Central,sale,departamento,2026-01-01,4,,,,2
 d:central,Central,sale,departamento,2026-04-01,12,,,,6
@@ -124,22 +124,22 @@ d:central,Central,sale,departamento,2026-07-01,6,,,,2
 d:central,Central,sale,departamento,2026-10-01,4,,,,1
 d:central,Central,rent,casa,2025-07-01,19,,,,8
 d:central,Central,rent,casa,2025-10-01,46,0,78.3,,9
-d:central,Central,rent,casa,2026-01-01,64,0,82.8,,10
+d:central,Central,rent,casa,2026-01-01,65,0,83.1,,10
 d:central,Central,rent,casa,2026-04-01,65,0,81.5,,12
 d:central,Central,rent,casa,2026-07-01,55,0,78.2,,11
 d:central,Central,rent,casa,2026-10-01,56,0,66.1,,19
 d:central,Central,rent,departamento,2025-07-01,33,0,75.8,,7
 d:central,Central,rent,departamento,2025-10-01,72,0,68.1,,19
-d:central,Central,rent,departamento,2026-01-01,86,0,81.4,,13
-d:central,Central,rent,departamento,2026-04-01,86,0,82.6,,12
-d:central,Central,rent,departamento,2026-07-01,84,0,81,,14
-d:central,Central,rent,departamento,2026-10-01,66,0,66.7,,17
+d:central,Central,rent,departamento,2026-01-01,84,0,83.3,,11
+d:central,Central,rent,departamento,2026-04-01,86,0,82.6,,13
+d:central,Central,rent,departamento,2026-07-01,83,0,80.7,,14
+d:central,Central,rent,departamento,2026-10-01,69,0,68.1,,16
 d:central,Central,rent,all,2025-07-01,89,0,57.3,-10.1,34
 d:central,Central,rent,all,2025-10-01,199,0,65.3,-10,63
-d:central,Central,rent,all,2026-01-01,232,0,78.4,-9.1,46
-d:central,Central,rent,all,2026-04-01,245,0,79.2,-8,45
-d:central,Central,rent,all,2026-07-01,222,0,76.1,-9.1,47
-d:central,Central,rent,all,2026-10-01,195,0,61,-9.1,70
+d:central,Central,rent,all,2026-01-01,231,0,79.2,-9.5,44
+d:central,Central,rent,all,2026-04-01,245,0,79.2,-8.5,46
+d:central,Central,rent,all,2026-07-01,221,0,76,-9.1,47
+d:central,Central,rent,all,2026-10-01,198,0,61.6,-9.1,69
 c:central:luque,Luque,sale,casa,2025-07-01,5,,,,2
 c:central:luque,Luque,sale,casa,2025-10-01,17,,,,7
 c:central:luque,Luque,sale,casa,2026-01-01,5,,,,2
@@ -180,19 +180,19 @@ c:central:luque,Luque,rent,departamento,2025-10-01,13,,,,2
 c:central:luque,Luque,rent,departamento,2026-01-01,15,,,,1
 c:central:luque,Luque,rent,departamento,2026-04-01,22,,,,3
 c:central:luque,Luque,rent,departamento,2026-07-01,27,,,,5
-c:central:luque,Luque,rent,departamento,2026-10-01,21,,,,8
+c:central:luque,Luque,rent,departamento,2026-10-01,22,,,,8
 c:central:luque,Luque,rent,all,2025-07-01,27,,,,9
 c:central:luque,Luque,rent,all,2025-10-01,40,0,62.5,,12
 c:central:luque,Luque,rent,all,2026-01-01,39,0,79.5,,8
 c:central:luque,Luque,rent,all,2026-04-01,55,0,83.6,,9
 c:central:luque,Luque,rent,all,2026-07-01,47,0,74.5,,10
-c:central:luque,Luque,rent,all,2026-10-01,37,0,54.1,,14
+c:central:luque,Luque,rent,all,2026-10-01,38,0,55.3,,14
 c:central:san-lorenzo,San Lorenzo,sale,casa,2025-07-01,2,,,,1
 c:central:san-lorenzo,San Lorenzo,sale,casa,2025-10-01,4,,,,3
 c:central:san-lorenzo,San Lorenzo,sale,casa,2026-01-01,6,,,,4
-c:central:san-lorenzo,San Lorenzo,sale,casa,2026-04-01,8,,,,7
+c:central:san-lorenzo,San Lorenzo,sale,casa,2026-04-01,9,,,,8
 c:central:san-lorenzo,San Lorenzo,sale,casa,2026-07-01,11,,,,9
-c:central:san-lorenzo,San Lorenzo,sale,casa,2026-10-01,4,,,,1
+c:central:san-lorenzo,San Lorenzo,sale,casa,2026-10-01,6,,,,2
 c:central:san-lorenzo,San Lorenzo,sale,terreno,2025-07-01,1,,,,1
 c:central:san-lorenzo,San Lorenzo,sale,terreno,2025-10-01,6,,,,3
 c:central:san-lorenzo,San Lorenzo,sale,terreno,2026-01-01,17,,,,8
@@ -202,9 +202,9 @@ c:central:san-lorenzo,San Lorenzo,sale,terreno,2026-10-01,1,,,,0
 c:central:san-lorenzo,San Lorenzo,sale,all,2025-07-01,4,,,,3
 c:central:san-lorenzo,San Lorenzo,sale,all,2025-10-01,16,,,,12
 c:central:san-lorenzo,San Lorenzo,sale,all,2026-01-01,28,,,,15
-c:central:san-lorenzo,San Lorenzo,sale,all,2026-04-01,22,,,,16
+c:central:san-lorenzo,San Lorenzo,sale,all,2026-04-01,23,,,,17
 c:central:san-lorenzo,San Lorenzo,sale,all,2026-07-01,23,,,,14
-c:central:san-lorenzo,San Lorenzo,sale,all,2026-10-01,10,,,,4
+c:central:san-lorenzo,San Lorenzo,sale,all,2026-10-01,12,,,,5
 c:central:san-lorenzo,San Lorenzo,sale,departamento,2025-10-01,3,,,,3
 c:central:san-lorenzo,San Lorenzo,sale,departamento,2026-04-01,2,,,,1
 c:central:san-lorenzo,San Lorenzo,sale,departamento,2026-10-01,1,,,,0
@@ -220,16 +220,16 @@ c:central:san-lorenzo,San Lorenzo,rent,casa,2026-07-01,5,,,,1
 c:central:san-lorenzo,San Lorenzo,rent,casa,2026-10-01,11,,,,3
 c:central:san-lorenzo,San Lorenzo,rent,departamento,2025-07-01,4,,,,1
 c:central:san-lorenzo,San Lorenzo,rent,departamento,2025-10-01,8,,,,3
-c:central:san-lorenzo,San Lorenzo,rent,departamento,2026-01-01,12,,,,3
-c:central:san-lorenzo,San Lorenzo,rent,departamento,2026-04-01,14,,,,4
-c:central:san-lorenzo,San Lorenzo,rent,departamento,2026-07-01,12,,,,1
-c:central:san-lorenzo,San Lorenzo,rent,departamento,2026-10-01,10,,,,2
+c:central:san-lorenzo,San Lorenzo,rent,departamento,2026-01-01,11,,,,2
+c:central:san-lorenzo,San Lorenzo,rent,departamento,2026-04-01,14,,,,5
+c:central:san-lorenzo,San Lorenzo,rent,departamento,2026-07-01,11,,,,1
+c:central:san-lorenzo,San Lorenzo,rent,departamento,2026-10-01,9,,,,1
 c:central:san-lorenzo,San Lorenzo,rent,all,2025-07-01,14,,,,3
 c:central:san-lorenzo,San Lorenzo,rent,all,2025-10-01,31,0,58.1,,13
-c:central:san-lorenzo,San Lorenzo,rent,all,2026-01-01,37,0,70.3,,11
-c:central:san-lorenzo,San Lorenzo,rent,all,2026-04-01,36,0,61.1,,11
-c:central:san-lorenzo,San Lorenzo,rent,all,2026-07-01,33,0,69.7,,9
-c:central:san-lorenzo,San Lorenzo,rent,all,2026-10-01,29,,,,9
+c:central:san-lorenzo,San Lorenzo,rent,all,2026-01-01,36,0,72.2,,10
+c:central:san-lorenzo,San Lorenzo,rent,all,2026-04-01,36,0,61.1,,12
+c:central:san-lorenzo,San Lorenzo,rent,all,2026-07-01,32,0,68.8,,9
+c:central:san-lorenzo,San Lorenzo,rent,all,2026-10-01,28,,,,8
 c:central:lambare,Lambaré,sale,casa,2025-07-01,3,,,,3
 c:central:lambare,Lambaré,sale,casa,2025-10-01,13,,,,10
 c:central:lambare,Lambaré,sale,casa,2026-01-01,5,,,,3
@@ -247,18 +247,18 @@ c:central:lambare,Lambaré,sale,all,2025-10-01,24,,,,19
 c:central:lambare,Lambaré,sale,all,2026-01-01,9,,,,6
 c:central:lambare,Lambaré,sale,all,2026-04-01,18,,,,11
 c:central:lambare,Lambaré,sale,all,2026-07-01,20,,,,15
-c:central:lambare,Lambaré,sale,all,2026-10-01,11,,,,7
+c:central:lambare,Lambaré,sale,all,2026-10-01,12,,,,8
 c:central:lambare,Lambaré,sale,duplex,2025-10-01,4,,,,4
 c:central:lambare,Lambaré,sale,duplex,2026-01-01,1,,,,1
 c:central:lambare,Lambaré,sale,duplex,2026-04-01,5,,,,4
 c:central:lambare,Lambaré,sale,duplex,2026-07-01,1,,,,1
-c:central:lambare,Lambaré,sale,duplex,2026-10-01,3,,,,3
+c:central:lambare,Lambaré,sale,duplex,2026-10-01,4,,,,4
 c:central:lambare,Lambaré,sale,departamento,2026-01-01,1,,,,0
 c:central:lambare,Lambaré,sale,departamento,2026-04-01,1,,,,0
 c:central:lambare,Lambaré,sale,departamento,2026-10-01,1,,,,0
 c:central:lambare,Lambaré,rent,casa,2025-07-01,3,,,,1
 c:central:lambare,Lambaré,rent,casa,2025-10-01,10,,,,3
-c:central:lambare,Lambaré,rent,casa,2026-01-01,9,,,,2
+c:central:lambare,Lambaré,rent,casa,2026-01-01,10,,,,2
 c:central:lambare,Lambaré,rent,casa,2026-04-01,13,,,,3
 c:central:lambare,Lambaré,rent,casa,2026-07-01,7,,,,0
 c:central:lambare,Lambaré,rent,casa,2026-10-01,6,,,,4
@@ -270,7 +270,7 @@ c:central:lambare,Lambaré,rent,departamento,2026-07-01,7,,,,2
 c:central:lambare,Lambaré,rent,departamento,2026-10-01,9,,,,1
 c:central:lambare,Lambaré,rent,all,2025-07-01,12,,,,4
 c:central:lambare,Lambaré,rent,all,2025-10-01,27,,,,10
-c:central:lambare,Lambaré,rent,all,2026-01-01,33,0,87.9,,4
+c:central:lambare,Lambaré,rent,all,2026-01-01,34,0,88.2,,4
 c:central:lambare,Lambaré,rent,all,2026-04-01,30,0,70,,8
 c:central:lambare,Lambaré,rent,all,2026-07-01,33,0,87.9,,4
 c:central:lambare,Lambaré,rent,all,2026-10-01,30,0,56.7,,12
@@ -278,16 +278,16 @@ c:central:nemby,Ñemby,sale,terreno,2025-07-01,4,,,,3
 c:central:nemby,Ñemby,sale,terreno,2025-10-01,6,,,,4
 c:central:nemby,Ñemby,sale,terreno,2026-01-01,11,,,,6
 c:central:nemby,Ñemby,sale,terreno,2026-04-01,6,,,,4
-c:central:nemby,Ñemby,sale,terreno,2026-07-01,10,,,,6
+c:central:nemby,Ñemby,sale,terreno,2026-07-01,11,,,,7
 c:central:nemby,Ñemby,sale,terreno,2026-10-01,2,,,,1
 c:central:nemby,Ñemby,sale,all,2025-07-01,4,,,,3
 c:central:nemby,Ñemby,sale,all,2025-10-01,9,,,,7
-c:central:nemby,Ñemby,sale,all,2026-01-01,14,,,,7
+c:central:nemby,Ñemby,sale,all,2026-01-01,15,,,,7
 c:central:nemby,Ñemby,sale,all,2026-04-01,10,,,,5
-c:central:nemby,Ñemby,sale,all,2026-07-01,15,,,,8
+c:central:nemby,Ñemby,sale,all,2026-07-01,16,,,,9
 c:central:nemby,Ñemby,sale,all,2026-10-01,4,,,,2
 c:central:nemby,Ñemby,sale,casa,2025-10-01,3,,,,3
-c:central:nemby,Ñemby,sale,casa,2026-01-01,3,,,,1
+c:central:nemby,Ñemby,sale,casa,2026-01-01,4,,,,1
 c:central:nemby,Ñemby,sale,casa,2026-04-01,3,,,,0
 c:central:nemby,Ñemby,sale,casa,2026-07-01,4,,,,2
 c:central:nemby,Ñemby,sale,casa,2026-10-01,1,,,,0
@@ -339,11 +339,11 @@ c:central:capiata,Capiatá,rent,all,2025-10-01,11,,,,4
 c:central:capiata,Capiatá,rent,all,2026-01-01,12,,,,2
 c:central:capiata,Capiatá,rent,all,2026-04-01,6,,,,2
 c:central:capiata,Capiatá,rent,all,2026-07-01,8,,,,4
-c:central:capiata,Capiatá,rent,all,2026-10-01,8,,,,3
+c:central:capiata,Capiatá,rent,all,2026-10-01,9,,,,3
 c:central:capiata,Capiatá,rent,departamento,2025-10-01,5,,,,1
 c:central:capiata,Capiatá,rent,departamento,2026-01-01,3,,,,0
 c:central:capiata,Capiatá,rent,departamento,2026-07-01,1,,,,1
-c:central:capiata,Capiatá,rent,departamento,2026-10-01,3,,,,1
+c:central:capiata,Capiatá,rent,departamento,2026-10-01,4,,,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,sale,casa,2025-07-01,1,,,,0
 c:central:fernando-de-la-mora,Fernando de la Mora,sale,casa,2025-10-01,1,,,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,sale,casa,2026-01-01,1,,,,1
@@ -378,16 +378,16 @@ c:central:fernando-de-la-mora,Fernando de la Mora,rent,casa,2026-07-01,5,,,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,casa,2026-10-01,8,,,,2
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2025-07-01,4,,,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2025-10-01,26,,,,7
-c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2026-01-01,25,,,,4
+c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2026-01-01,24,,,,3
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2026-04-01,22,,,,0
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2026-07-01,13,,,,1
-c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2026-10-01,17,,,,4
+c:central:fernando-de-la-mora,Fernando de la Mora,rent,departamento,2026-10-01,19,,,,4
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2025-07-01,13,,,,7
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2025-10-01,47,0,66,,14
-c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-01-01,49,0,73.5,,11
+c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-01-01,48,0,75,,10
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-04-01,43,0,97.7,,1
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-07-01,34,0,79.4,,6
-c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-10-01,47,0,59.6,,19
+c:central:fernando-de-la-mora,Fernando de la Mora,rent,all,2026-10-01,49,0,59.2,,19
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,casa,2025-07-01,1,,,,0
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,casa,2025-10-01,2,,,,1
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,casa,2026-01-01,7,,,,6
@@ -447,6 +447,30 @@ c:central:itaugua,Itauguá,rent,all,2026-01-01,2,,,,2
 c:central:itaugua,Itauguá,rent,all,2026-04-01,6,,,,0
 c:central:itaugua,Itauguá,rent,all,2026-07-01,6,,,,0
 c:central:itaugua,Itauguá,rent,all,2026-10-01,2,,,,0
+c:central:aregua,Areguá,sale,casa,2025-07-01,1,,,,1
+c:central:aregua,Areguá,sale,casa,2025-10-01,1,,,,1
+c:central:aregua,Areguá,sale,casa,2026-01-01,3,,,,0
+c:central:aregua,Areguá,sale,casa,2026-04-01,1,,,,0
+c:central:aregua,Areguá,sale,casa,2026-10-01,1,,,,1
+c:central:aregua,Areguá,sale,all,2025-07-01,1,,,,1
+c:central:aregua,Areguá,sale,all,2025-10-01,1,,,,1
+c:central:aregua,Areguá,sale,all,2026-01-01,5,,,,2
+c:central:aregua,Areguá,sale,all,2026-04-01,4,,,,1
+c:central:aregua,Areguá,sale,all,2026-07-01,1,,,,0
+c:central:aregua,Areguá,sale,all,2026-10-01,5,,,,1
+c:central:aregua,Areguá,sale,terreno,2026-04-01,3,,,,1
+c:central:aregua,Areguá,sale,terreno,2026-07-01,1,,,,0
+c:central:aregua,Areguá,sale,terreno,2026-10-01,4,,,,0
+c:central:aregua,Areguá,rent,casa,2025-10-01,1,,,,0
+c:central:aregua,Areguá,rent,casa,2026-01-01,2,,,,0
+c:central:aregua,Areguá,rent,casa,2026-04-01,2,,,,0
+c:central:aregua,Areguá,rent,casa,2026-07-01,3,,,,2
+c:central:aregua,Areguá,rent,casa,2026-10-01,1,,,,0
+c:central:aregua,Areguá,rent,all,2025-10-01,1,,,,0
+c:central:aregua,Areguá,rent,all,2026-01-01,2,,,,0
+c:central:aregua,Areguá,rent,all,2026-04-01,2,,,,0
+c:central:aregua,Areguá,rent,all,2026-07-01,3,,,,2
+c:central:aregua,Areguá,rent,all,2026-10-01,1,,,,0
 c:central:limpio,Limpio,sale,casa,2025-07-01,1,,,,1
 c:central:limpio,Limpio,sale,casa,2025-10-01,4,,,,2
 c:central:limpio,Limpio,sale,casa,2026-01-01,2,,,,1
@@ -478,30 +502,6 @@ c:central:limpio,Limpio,rent,all,2026-01-01,3,,,,0
 c:central:limpio,Limpio,rent,all,2026-04-01,12,,,,2
 c:central:limpio,Limpio,rent,all,2026-07-01,11,,,,2
 c:central:limpio,Limpio,rent,all,2026-10-01,3,,,,0
-c:central:aregua,Areguá,sale,casa,2025-07-01,1,,,,1
-c:central:aregua,Areguá,sale,casa,2025-10-01,1,,,,1
-c:central:aregua,Areguá,sale,casa,2026-01-01,3,,,,0
-c:central:aregua,Areguá,sale,casa,2026-04-01,1,,,,0
-c:central:aregua,Areguá,sale,casa,2026-10-01,1,,,,1
-c:central:aregua,Areguá,sale,all,2025-07-01,1,,,,1
-c:central:aregua,Areguá,sale,all,2025-10-01,1,,,,1
-c:central:aregua,Areguá,sale,all,2026-01-01,5,,,,2
-c:central:aregua,Areguá,sale,all,2026-04-01,4,,,,1
-c:central:aregua,Areguá,sale,all,2026-07-01,1,,,,0
-c:central:aregua,Areguá,sale,all,2026-10-01,5,,,,1
-c:central:aregua,Areguá,sale,terreno,2026-04-01,3,,,,1
-c:central:aregua,Areguá,sale,terreno,2026-07-01,1,,,,0
-c:central:aregua,Areguá,sale,terreno,2026-10-01,4,,,,0
-c:central:aregua,Areguá,rent,casa,2025-10-01,1,,,,0
-c:central:aregua,Areguá,rent,casa,2026-01-01,2,,,,0
-c:central:aregua,Areguá,rent,casa,2026-04-01,2,,,,0
-c:central:aregua,Areguá,rent,casa,2026-07-01,3,,,,2
-c:central:aregua,Areguá,rent,casa,2026-10-01,1,,,,0
-c:central:aregua,Areguá,rent,all,2025-10-01,1,,,,0
-c:central:aregua,Areguá,rent,all,2026-01-01,2,,,,0
-c:central:aregua,Areguá,rent,all,2026-04-01,2,,,,0
-c:central:aregua,Areguá,rent,all,2026-07-01,3,,,,2
-c:central:aregua,Areguá,rent,all,2026-10-01,1,,,,0
 c:central:villa-elisa,Villa Elisa,sale,casa,2025-07-01,2,,,,1
 c:central:villa-elisa,Villa Elisa,sale,casa,2025-10-01,9,,,,7
 c:central:villa-elisa,Villa Elisa,sale,casa,2026-01-01,3,,,,2
@@ -544,19 +544,6 @@ c:central:villa-elisa,Villa Elisa,rent,casa,2026-01-01,5,,,,0
 c:central:villa-elisa,Villa Elisa,rent,casa,2026-04-01,3,,,,0
 c:central:villa-elisa,Villa Elisa,rent,casa,2026-07-01,2,,,,1
 c:central:villa-elisa,Villa Elisa,rent,casa,2026-10-01,3,,,,0
-c:central:ypacarai,Ypacaraí,sale,terreno,2025-10-01,7,,,,4
-c:central:ypacarai,Ypacaraí,sale,terreno,2026-01-01,2,,,,2
-c:central:ypacarai,Ypacaraí,sale,terreno,2026-07-01,1,,,,0
-c:central:ypacarai,Ypacaraí,sale,terreno,2026-10-01,1,,,,0
-c:central:ypacarai,Ypacaraí,sale,all,2025-10-01,7,,,,4
-c:central:ypacarai,Ypacaraí,sale,all,2026-01-01,3,,,,3
-c:central:ypacarai,Ypacaraí,sale,all,2026-07-01,1,,,,0
-c:central:ypacarai,Ypacaraí,sale,all,2026-10-01,1,,,,0
-c:central:ypacarai,Ypacaraí,sale,casa,2026-01-01,1,,,,1
-c:central:ypacarai,Ypacaraí,rent,all,2026-01-01,1,,,,0
-c:central:ypacarai,Ypacaraí,rent,all,2026-04-01,1,,,,0
-c:central:ypacarai,Ypacaraí,rent,all,2026-10-01,2,,,,1
-c:central:ypacarai,Ypacaraí,rent,casa,2026-10-01,2,,,,1
 c:central:ypane,Ypané,sale,terreno,2025-07-01,1,,,,1
 c:central:ypane,Ypané,sale,terreno,2025-10-01,2,,,,0
 c:central:ypane,Ypané,sale,terreno,2026-01-01,1,,,,0
@@ -570,6 +557,19 @@ c:central:ypane,Ypané,sale,all,2026-07-01,2,,,,2
 c:central:ypane,Ypané,sale,casa,2026-04-01,1,,,,0
 c:central:ypane,Ypané,rent,all,2025-07-01,1,,,,0
 c:central:ypane,Ypané,rent,all,2025-10-01,1,,,,0
+c:central:ypacarai,Ypacaraí,sale,terreno,2025-10-01,7,,,,4
+c:central:ypacarai,Ypacaraí,sale,terreno,2026-01-01,2,,,,2
+c:central:ypacarai,Ypacaraí,sale,terreno,2026-07-01,1,,,,0
+c:central:ypacarai,Ypacaraí,sale,terreno,2026-10-01,1,,,,0
+c:central:ypacarai,Ypacaraí,sale,all,2025-10-01,7,,,,4
+c:central:ypacarai,Ypacaraí,sale,all,2026-01-01,3,,,,3
+c:central:ypacarai,Ypacaraí,sale,all,2026-07-01,1,,,,0
+c:central:ypacarai,Ypacaraí,sale,all,2026-10-01,1,,,,0
+c:central:ypacarai,Ypacaraí,sale,casa,2026-01-01,1,,,,1
+c:central:ypacarai,Ypacaraí,rent,all,2026-01-01,1,,,,0
+c:central:ypacarai,Ypacaraí,rent,all,2026-04-01,1,,,,0
+c:central:ypacarai,Ypacaraí,rent,all,2026-10-01,2,,,,1
+c:central:ypacarai,Ypacaraí,rent,casa,2026-10-01,2,,,,1
 c:central:villeta,Villeta,sale,terreno,2026-04-01,1,,,,0
 c:central:villeta,Villeta,sale,terreno,2026-10-01,1,,,,1
 c:central:villeta,Villeta,sale,all,2026-04-01,1,,,,0
@@ -722,13 +722,13 @@ d:alto-parana,Alto Paraná,sale,terreno,2025-10-01,19,,,,14
 d:alto-parana,Alto Paraná,sale,terreno,2026-01-01,13,,,,8
 d:alto-parana,Alto Paraná,sale,terreno,2026-04-01,14,,,,8
 d:alto-parana,Alto Paraná,sale,terreno,2026-07-01,24,,,,13
-d:alto-parana,Alto Paraná,sale,terreno,2026-10-01,12,,,,9
+d:alto-parana,Alto Paraná,sale,terreno,2026-10-01,14,,,,9
 d:alto-parana,Alto Paraná,sale,all,2025-07-01,13,,,,8
 d:alto-parana,Alto Paraná,sale,all,2025-10-01,31,-6,35.5,,19
 d:alto-parana,Alto Paraná,sale,all,2026-01-01,21,,,,12
 d:alto-parana,Alto Paraná,sale,all,2026-04-01,26,,,,14
 d:alto-parana,Alto Paraná,sale,all,2026-07-01,28,,,,15
-d:alto-parana,Alto Paraná,sale,all,2026-10-01,28,,,,14
+d:alto-parana,Alto Paraná,sale,all,2026-10-01,30,0,53.3,,14
 d:alto-parana,Alto Paraná,sale,duplex,2026-10-01,1,,,,0
 d:alto-parana,Alto Paraná,rent,casa,2025-07-01,5,,,,1
 d:alto-parana,Alto Paraná,rent,casa,2025-10-01,17,,,,1
@@ -741,12 +741,12 @@ d:alto-parana,Alto Paraná,rent,all,2025-10-01,39,0,92.3,,3
 d:alto-parana,Alto Paraná,rent,all,2026-01-01,49,0,79.6,,8
 d:alto-parana,Alto Paraná,rent,all,2026-04-01,46,0,89.1,,4
 d:alto-parana,Alto Paraná,rent,all,2026-07-01,45,0,80,,7
-d:alto-parana,Alto Paraná,rent,all,2026-10-01,54,0,81.5,,10
+d:alto-parana,Alto Paraná,rent,all,2026-10-01,55,0,81.8,,10
 d:alto-parana,Alto Paraná,rent,departamento,2025-10-01,1,,,,0
 d:alto-parana,Alto Paraná,rent,departamento,2026-01-01,13,,,,1
 d:alto-parana,Alto Paraná,rent,departamento,2026-04-01,11,,,,1
 d:alto-parana,Alto Paraná,rent,departamento,2026-07-01,3,,,,0
-d:alto-parana,Alto Paraná,rent,departamento,2026-10-01,8,,,,1
+d:alto-parana,Alto Paraná,rent,departamento,2026-10-01,9,,,,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,departamento,2025-07-01,1,,,,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,departamento,2026-04-01,1,,,,0
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,departamento,2026-10-01,6,,,,0
@@ -773,7 +773,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2025-10-01,15,,,,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-01-01,22,,,,7
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-04-01,22,,,,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-07-01,23,,,,5
-c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-10-01,30,0,80,,6
+c:alto-parana:ciudad-del-este,Ciudad del Este,rent,all,2026-10-01,31,0,80.6,,6
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,casa,2025-10-01,2,,,,0
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,casa,2026-01-01,9,,,,5
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,casa,2026-04-01,4,,,,0
@@ -783,19 +783,19 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2025-10-01,1,,,,
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-01-01,8,,,,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-04-01,8,,,,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-07-01,3,,,,0
-c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-10-01,8,,,,1
+c:alto-parana:ciudad-del-este,Ciudad del Este,rent,departamento,2026-10-01,9,,,,1
 c:alto-parana:hernandarias,Hernandarias,sale,terreno,2025-07-01,3,,,,2
 c:alto-parana:hernandarias,Hernandarias,sale,terreno,2025-10-01,9,,,,6
 c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-01-01,3,,,,2
 c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-04-01,4,,,,2
 c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-07-01,5,,,,3
-c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-10-01,3,,,,3
+c:alto-parana:hernandarias,Hernandarias,sale,terreno,2026-10-01,5,,,,3
 c:alto-parana:hernandarias,Hernandarias,sale,all,2025-07-01,3,,,,2
 c:alto-parana:hernandarias,Hernandarias,sale,all,2025-10-01,12,,,,8
 c:alto-parana:hernandarias,Hernandarias,sale,all,2026-01-01,5,,,,4
 c:alto-parana:hernandarias,Hernandarias,sale,all,2026-04-01,4,,,,2
 c:alto-parana:hernandarias,Hernandarias,sale,all,2026-07-01,7,,,,4
-c:alto-parana:hernandarias,Hernandarias,sale,all,2026-10-01,5,,,,4
+c:alto-parana:hernandarias,Hernandarias,sale,all,2026-10-01,7,,,,4
 c:alto-parana:hernandarias,Hernandarias,sale,casa,2025-10-01,3,,,,2
 c:alto-parana:hernandarias,Hernandarias,sale,casa,2026-01-01,2,,,,2
 c:alto-parana:hernandarias,Hernandarias,sale,casa,2026-07-01,2,,,,1
@@ -833,15 +833,15 @@ d:cordillera,Cordillera,sale,all,2026-10-01,13,,,,9
 d:cordillera,Cordillera,rent,casa,2025-07-01,1,,,,0
 d:cordillera,Cordillera,rent,casa,2025-10-01,4,,,,0
 d:cordillera,Cordillera,rent,casa,2026-01-01,1,,,,0
-d:cordillera,Cordillera,rent,casa,2026-04-01,4,,,,0
+d:cordillera,Cordillera,rent,casa,2026-04-01,5,,,,0
 d:cordillera,Cordillera,rent,casa,2026-07-01,3,,,,1
-d:cordillera,Cordillera,rent,casa,2026-10-01,2,,,,0
+d:cordillera,Cordillera,rent,casa,2026-10-01,3,,,,0
 d:cordillera,Cordillera,rent,all,2025-07-01,2,,,,0
 d:cordillera,Cordillera,rent,all,2025-10-01,4,,,,0
 d:cordillera,Cordillera,rent,all,2026-01-01,4,,,,1
-d:cordillera,Cordillera,rent,all,2026-04-01,4,,,,0
+d:cordillera,Cordillera,rent,all,2026-04-01,5,,,,0
 d:cordillera,Cordillera,rent,all,2026-07-01,5,,,,2
-d:cordillera,Cordillera,rent,all,2026-10-01,3,,,,0
+d:cordillera,Cordillera,rent,all,2026-10-01,4,,,,0
 d:cordillera,Cordillera,rent,departamento,2026-10-01,1,,,,0
 c:cordillera:san-bernardino,San Bernardino,sale,casa,2025-07-01,2,,,,2
 c:cordillera:san-bernardino,San Bernardino,sale,casa,2025-10-01,4,,,,2
@@ -862,12 +862,12 @@ c:cordillera:san-bernardino,San Bernardino,sale,terreno,2026-07-01,7,,,,7
 c:cordillera:san-bernardino,San Bernardino,sale,terreno,2026-10-01,4,,,,4
 c:cordillera:san-bernardino,San Bernardino,rent,casa,2025-10-01,4,,,,0
 c:cordillera:san-bernardino,San Bernardino,rent,casa,2026-01-01,1,,,,0
-c:cordillera:san-bernardino,San Bernardino,rent,casa,2026-04-01,4,,,,0
-c:cordillera:san-bernardino,San Bernardino,rent,casa,2026-10-01,1,,,,0
+c:cordillera:san-bernardino,San Bernardino,rent,casa,2026-04-01,5,,,,0
+c:cordillera:san-bernardino,San Bernardino,rent,casa,2026-10-01,2,,,,0
 c:cordillera:san-bernardino,San Bernardino,rent,all,2025-10-01,4,,,,0
 c:cordillera:san-bernardino,San Bernardino,rent,all,2026-01-01,2,,,,0
-c:cordillera:san-bernardino,San Bernardino,rent,all,2026-04-01,4,,,,0
-c:cordillera:san-bernardino,San Bernardino,rent,all,2026-10-01,1,,,,0
+c:cordillera:san-bernardino,San Bernardino,rent,all,2026-04-01,5,,,,0
+c:cordillera:san-bernardino,San Bernardino,rent,all,2026-10-01,2,,,,0
 c:cordillera:caacupe,Caacupé,sale,casa,2025-10-01,1,,,,1
 c:cordillera:caacupe,Caacupé,sale,casa,2026-01-01,1,,,,1
 c:cordillera:caacupe,Caacupé,sale,casa,2026-04-01,2,,,,0
@@ -928,7 +928,7 @@ d:boqueron,Boquerón,rent,departamento,2026-10-01,1,,,,0
 d:boqueron,Boquerón,rent,all,2025-07-01,4,,,,1
 d:boqueron,Boquerón,rent,all,2025-10-01,11,,,,2
 d:boqueron,Boquerón,rent,all,2026-01-01,20,,,,4
-d:boqueron,Boquerón,rent,all,2026-04-01,10,,,,2
+d:boqueron,Boquerón,rent,all,2026-04-01,11,,,,2
 d:boqueron,Boquerón,rent,all,2026-07-01,18,,,,4
 d:boqueron,Boquerón,rent,all,2026-10-01,18,,,,2
 d:presidente-hayes,Presidente Hayes,sale,terreno,2025-07-01,1,,,,0
@@ -986,12 +986,12 @@ d:caazapa,Caazapá,rent,casa,2025-10-01,1,,,,0
 d:caazapa,Caazapá,rent,all,2025-10-01,2,,,,0
 d:caazapa,Caazapá,rent,all,2026-01-01,1,,,,1
 d:caazapa,Caazapá,rent,all,2026-10-01,1,,,,1
+d:neembucu,Ñeembucú,rent,casa,2026-10-01,1,,,,0
+d:neembucu,Ñeembucú,rent,all,2026-10-01,1,,,,0
 d:concepcion,Concepción,sale,casa,2025-10-01,1,,,,0
 d:concepcion,Concepción,sale,all,2025-10-01,1,,,,0
 d:concepcion,Concepción,sale,all,2026-07-01,1,,,,0
 d:concepcion,Concepción,sale,terreno,2026-07-01,1,,,,0
 d:concepcion,Concepción,rent,casa,2026-04-01,1,,,,0
 d:concepcion,Concepción,rent,all,2026-04-01,3,,,,0
-d:neembucu,Ñeembucú,rent,casa,2026-10-01,1,,,,0
-d:neembucu,Ñeembucú,rent,all,2026-10-01,1,,,,0
 d:alto-paraguay,Alto Paraguay,sale,all,2025-10-01,2,,,,1
