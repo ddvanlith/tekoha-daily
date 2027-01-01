@@ -69,7 +69,7 @@ py,Paraguay,sale,2026-11-30,31
 py,Paraguay,sale,2026-12-07,8
 py,Paraguay,sale,2026-12-14,42
 py,Paraguay,sale,2026-12-21,20
-py,Paraguay,sale,2026-12-28,13
+py,Paraguay,sale,2026-12-28,15
 py,Paraguay,rent,2025-08-25,44
 py,Paraguay,rent,2025-09-01,35
 py,Paraguay,rent,2025-09-08,43
@@ -140,7 +140,7 @@ py,Paraguay,rent,2026-11-30,44
 py,Paraguay,rent,2026-12-07,19
 py,Paraguay,rent,2026-12-14,44
 py,Paraguay,rent,2026-12-21,38
-py,Paraguay,rent,2026-12-28,23
+py,Paraguay,rent,2026-12-28,24
 d:asuncion,Asunción,sale,2025-08-25,13
 d:asuncion,Asunción,sale,2025-09-01,12
 d:asuncion,Asunción,sale,2025-09-08,11
@@ -282,7 +282,7 @@ d:asuncion,Asunción,rent,2026-11-30,20
 d:asuncion,Asunción,rent,2026-12-07,7
 d:asuncion,Asunción,rent,2026-12-14,10
 d:asuncion,Asunción,rent,2026-12-21,10
-d:asuncion,Asunción,rent,2026-12-28,8
+d:asuncion,Asunción,rent,2026-12-28,9
 d:central,Central,sale,2025-08-25,19
 d:central,Central,sale,2025-09-01,8
 d:central,Central,sale,2025-09-08,9
@@ -353,7 +353,7 @@ d:central,Central,sale,2026-11-30,14
 d:central,Central,sale,2026-12-07,1
 d:central,Central,sale,2026-12-14,6
 d:central,Central,sale,2026-12-21,8
-d:central,Central,sale,2026-12-28,1
+d:central,Central,sale,2026-12-28,2
 d:central,Central,rent,2025-08-25,19
 d:central,Central,rent,2025-09-01,11
 d:central,Central,rent,2025-09-08,16
@@ -1063,6 +1063,38 @@ c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-11-30,5
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-12-14,4
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-12-21,3
 c:central:fernando-de-la-mora,Fernando de la Mora,rent,2026-12-28,2
+c:central:itaugua,Itauguá,sale,2025-09-15,1
+c:central:itaugua,Itauguá,sale,2025-09-29,1
+c:central:itaugua,Itauguá,sale,2025-10-06,1
+c:central:itaugua,Itauguá,sale,2025-10-13,1
+c:central:itaugua,Itauguá,sale,2025-10-20,1
+c:central:itaugua,Itauguá,sale,2025-12-01,1
+c:central:itaugua,Itauguá,sale,2025-12-29,1
+c:central:itaugua,Itauguá,sale,2026-01-19,3
+c:central:itaugua,Itauguá,sale,2026-05-18,1
+c:central:itaugua,Itauguá,sale,2026-06-01,1
+c:central:itaugua,Itauguá,sale,2026-08-10,1
+c:central:itaugua,Itauguá,sale,2026-08-24,1
+c:central:itaugua,Itauguá,sale,2026-08-31,1
+c:central:itaugua,Itauguá,sale,2026-09-21,1
+c:central:itaugua,Itauguá,rent,2025-11-03,1
+c:central:itaugua,Itauguá,rent,2025-11-10,1
+c:central:itaugua,Itauguá,rent,2025-11-24,2
+c:central:itaugua,Itauguá,rent,2025-12-01,1
+c:central:itaugua,Itauguá,rent,2025-12-29,2
+c:central:itaugua,Itauguá,rent,2026-02-16,1
+c:central:itaugua,Itauguá,rent,2026-02-23,1
+c:central:itaugua,Itauguá,rent,2026-04-20,1
+c:central:itaugua,Itauguá,rent,2026-04-27,1
+c:central:itaugua,Itauguá,rent,2026-05-18,1
+c:central:itaugua,Itauguá,rent,2026-06-01,1
+c:central:itaugua,Itauguá,rent,2026-06-08,1
+c:central:itaugua,Itauguá,rent,2026-06-29,1
+c:central:itaugua,Itauguá,rent,2026-08-03,1
+c:central:itaugua,Itauguá,rent,2026-08-31,2
+c:central:itaugua,Itauguá,rent,2026-09-07,2
+c:central:itaugua,Itauguá,rent,2026-09-28,2
+c:central:itaugua,Itauguá,rent,2026-12-21,1
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2025-08-25,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2025-09-15,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,sale,2025-09-29,1
@@ -1143,38 +1175,6 @@ c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-11-09,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-12-07,2
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-12-14,1
 c:central:mariano-roque-alonso,Mariano Roque Alonso,rent,2026-12-21,1
-c:central:itaugua,Itauguá,sale,2025-09-15,1
-c:central:itaugua,Itauguá,sale,2025-09-29,1
-c:central:itaugua,Itauguá,sale,2025-10-06,1
-c:central:itaugua,Itauguá,sale,2025-10-13,1
-c:central:itaugua,Itauguá,sale,2025-10-20,1
-c:central:itaugua,Itauguá,sale,2025-12-01,1
-c:central:itaugua,Itauguá,sale,2025-12-29,1
-c:central:itaugua,Itauguá,sale,2026-01-19,3
-c:central:itaugua,Itauguá,sale,2026-05-18,1
-c:central:itaugua,Itauguá,sale,2026-06-01,1
-c:central:itaugua,Itauguá,sale,2026-08-10,1
-c:central:itaugua,Itauguá,sale,2026-08-24,1
-c:central:itaugua,Itauguá,sale,2026-08-31,1
-c:central:itaugua,Itauguá,sale,2026-09-21,1
-c:central:itaugua,Itauguá,rent,2025-11-03,1
-c:central:itaugua,Itauguá,rent,2025-11-10,1
-c:central:itaugua,Itauguá,rent,2025-11-24,2
-c:central:itaugua,Itauguá,rent,2025-12-01,1
-c:central:itaugua,Itauguá,rent,2025-12-29,2
-c:central:itaugua,Itauguá,rent,2026-02-16,1
-c:central:itaugua,Itauguá,rent,2026-02-23,1
-c:central:itaugua,Itauguá,rent,2026-04-20,1
-c:central:itaugua,Itauguá,rent,2026-04-27,1
-c:central:itaugua,Itauguá,rent,2026-05-18,1
-c:central:itaugua,Itauguá,rent,2026-06-01,1
-c:central:itaugua,Itauguá,rent,2026-06-08,1
-c:central:itaugua,Itauguá,rent,2026-06-29,1
-c:central:itaugua,Itauguá,rent,2026-08-03,1
-c:central:itaugua,Itauguá,rent,2026-08-31,2
-c:central:itaugua,Itauguá,rent,2026-09-07,2
-c:central:itaugua,Itauguá,rent,2026-09-28,2
-c:central:itaugua,Itauguá,rent,2026-12-21,1
 c:central:aregua,Areguá,sale,2025-08-25,2
 c:central:aregua,Areguá,sale,2025-09-08,1
 c:central:aregua,Areguá,sale,2025-11-24,1
@@ -1292,6 +1292,7 @@ c:central:villa-elisa,Villa Elisa,sale,2026-11-16,1
 c:central:villa-elisa,Villa Elisa,sale,2026-11-23,2
 c:central:villa-elisa,Villa Elisa,sale,2026-11-30,2
 c:central:villa-elisa,Villa Elisa,sale,2026-12-21,1
+c:central:villa-elisa,Villa Elisa,sale,2026-12-28,1
 c:central:villa-elisa,Villa Elisa,rent,2025-08-25,2
 c:central:villa-elisa,Villa Elisa,rent,2025-09-01,1
 c:central:villa-elisa,Villa Elisa,rent,2025-09-29,2
@@ -1726,7 +1727,7 @@ d:alto-parana,Alto Paraná,sale,2026-11-30,6
 d:alto-parana,Alto Paraná,sale,2026-12-07,4
 d:alto-parana,Alto Paraná,sale,2026-12-14,14
 d:alto-parana,Alto Paraná,sale,2026-12-21,4
-d:alto-parana,Alto Paraná,sale,2026-12-28,3
+d:alto-parana,Alto Paraná,sale,2026-12-28,4
 d:alto-parana,Alto Paraná,rent,2025-08-25,2
 d:alto-parana,Alto Paraná,rent,2025-09-01,1
 d:alto-parana,Alto Paraná,rent,2025-09-08,4
@@ -1862,7 +1863,7 @@ c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-11-30,5
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-12-07,3
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-12-14,12
 c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-12-21,3
-c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-12-28,1
+c:alto-parana:ciudad-del-este,Ciudad del Este,sale,2026-12-28,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2025-08-25,2
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2025-09-08,1
 c:alto-parana:ciudad-del-este,Ciudad del Este,rent,2025-09-15,1
